@@ -2,6 +2,7 @@ using System.Collections.Concurrent;
 using System.Net;
 using System.Text.RegularExpressions;
 using Dapper;
+using LegendsCircle.Core.Donations;
 using LegendsCircle.Core.Email;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Identity;
@@ -28,6 +29,9 @@ public sealed class MySqlSiteFactory : WebApplicationFactory<Program>, IAsyncLif
         await _mysql.DisposeAsync();
     }
 
+    /// <summary>Stands in for Stripe.</summary>
+    public FakeGateway Gateway { get; } = new();
+
     public EmailMessage LastEmailTo(string address) => Outbox.Last(m => m.To == address);
 
     public async Task<T?> ScalarAsync<T>(string sql, object? parameters = null)
@@ -42,9 +46,12 @@ public sealed class MySqlSiteFactory : WebApplicationFactory<Program>, IAsyncLif
         builder.UseSetting("ConnectionStrings:LegendsCircle", _mysql.GetConnectionString());
         builder.UseSetting("RateLimiting:FormPermitsPerMinute", "10000");
         builder.UseSetting("Site:AdminEmail", "admin@legends.test");
+        builder.UseSetting("Stripe:SecretKey", "");
+        builder.UseSetting("Stripe:WebhookSecret", FakeGateway.WebhookSecret);
         builder.ConfigureTestServices(services =>
         {
             services.AddSingleton<IEmailSender>(new OutboxSender(Outbox));
+            services.AddSingleton<IPaymentGateway>(Gateway);
             // Check the sign-in cookie on every request instead of once a minute.
             services.Configure<SecurityStampValidatorOptions>(options => options.ValidationInterval = TimeSpan.Zero);
         });

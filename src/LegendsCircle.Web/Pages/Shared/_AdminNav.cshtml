@@ -12,7 +12,7 @@
         @foreach (var (href, key) in new[]
         {
             ("/admin", "Admin.Overview"), ("/admin/bookings", "Admin.Bookings"), ("/admin/members", "Admin.Members"),
-            ("/admin/inbox", "Admin.Inbox"), ("/admin/audit", "Admin.Audit"),
+            ("/admin/inbox", "Admin.Inbox"), ("/admin/donations", "Members.Donations"), ("/admin/audit", "Admin.Audit"),
         })
         {
             <a href="@href" aria-current="@(string.Equals(path, href, StringComparison.OrdinalIgnoreCase) ? "page" : null)">@T[key]</a>

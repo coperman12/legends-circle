@@ -1,0 +1,41 @@
+@page "/admin/donations"
+@using LegendsCircle.Core.Donations
+@model LegendsCircle.Web.Pages.Admin.DonationsModel
+@{
+    ViewData["Title"] = T["Members.Donations"].Value;
+}
+<partial name="_AdminNav" />
+
+<section class="section section--tight">
+    <div class="container">
+        <p class="donate__total spaced-below"><strong><bdi>@Money.Euros(Model.Totals.Cents)</bdi></strong> @T["Donate.Total", Model.Totals.Count]</p>
+        <nav class="chips" aria-label="@T["Admin.Status"]">
+            @foreach (var status in DonationStatuses.All)
+            {
+                <a href="/admin/donations?status=@status" aria-current="@(status == Model.Current ? "page" : null)">@T["Donation.Status." + status]</a>
+            }
+        </nav>
+        @if (Model.Rows.Count == 0)
+        {
+            <div class="card locked"><p>@T["Admin.Empty"]</p></div>
+        }
+        <ul class="rows">
+            @foreach (var row in Model.Rows)
+            {
+                <li class="card row-card">
+                    <div class="row-card__main">
+                        <h2 class="h3"><bdi>@row.Amount</bdi> · <bdi>@(row.DonorName ?? T["Donation.Guest"].Value)</bdi></h2>
+                        <p class="row-card__meta">
+                            <bdi>@row.Number</bdi> · @((row.PaidAt ?? row.CreatedAt).ToString("d MMM yyyy, HH:mm"))
+                            @if (row.DonorEmail is not null)
+                            {
+                                <text>· <bdi>@row.DonorEmail</bdi></text>
+                            }
+                        </p>
+                    </div>
+                </li>
+            }
+        </ul>
+        <p class="source-note">@T["Admin.DonationsNote"] @T["Admin.Utc"]</p>
+    </div>
+</section>

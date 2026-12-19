@@ -1,5 +1,6 @@
 using System.Net;
 using LegendsCircle.Core.Club;
+using LegendsCircle.Core.Donations;
 using Microsoft.Extensions.Localization;
 
 namespace LegendsCircle.Web.Infrastructure;
@@ -21,6 +22,12 @@ public sealed class EmailTemplates(IStringLocalizer<SharedResource> t)
         Build(t[$"Email.Booking.{outcome}.Subject", experience.Title], t["Email.Greeting", name],
             t[$"Email.Booking.{outcome}.Body", experience.Title, experience.StartsAtLocal?.ToString("d MMMM yyyy, HH:mm") ?? "", experience.City],
             t["Email.Booking.Button"], link);
+
+    public (string Subject, string Html, string Text) DonationReceipt(Donation donation, string link) =>
+        Build(t["Email.Donation.Subject", donation.Number],
+            donation.DonorName is { } name ? t["Email.Greeting", name] : t["Email.GreetingPlain"],
+            t["Email.Donation.Body", donation.Amount, donation.PaidAt!.Value.ToString("d MMMM yyyy"), donation.Number],
+            t["Email.Donation.Button"], link);
 
     private (string, string, string) Build(string subject, string greeting, string body, string button, string link)
     {

@@ -358,4 +358,49 @@
   <data name="Audit.admin_granted" xml:space="preserve"><value>made an admin</value></data>
   <data name="Audit.message_handled" xml:space="preserve"><value>marked a message as handled</value></data>
   <data name="Audit.message_reopened" xml:space="preserve"><value>reopened a message</value></data>
+  <data name="Donate.Eyebrow" xml:space="preserve"><value>The First Touch Foundation</value></data>
+  <data name="Donate.Title" xml:space="preserve"><value>Give a child a first touch</value></data>
+  <data name="Donate.Lead" xml:space="preserve"><value>Balls, boots and a safe pitch for children who have none. The foundation exists only in this demo.</value></data>
+  <data name="Donate.TestTitle" xml:space="preserve"><value>Test mode: no real money</value></data>
+  <data name="Donate.TestText" xml:space="preserve"><value>Please do not enter a real card. Use any future date, any three digits and this test number:</value></data>
+  <data name="Donate.Amount" xml:space="preserve"><value>Amount</value></data>
+  <data name="Donate.Other" xml:space="preserve"><value>Other</value></data>
+  <data name="Donate.Custom" xml:space="preserve"><value>Amount in euros</value></data>
+  <data name="Donate.Name" xml:space="preserve"><value>Your name (optional)</value></data>
+  <data name="Donate.Submit" xml:space="preserve"><value>Continue to the test payment</value></data>
+  <data name="Donate.SubmitHint" xml:space="preserve"><value>The payment page belongs to Stripe. Card details never reach this site.</value></data>
+  <data name="Donate.AmountError" xml:space="preserve"><value>Choose a whole amount between €{0} and €{1}.</value></data>
+  <data name="Donate.Unavailable" xml:space="preserve"><value>The payment page could not be opened. Please try again in a moment.</value></data>
+  <data name="Donate.Closed" xml:space="preserve"><value>Donations are closed on this server right now.</value></data>
+  <data name="Donate.Cancelled" xml:space="preserve"><value>No donation was made. You can try again whenever you like.</value></data>
+  <data name="Donate.Product" xml:space="preserve"><value>Demo donation, The First Touch Foundation</value></data>
+  <data name="Donate.UseTitle" xml:space="preserve"><value>What it would pay for</value></data>
+  <data name="Donate.Use.10" xml:space="preserve"><value>A ball for a school yard</value></data>
+  <data name="Donate.Use.25" xml:space="preserve"><value>A pair of boots for a child who plays barefoot</value></data>
+  <data name="Donate.Use.100" xml:space="preserve"><value>An afternoon on a lit pitch for two teams, with a coach</value></data>
+  <data name="Donate.Total" xml:space="preserve"><value>raised in test mode. Donations: {0}</value></data>
+  <data name="Donate.Fiction" xml:space="preserve"><value>The foundation is fictional. Nothing here is charged, collected or tax deductible.</value></data>
+  <data name="Donate.ThanksTitle" xml:space="preserve"><value>Thank you</value></data>
+  <data name="Donate.ThanksLead" xml:space="preserve"><value>Your test donation went through. A receipt is on its way to your email.</value></data>
+  <data name="Donate.WaitingTitle" xml:space="preserve"><value>Waiting for the payment page</value></data>
+  <data name="Donate.WaitingLead" xml:space="preserve"><value>We have not had a confirmation for this donation yet. It usually takes a few seconds.</value></data>
+  <data name="Donate.CheckAgain" xml:space="preserve"><value>Check again</value></data>
+  <data name="Donate.Date" xml:space="preserve"><value>Date</value></data>
+  <data name="Donate.Receipt" xml:space="preserve"><value>Receipt</value></data>
+  <data name="Donate.ReceiptNote" xml:space="preserve"><value>Test mode: your card was not charged, and this is not a tax receipt.</value></data>
+  <data name="Donation.Status.paid" xml:space="preserve"><value>Paid</value></data>
+  <data name="Donation.Status.pending" xml:space="preserve"><value>Started</value></data>
+  <data name="Donation.Status.expired" xml:space="preserve"><value>Not completed</value></data>
+  <data name="Donation.Status.failed" xml:space="preserve"><value>Failed to open</value></data>
+  <data name="Donation.Guest" xml:space="preserve"><value>Guest</value></data>
+  <data name="Members.Donations" xml:space="preserve"><value>Donations</value></data>
+  <data name="MyDonations.Lead" xml:space="preserve"><value>Test donations you made while signed in.</value></data>
+  <data name="MyDonations.Empty" xml:space="preserve"><value>No donations yet.</value></data>
+  <data name="Admin.DonationsNote" xml:space="preserve"><value>Stripe test mode, no real money.</value></data>
+  <data name="Admin.TestDonations" xml:space="preserve"><value>Test donations</value></data>
+  <data name="Notification.donation_paid" xml:space="preserve"><value>Your test donation went through. Thank you.</value></data>
+  <data name="Email.GreetingPlain" xml:space="preserve"><value>Hello,</value></data>
+  <data name="Email.Donation.Subject" xml:space="preserve"><value>Receipt {0} for your test donation</value></data>
+  <data name="Email.Donation.Body" xml:space="preserve"><value>Thank you. Your test donation of {0} to The First Touch Foundation went through on {1}. Receipt number: {2}. This is a demo: your card was not charged, the foundation is fictional, and this is not a tax receipt.</value></data>
+  <data name="Email.Donation.Button" xml:space="preserve"><value>View the receipt</value></data>
 </root>

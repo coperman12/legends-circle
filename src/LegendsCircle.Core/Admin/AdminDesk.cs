@@ -22,6 +22,7 @@ public sealed class DeskCounts
     public int NewMessages { get; init; }
     public int Members { get; init; }
     public int InnerCircle { get; init; }
+    public int Donations { get; init; }
 }
 
 public sealed class MemberRow

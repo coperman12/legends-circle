@@ -8,8 +8,11 @@ public class SiteTests(SiteTests.NoDatabaseFactory factory) : IClassFixture<Site
     /// <summary>Runs the site without a database, whatever the machine's environment says.</summary>
     public sealed class NoDatabaseFactory : WebApplicationFactory<Program>
     {
-        protected override void ConfigureWebHost(Microsoft.AspNetCore.Hosting.IWebHostBuilder builder) =>
+        protected override void ConfigureWebHost(Microsoft.AspNetCore.Hosting.IWebHostBuilder builder)
+        {
             builder.UseSetting("ConnectionStrings:LegendsCircle", "");
+            builder.UseSetting("Stripe:SecretKey", "");
+        }
     }
 
     private HttpClient CreateClient() =>

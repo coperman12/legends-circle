@@ -82,6 +82,21 @@ The first admin is made from the command line, after registering and confirming 
 docker compose exec web dotnet LegendsCircle.Web.dll grant-admin you@example.com
 ```
 
+## Donations
+
+`/donate` opens Stripe Checkout, so card details never touch the site. **Test mode only:** the app refuses to start with a live key.
+
+1. Put a test key in `.env` as `STRIPE_SECRET_KEY`. Without one the form is closed and everything else works.
+2. Pay with the test card `4242 4242 4242 4242`, any future date and any CVC.
+
+A donation counts as paid only when Stripe says so, never because the browser came back. That can arrive twice, from the signed webhook (`/webhooks/stripe`) and from the thank-you page, which asks Stripe itself. The `donation_paid` procedure locks the row, compares the amount, currency and session with the record, and lets only the first one through, so there is one receipt.
+
+The webhook is optional on a developer machine. To try it with the [Stripe CLI](https://docs.stripe.com/stripe-cli), put the `whsec_` secret it prints in `.env` as `STRIPE_WEBHOOK_SECRET`:
+
+```bash
+stripe listen --events checkout.session.completed,checkout.session.expired --forward-to localhost:8080/webhooks/stripe
+```
+
 ## Layout
 
 ```text
@@ -106,7 +121,7 @@ tests/
 3. Players directory and import from Wikidata and Wikimedia Commons ✅
 4. Member area: experiences with a 3D globe, partners, benefits, memorabilia, journal ✅
 5. Bookings, waiting lists, notifications, profile and the admin area ✅
-6. Donations with Stripe test mode
+6. Donations with Stripe test mode ✅
 7. Full Hebrew content
 8. Live demo
 

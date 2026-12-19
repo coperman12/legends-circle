@@ -1,0 +1,38 @@
+@page "/members/donations"
+@model LegendsCircle.Web.Pages.Members.DonationsModel
+@{
+    ViewData["Title"] = T["Members.Donations"].Value;
+}
+
+<section class="hero hero--compact">
+    <div class="container hero__inner">
+        <p class="eyebrow eyebrow--gold">@T[User.IsInnerCircle() ? "Members.InnerCircle" : "Members.Member"]</p>
+        <h1 class="display">@T["Members.Donations"]</h1>
+        <p class="lead">@T["MyDonations.Lead"]</p>
+    </div>
+</section>
+<partial name="_MemberNav" />
+
+<section class="section section--tight">
+    <div class="container container--narrow">
+        @if (Model.Donations.Count == 0)
+        {
+            <div class="card locked">
+                <p>@T["MyDonations.Empty"]</p>
+                <a class="btn btn--gold" href="/donate">@T["Nav.Donate"]</a>
+            </div>
+        }
+        <ul class="rows">
+            @foreach (var donation in Model.Donations)
+            {
+                <li class="card row-card">
+                    <div class="row-card__main">
+                        <h2 class="h3"><bdi>@donation.Amount</bdi></h2>
+                        <p class="row-card__meta">@donation.PaidAt!.Value.ToString("d MMMM yyyy") · <bdi>@donation.Number</bdi></p>
+                    </div>
+                    <a class="btn btn--outline btn--sm" href="/donate/thanks?session_id=@donation.SessionId" aria-label="@T["Donate.Receipt"].Value: @donation.Number">@T["Donate.Receipt"]</a>
+                </li>
+            }
+        </ul>
+    </div>
+</section>

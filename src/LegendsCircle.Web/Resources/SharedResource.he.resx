@@ -358,4 +358,49 @@
   <data name="Audit.admin_granted" xml:space="preserve"><value>מינוי למנהל</value></data>
   <data name="Audit.message_handled" xml:space="preserve"><value>סימון הודעה כטופלה</value></data>
   <data name="Audit.message_reopened" xml:space="preserve"><value>פתיחת הודעה מחדש</value></data>
+  <data name="Donate.Eyebrow" xml:space="preserve"><value>קרן הנגיעה הראשונה</value></data>
+  <data name="Donate.Title" xml:space="preserve"><value>לתת לילד נגיעה ראשונה בכדור</value></data>
+  <data name="Donate.Lead" xml:space="preserve"><value>כדורים, נעליים ומגרש בטוח לילדים שאין להם. הקרן קיימת רק בדמו הזה.</value></data>
+  <data name="Donate.TestTitle" xml:space="preserve"><value>מצב בדיקה: בלי כסף אמיתי</value></data>
+  <data name="Donate.TestText" xml:space="preserve"><value>נא לא להזין כרטיס אמיתי. משתמשים בכל תאריך עתידי, בכל שלוש ספרות ובמספר הבדיקה הזה:</value></data>
+  <data name="Donate.Amount" xml:space="preserve"><value>סכום</value></data>
+  <data name="Donate.Other" xml:space="preserve"><value>אחר</value></data>
+  <data name="Donate.Custom" xml:space="preserve"><value>סכום באירו</value></data>
+  <data name="Donate.Name" xml:space="preserve"><value>השם שלכם (לא חובה)</value></data>
+  <data name="Donate.Submit" xml:space="preserve"><value>המשך לתשלום הבדיקה</value></data>
+  <data name="Donate.SubmitHint" xml:space="preserve"><value>עמוד התשלום שייך ל-Stripe. פרטי הכרטיס לא מגיעים לאתר הזה.</value></data>
+  <data name="Donate.AmountError" xml:space="preserve"><value>יש לבחור סכום שלם בין €{0} ל-€{1}.</value></data>
+  <data name="Donate.Unavailable" xml:space="preserve"><value>לא ניתן היה לפתוח את עמוד התשלום. נסו שוב בעוד רגע.</value></data>
+  <data name="Donate.Closed" xml:space="preserve"><value>התרומות סגורות כרגע בשרת הזה.</value></data>
+  <data name="Donate.Cancelled" xml:space="preserve"><value>לא בוצעה תרומה. אפשר לנסות שוב מתי שתרצו.</value></data>
+  <data name="Donate.Product" xml:space="preserve"><value>תרומת הדגמה, קרן הנגיעה הראשונה</value></data>
+  <data name="Donate.UseTitle" xml:space="preserve"><value>מה זה היה מממן</value></data>
+  <data name="Donate.Use.10" xml:space="preserve"><value>כדור לחצר של בית ספר</value></data>
+  <data name="Donate.Use.25" xml:space="preserve"><value>זוג נעליים לילד שמשחק יחף</value></data>
+  <data name="Donate.Use.100" xml:space="preserve"><value>אחר צהריים על מגרש מואר לשתי קבוצות, עם מאמן</value></data>
+  <data name="Donate.Total" xml:space="preserve"><value>נאספו במצב בדיקה. מספר תרומות: {0}</value></data>
+  <data name="Donate.Fiction" xml:space="preserve"><value>הקרן בדיונית. שום סכום לא נגבה, לא נאסף ולא מזכה בהחזר מס.</value></data>
+  <data name="Donate.ThanksTitle" xml:space="preserve"><value>תודה</value></data>
+  <data name="Donate.ThanksLead" xml:space="preserve"><value>תרומת הבדיקה התקבלה. קבלה בדרך אליכם במייל.</value></data>
+  <data name="Donate.WaitingTitle" xml:space="preserve"><value>ממתינים לעמוד התשלום</value></data>
+  <data name="Donate.WaitingLead" xml:space="preserve"><value>עוד לא קיבלנו אישור על התרומה הזו. בדרך כלל זה לוקח כמה שניות.</value></data>
+  <data name="Donate.CheckAgain" xml:space="preserve"><value>בדיקה חוזרת</value></data>
+  <data name="Donate.Date" xml:space="preserve"><value>תאריך</value></data>
+  <data name="Donate.Receipt" xml:space="preserve"><value>קבלה</value></data>
+  <data name="Donate.ReceiptNote" xml:space="preserve"><value>מצב בדיקה: הכרטיס לא חויב, וזו לא קבלה לצורכי מס.</value></data>
+  <data name="Donation.Status.paid" xml:space="preserve"><value>שולמו</value></data>
+  <data name="Donation.Status.pending" xml:space="preserve"><value>התחילו</value></data>
+  <data name="Donation.Status.expired" xml:space="preserve"><value>לא הושלמו</value></data>
+  <data name="Donation.Status.failed" xml:space="preserve"><value>לא נפתחו</value></data>
+  <data name="Donation.Guest" xml:space="preserve"><value>אורח</value></data>
+  <data name="Members.Donations" xml:space="preserve"><value>תרומות</value></data>
+  <data name="MyDonations.Lead" xml:space="preserve"><value>תרומות בדיקה שעשיתם כשהייתם מחוברים.</value></data>
+  <data name="MyDonations.Empty" xml:space="preserve"><value>אין עדיין תרומות.</value></data>
+  <data name="Admin.DonationsNote" xml:space="preserve"><value>מצב בדיקה של Stripe, בלי כסף אמיתי.</value></data>
+  <data name="Admin.TestDonations" xml:space="preserve"><value>תרומות בדיקה</value></data>
+  <data name="Notification.donation_paid" xml:space="preserve"><value>תרומת הבדיקה שלכם התקבלה. תודה.</value></data>
+  <data name="Email.GreetingPlain" xml:space="preserve"><value>שלום,</value></data>
+  <data name="Email.Donation.Subject" xml:space="preserve"><value>קבלה {0} על תרומת הבדיקה שלכם</value></data>
+  <data name="Email.Donation.Body" xml:space="preserve"><value>תודה. תרומת הבדיקה שלכם בסך {0} לקרן הנגיעה הראשונה התקבלה ב-{1}. מספר קבלה: {2}. זהו דמו: הכרטיס לא חויב, הקרן בדיונית, וזו לא קבלה לצורכי מס.</value></data>
+  <data name="Email.Donation.Button" xml:space="preserve"><value>לצפייה בקבלה</value></data>
 </root>

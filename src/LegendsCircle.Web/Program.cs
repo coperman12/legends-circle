@@ -3,6 +3,7 @@ using LegendsCircle.Core.Admin;
 using LegendsCircle.Core.Club;
 using LegendsCircle.Core.Contact;
 using LegendsCircle.Core.Data;
+using LegendsCircle.Core.Donations;
 using LegendsCircle.Core.Email;
 using LegendsCircle.Core.Localization;
 using LegendsCircle.Core.Media;
@@ -11,6 +12,7 @@ using LegendsCircle.Core.Players;
 using LegendsCircle.Data;
 using LegendsCircle.Data.Admin;
 using LegendsCircle.Data.Club;
+using LegendsCircle.Data.Donations;
 using LegendsCircle.Data.Identity;
 using LegendsCircle.Data.Members;
 using LegendsCircle.Data.Players;
@@ -130,6 +132,14 @@ else
     builder.Services.AddSingleton<IEmailSender, SmtpEmailSender>();
 }
 
+// Donations, Stripe test mode only
+var stripe = builder.Configuration.GetSection("Stripe").Get<StripeOptions>() ?? new StripeOptions();
+stripe.RequireTestMode();
+builder.Services.AddSingleton(stripe);
+builder.Services.AddHttpClient<IPaymentGateway, StripeGateway>(client => client.Timeout = TimeSpan.FromSeconds(20));
+builder.Services.AddSingleton<IDonations, DonationRepository>();
+builder.Services.AddScoped<DonationDesk>();
+
 builder.Services.AddScoped<EmailTemplates>();
 builder.Services.AddScoped<AccountMailer>();
 builder.Services.AddScoped<AdminNotifier>();
@@ -184,6 +194,7 @@ app.MapRazorPages().WithStaticAssets();
 app.MapHealthChecks("/health");
 app.MapCultureSwitch();
 app.MapExperienceCalendar();
+app.MapStripeWebhook();
 
 app.Run();
 

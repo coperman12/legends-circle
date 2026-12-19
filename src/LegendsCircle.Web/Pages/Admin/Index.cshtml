@@ -16,6 +16,7 @@
                 ("/admin/inbox", "Admin.NewMessages", counts.NewMessages),
                 ("/admin/members", "Admin.MembersCount", counts.Members),
                 ("/admin/members", "Members.InnerCircle", counts.InnerCircle),
+                ("/admin/donations", "Admin.TestDonations", counts.Donations),
             })
             {
                 <a class="card stat" href="@href"><strong>@value</strong><span>@T[key]</span></a>

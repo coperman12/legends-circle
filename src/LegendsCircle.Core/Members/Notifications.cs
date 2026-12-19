@@ -9,8 +9,10 @@ public static class NotificationKinds
     public const string InnerCircleGranted = "inner_circle_granted";
     public const string InnerCircleRemoved = "inner_circle_removed";
 
+    public const string DonationPaid = "donation_paid";
+
     public static readonly IReadOnlyList<string> All =
-        [BookingApproved, BookingWaitlisted, BookingDeclined, BookingPromoted, InnerCircleGranted, InnerCircleRemoved];
+        [BookingApproved, BookingWaitlisted, BookingDeclined, BookingPromoted, InnerCircleGranted, InnerCircleRemoved, DonationPaid];
 }
 
 public enum NotificationFilter { All, Unread, Important }

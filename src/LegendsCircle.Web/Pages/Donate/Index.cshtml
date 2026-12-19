@@ -1,0 +1,87 @@
+@page "/donate"
+@using LegendsCircle.Core.Donations
+@model LegendsCircle.Web.Pages.Donate.IndexModel
+@{
+    ViewData["Title"] = T["Donate.Title"].Value;
+}
+
+<section class="hero hero--compact">
+    <div class="container hero__inner">
+        <p class="eyebrow eyebrow--gold">@T["Donate.Eyebrow"]</p>
+        <h1 class="display">@T["Donate.Title"]</h1>
+        <p class="lead">@T["Donate.Lead"]</p>
+    </div>
+</section>
+
+<section class="section section--tight">
+    <div class="container donate">
+        <div>
+            @if (Model.Cancelled)
+            {
+                <div class="alert alert--info spaced-below" role="status">@T["Donate.Cancelled"]</div>
+            }
+            <div class="alert alert--warning spaced-below" role="note">
+                <span class="alert__title">@T["Donate.TestTitle"]</span>
+                @T["Donate.TestText"] <bdi class="card-number">4242 4242 4242 4242</bdi>
+            </div>
+
+            @if (Model.IsOpen)
+            {
+                <form class="card" method="post">
+                    <div asp-validation-summary="ModelOnly" class="form-errors"></div>
+                    <fieldset class="choices amounts">
+                        <legend class="field__label">@T["Donate.Amount"]</legend>
+                        <div class="amounts__list">
+                            @foreach (var euros in DonationRules.Presets)
+                            {
+                                <label class="amount">
+                                    <input type="radio" name="Input.Choice" value="@euros" checked="@(Model.Input.Choice == euros.ToString())" />
+                                    <span><bdi>@Money.Euros(euros * 100)</bdi></span>
+                                </label>
+                            }
+                            <label class="amount">
+                                <input type="radio" name="Input.Choice" value="@IndexModel.Other" checked="@(Model.Input.Choice == IndexModel.Other)" />
+                                <span>@T["Donate.Other"]</span>
+                            </label>
+                        </div>
+                        <div class="field amounts__custom">
+                            <label class="field__label" asp-for="Input.Custom">@T["Donate.Custom"]</label>
+                            <input class="input" asp-for="Input.Custom" type="number" inputmode="numeric" min="@DonationRules.MinEuros" max="@DonationRules.MaxEuros" step="1" />
+                            <span class="field__error" asp-validation-for="Input.Custom"></span>
+                        </div>
+                    </fieldset>
+                    @if (!User.IsMember())
+                    {
+                        <div class="field">
+                            <label class="field__label" asp-for="Input.Name">@T["Donate.Name"]</label>
+                            <input class="input" asp-for="Input.Name" type="text" autocomplete="name" />
+                            <span class="field__error" asp-validation-for="Input.Name"></span>
+                        </div>
+                    }
+                    <partial name="_Honeypot" />
+                    <button class="btn btn--gold btn--lg btn--block" type="submit">@T["Donate.Submit"]</button>
+                    <p class="field__hint donate__hint">@T["Donate.SubmitHint"]</p>
+                </form>
+            }
+            else
+            {
+                <div class="card locked"><p>@T["Donate.Closed"]</p></div>
+            }
+        </div>
+
+        <aside>
+            <h2>@T["Donate.UseTitle"]</h2>
+            <ul class="uses">
+                @foreach (var euros in new[] { 10, 25, 100 })
+                {
+                    <li><strong><bdi>@Money.Euros(euros * 100)</bdi></strong><span>@T["Donate.Use." + euros]</span></li>
+                }
+            </ul>
+            @if (Model.Totals.Count > 0)
+            {
+                <p class="donate__total"><strong><bdi>@Money.Euros(Model.Totals.Cents)</bdi></strong> @T["Donate.Total", Model.Totals.Count]</p>
+            }
+            <p class="source-note">@T["Donate.Fiction"]</p>
+        </aside>
+    </div>
+</section>

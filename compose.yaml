@@ -31,6 +31,9 @@ services:
       Smtp__Port: "1025"
       Smtp__UseStartTls: "false"
       Site__AdminEmail: admin@legends.test
+      # Optional. Without a key the donation form is closed.
+      Stripe__SecretKey: ${STRIPE_SECRET_KEY:-}
+      Stripe__WebhookSecret: ${STRIPE_WEBHOOK_SECRET:-}
     ports:
       - "127.0.0.1:8080:8080"
     volumes:

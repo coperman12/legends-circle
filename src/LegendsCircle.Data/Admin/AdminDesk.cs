@@ -28,7 +28,8 @@ public sealed class AdminDesk(IDbConnectionFactory connections, TimeProvider clo
                     + (SELECT COUNT(*) FROM partner_requests WHERE status = 'new')
                     + (SELECT COUNT(*) FROM memorabilia_requests WHERE status = 'new') AS NewMessages,
                 (SELECT COUNT(*) FROM users WHERE email_confirmed = 1) AS Members,
-                (SELECT COUNT(*) FROM users u WHERE {IsInnerCircle}) AS InnerCircle
+                (SELECT COUNT(*) FROM users u WHERE {IsInnerCircle}) AS InnerCircle,
+                (SELECT COUNT(*) FROM donations WHERE status = 'paid') AS Donations
             """, cancellationToken: cancellationToken));
     }
 

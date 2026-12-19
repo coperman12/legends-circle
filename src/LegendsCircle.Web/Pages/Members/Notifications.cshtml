@@ -52,6 +52,10 @@
                             {
                                 <a href="/experiences/@item.ExperienceSlug">@T["Notifications.Open"]</a>
                             }
+                            else if (item.Kind == NotificationKinds.DonationPaid)
+                            {
+                                <a href="/members/donations">@T["Members.Donations"]</a>
+                            }
                         </p>
                         <p class="row-card__meta">@item.CreatedAt.ToString("d MMMM yyyy")</p>
                     </div>

@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Net;
 using LegendsCircle.Core.Admin;
 using LegendsCircle.Core.Club;
+using LegendsCircle.Core.Donations;
 using LegendsCircle.Core.Members;
 using LegendsCircle.Web;
 using LegendsCircle.Web.Infrastructure;
@@ -12,7 +13,7 @@ namespace LegendsCircle.Tests;
 
 public class AdminTests(MySqlSiteFactory site) : IClassFixture<MySqlSiteFactory>
 {
-    private static readonly string[] Pages = ["/admin", "/admin/bookings", "/admin/members", "/admin/inbox", "/admin/audit"];
+    private static readonly string[] Pages = ["/admin", "/admin/bookings", "/admin/members", "/admin/inbox", "/admin/donations", "/admin/audit"];
 
     private async Task<string> UserIdAsync(string email) =>
         (await site.ScalarAsync<string>("SELECT id FROM users WHERE email = @email", new { email }))!;
@@ -172,6 +173,7 @@ public class AdminTests(MySqlSiteFactory site) : IClassFixture<MySqlSiteFactory>
             .. Enum.GetNames<BookingDecisionResult>().Select(r => $"Admin.Decision.{r}"),
             .. Enum.GetNames<NotificationFilter>().Select(f => $"Notifications.Filter.{f}"),
             .. NotificationKinds.All.Select(k => $"Notification.{k}"),
+            .. DonationStatuses.All.Select(d => $"Donation.Status.{d}"),
             .. AuditActions.All.Select(a => $"Audit.{a}"),
             .. MessageSources.All.Select(s => $"Admin.Source.{s}"),
         ];

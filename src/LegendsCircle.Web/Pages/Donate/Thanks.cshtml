@@ -1,0 +1,40 @@
+@page "/donate/thanks"
+@using LegendsCircle.Core.Donations
+@model LegendsCircle.Web.Pages.Donate.ThanksModel
+@{
+    var donation = Model.Donation;
+    var paid = donation.Status == DonationStatuses.Paid;
+    ViewData["Title"] = T[paid ? "Donate.ThanksTitle" : "Donate.WaitingTitle"].Value;
+}
+
+<section class="section">
+    <div class="container container--narrow">
+        <p class="eyebrow">@T["Donate.Eyebrow"]</p>
+        <h1>@ViewData["Title"]</h1>
+        @if (paid)
+        {
+            <p class="lead">@T["Donate.ThanksLead"]</p>
+            <dl class="facts card">
+                <div><dt>@T["Donate.Amount"]</dt><dd><bdi>@donation.Amount</bdi></dd></div>
+                <div><dt>@T["Donate.Date"]</dt><dd>@donation.PaidAt!.Value.ToString("d MMMM yyyy")</dd></div>
+                <div><dt>@T["Donate.Receipt"]</dt><dd><bdi>@donation.Number</bdi></dd></div>
+            </dl>
+            <p class="source-note">@T["Donate.ReceiptNote"]</p>
+        }
+        else
+        {
+            <p class="lead">@T["Donate.WaitingLead"]</p>
+        }
+        <div class="button-row spaced">
+            @if (!paid)
+            {
+                <a class="btn btn--primary" href="@(HttpContext.Request.Path + HttpContext.Request.QueryString)">@T["Donate.CheckAgain"]</a>
+            }
+            @if (User.IsMember())
+            {
+                <a class="btn btn--outline" href="/members/donations">@T["Members.Donations"]</a>
+            }
+            <a class="btn btn--outline" href="/experiences">@T["Home.CtaExplore"]</a>
+        </div>
+    </div>
+</section>
