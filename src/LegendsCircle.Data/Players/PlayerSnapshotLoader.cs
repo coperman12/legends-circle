@@ -1,4 +1,3 @@
-using System.Security.Cryptography;
 using System.Text.Json;
 using Dapper;
 using LegendsCircle.Core.Data;
@@ -12,13 +11,7 @@ public sealed class PlayerSnapshotLoader(IDbConnectionFactory connections, ILogg
 {
     private const string Name = "players";
 
-    public static byte[] ReadEmbedded()
-    {
-        using var stream = typeof(PlayerSnapshotLoader).Assembly.GetManifestResourceStream("players.json")!;
-        using var buffer = new MemoryStream();
-        stream.CopyTo(buffer);
-        return buffer.ToArray();
-    }
+    public static byte[] ReadEmbedded() => EmbeddedData.Read("players.json");
 
     public static PlayerSnapshot Parse(byte[] content) =>
         JsonSerializer.Deserialize<PlayerSnapshot>(content, JsonSerializerOptions.Web)!;
@@ -26,9 +19,9 @@ public sealed class PlayerSnapshotLoader(IDbConnectionFactory connections, ILogg
     public async Task LoadAsync(CancellationToken cancellationToken = default)
     {
         var content = ReadEmbedded();
-        var hash = Convert.ToHexStringLower(SHA256.HashData(content));
+        var hash = EmbeddedData.Hash(content);
         await using var db = await connections.OpenAsync(cancellationToken);
-        if (await db.ExecuteScalarAsync<string?>("SELECT content_hash FROM data_snapshots WHERE name = @Name", new { Name }) == hash)
+        if (await DataSnapshots.IsLoadedAsync(db, Name, hash))
         {
             return;
         }
@@ -80,10 +73,7 @@ public sealed class PlayerSnapshotLoader(IDbConnectionFactory connections, ILogg
         await db.ExecuteAsync("INSERT INTO player_awards (player_id, award_id, year) VALUES (@PlayerId, @Award, @Year)",
             snapshot.Players.SelectMany(p => p.Awards.Select(a => new { PlayerId = ids[p.WikidataId], a.Award, a.Year })), transaction);
 
-        await db.ExecuteAsync("""
-            INSERT INTO data_snapshots (name, content_hash) VALUES (@Name, @hash) AS n
-            ON DUPLICATE KEY UPDATE content_hash = n.content_hash
-            """, new { Name, hash }, transaction);
+        await DataSnapshots.MarkLoadedAsync(db, transaction, Name, hash);
         await transaction.CommitAsync(cancellationToken);
         logger.LogInformation("Players snapshot loaded: {Count} players", snapshot.Players.Count);
     }

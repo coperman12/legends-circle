@@ -13,7 +13,7 @@
         {
             <figure class="player-hero__photo">
                 <img src="/media/players/@player.PhotoFile" alt="@name" />
-                <figcaption><partial name="_PhotoCredit" model="(PlayerCard)player" /></figcaption>
+                <figcaption><partial name="_PhotoCredit" model="player" /></figcaption>
             </figure>
         }
         <div>
@@ -37,7 +37,7 @@
 <section class="section section--tight">
     <div class="container container--narrow">
         <h2>@T["Player.Career"]</h2>
-        @if (Model.IsMember)
+        @if (User.IsMember())
         {
             @foreach (var group in player.Career.GroupBy(c => c.IsNational))
             {
@@ -52,13 +52,7 @@
         }
         else
         {
-            <div class="card locked">
-                <p>@T["Player.Locked"]</p>
-                <div class="button-row">
-                    <a class="btn btn--gold" href="/account/register">@T["Home.CtaJoin"]</a>
-                    <a class="btn btn--outline" href="/account/login?returnUrl=/legends/@player.Slug">@T["Nav.Login"]</a>
-                </div>
-            </div>
+            <partial name="_JoinBox" model="@("Player.Locked")" />
         }
         <p class="source-note">
             @T["Player.Source"]
@@ -68,3 +62,32 @@
         <p><a href="/legends">@T["Player.Back"]</a></p>
     </div>
 </section>
+
+@if (Model.Experiences.Count > 0)
+{
+    <section class="band band--chalk">
+        <div class="container">
+            <h2>@T["Player.Experiences"]</h2>
+            <div class="grid grid--cards">
+                @foreach (var experience in Model.Experiences)
+                {
+                    <partial name="_ExperienceCard" model="experience" />
+                }
+            </div>
+        </div>
+    </section>
+}
+@if (Model.Articles.Count > 0)
+{
+    <section class="section section--tight">
+        <div class="container">
+            <h2>@T["Player.Articles"]</h2>
+            <div class="grid grid--cards">
+                @foreach (var article in Model.Articles)
+                {
+                    <partial name="_ArticleCard" model="article" />
+                }
+            </div>
+        </div>
+    </section>
+}

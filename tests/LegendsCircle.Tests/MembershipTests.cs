@@ -55,18 +55,14 @@ public sealed class MySqlSiteFactory : WebApplicationFactory<Program>, IAsyncLif
 
 public partial class MembershipTests(MySqlSiteFactory site) : IClassFixture<MySqlSiteFactory>
 {
-    private const string Password = "eleven players";
+    private const string Password = SiteBrowser.Password;
 
-    private HttpClient Browser() => site.CreateClient(new WebApplicationFactoryClientOptions { AllowAutoRedirect = false });
+    private HttpClient Browser() => site.Browser();
 
     private static string NewEmail() => $"fan-{Guid.NewGuid():N}@legends.test";
 
-    private static async Task<HttpResponseMessage> PostAsync(HttpClient browser, string url, Dictionary<string, string> form)
-    {
-        var html = await browser.GetStringAsync(url);
-        form["__RequestVerificationToken"] = AntiforgeryToken().Match(html).Groups[1].Value;
-        return await browser.PostAsync(url, new FormUrlEncodedContent(form));
-    }
+    private static Task<HttpResponseMessage> PostAsync(HttpClient browser, string url, Dictionary<string, string> form) =>
+        browser.PostFormAsync(url, form);
 
     private static Task<HttpResponseMessage> RegisterAsync(HttpClient browser, string email, string password = Password) =>
         PostAsync(browser, "/account/register", new()
@@ -109,7 +105,7 @@ public partial class MembershipTests(MySqlSiteFactory site) : IClassFixture<MySq
         Assert.Equal("Member", await site.ScalarAsync<string>(
             "SELECT r.name FROM roles r JOIN user_roles ur ON ur.role_id = r.id JOIN users u ON u.id = ur.user_id WHERE u.email = @email", new { email }));
 
-        var token = AntiforgeryToken().Match(members).Groups[1].Value;
+        var token = SiteBrowser.TokenIn(members);
         await browser.PostAsync("/account/logout", new FormUrlEncodedContent([new("__RequestVerificationToken", token)]));
         Assert.Equal(HttpStatusCode.Redirect, (await browser.GetAsync("/members")).StatusCode);
     }
@@ -255,9 +251,6 @@ public partial class MembershipTests(MySqlSiteFactory site) : IClassFixture<MySq
         Assert.Contains("dir=\"rtl\"", site.LastEmailTo(email).HtmlBody);
         Assert.Equal("he", await site.ScalarAsync<string>("SELECT preferred_culture FROM users WHERE email = @email", new { email }));
     }
-
-    [GeneratedRegex("name=\"__RequestVerificationToken\" type=\"hidden\" value=\"([^\"]+)\"")]
-    private static partial Regex AntiforgeryToken();
 
     [GeneratedRegex(@"https?://\S+")]
     private static partial Regex Link();

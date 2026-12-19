@@ -1,0 +1,5 @@
+@model string
+@foreach (var paragraph in Model.Split(LocalizedText.ParagraphBreak))
+{
+    <p>@paragraph</p>
+}

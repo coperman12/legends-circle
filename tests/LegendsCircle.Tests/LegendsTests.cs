@@ -1,5 +1,6 @@
 using System.Net;
 using LegendsCircle.Core.Players;
+using LegendsCircle.Data.Club;
 using LegendsCircle.Data.Players;
 using Microsoft.Extensions.DependencyInjection;
 
@@ -97,7 +98,7 @@ public class LegendsTests(MySqlSiteFactory site) : IClassFixture<MySqlSiteFactor
     {
         var html = await site.CreateClient().GetStringAsync($"/credits?culture={culture}");
 
-        Assert.Equal(100, html.Split("class=\"photo-credit\"").Length - 1);
+        Assert.Equal(100 + ClubSnapshotLoader.ReadMedia().Count, html.Split("class=\"photo-credit\"").Length - 1);
     }
 
     [Fact]

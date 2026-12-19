@@ -1,0 +1,2 @@
+- `globe.gl.min.js`: [globe.gl](https://github.com/vasturiano/globe.gl) 2.46.2, MIT. Unmodified.
+- `land.json`: country outlines from [world-atlas](https://github.com/topojson/world-atlas) 2.0.2 (ISC), made from Natural Earth (public domain). Converted from TopoJSON to GeoJSON, cut at the antimeridian, without Antarctica and without names.

@@ -98,7 +98,7 @@
   <data name="Denied.Title" xml:space="preserve"><value>אין גישה לעמוד הזה</value></data>
   <data name="Denied.Lead" xml:space="preserve"><value>לחשבון שלכם אין הרשאה לעמוד הזה.</value></data>
   <data name="Members.Welcome" xml:space="preserve"><value>שלום, {0}</value></data>
-  <data name="Members.Lead" xml:space="preserve"><value>חוויות, שותפים והטבות ייפתחו כאן בקרוב.</value></data>
+  <data name="Members.Lead" xml:space="preserve"><value>מה קורה במועדון בקרוב, ההטבות שלך והכתבות האחרונות.</value></data>
   <data name="Members.Member" xml:space="preserve"><value>חבר מועדון</value></data>
   <data name="Members.InnerCircle" xml:space="preserve"><value>Inner Circle</value></data>
   <data name="Members.Since" xml:space="preserve"><value>חברות מאז</value></data>
@@ -151,4 +151,88 @@
   <data name="Player.Wikipedia" xml:space="preserve"><value>עוד בוויקיפדיה</value></data>
   <data name="Player.Back" xml:space="preserve"><value>חזרה לכל האגדות</value></data>
   <data name="Credits.Photos" xml:space="preserve"><value>תמונות</value></data>
+  <data name="Experiences.Eyebrow" xml:space="preserve"><value>ברחבי העולם</value></data>
+  <data name="Experiences.Lead" xml:space="preserve"><value>ארוחות, משחקי אגדות, סיורים באצטדיונים וצפייה משותפת בגמר, בערים שעשו את הכדורגל.</value></data>
+  <data name="Experiences.SeeAll" xml:space="preserve"><value>לרשימה</value></data>
+  <data name="Experiences.Kind" xml:space="preserve"><value>סוג</value></data>
+  <data name="Experiences.City" xml:space="preserve"><value>עיר</value></data>
+  <data name="Experiences.When" xml:space="preserve"><value>מתי</value></data>
+  <data name="Experiences.Upcoming" xml:space="preserve"><value>עתידיות</value></data>
+  <data name="Experiences.Past" xml:space="preserve"><value>שהסתיימו</value></data>
+  <data name="Experiences.Count" xml:space="preserve"><value>חוויות: {0}</value></data>
+  <data name="Experiences.Empty" xml:space="preserve"><value>לא נמצאה חוויה מתאימה. אפשר להסיר חלק מהסינון.</value></data>
+  <data name="Experiences.Fiction" xml:space="preserve"><value>כל החוויות בדיוניות. השחקנים והמקומות שמוזכרים כאן אינם קשורים לאתר הדמו.</value></data>
+  <data name="Experience.Kind.dinner" xml:space="preserve"><value>ארוחת ערב</value></data>
+  <data name="Experience.Kind.match" xml:space="preserve"><value>משחק אגדות</value></data>
+  <data name="Experience.Kind.tour" xml:space="preserve"><value>סיור באצטדיון</value></data>
+  <data name="Experience.Kind.screening" xml:space="preserve"><value>צפייה בגמר</value></data>
+  <data name="Experience.ComingSoon" xml:space="preserve"><value>בקרוב</value></data>
+  <data name="Experience.Ended" xml:space="preserve"><value>הסתיים</value></data>
+  <data name="Experience.InnerCircleOnly" xml:space="preserve"><value>ל-Inner Circle בלבד</value></data>
+  <data name="Experience.Date" xml:space="preserve"><value>תאריך</value></data>
+  <data name="Experience.Time" xml:space="preserve"><value>התחלה</value></data>
+  <data name="Experience.LocalTime" xml:space="preserve"><value>שעון מקומי, {0}</value></data>
+  <data name="Experience.Duration" xml:space="preserve"><value>משך</value></data>
+  <data name="Experience.Hours" xml:space="preserve"><value>{0} שעות</value></data>
+  <data name="Experience.Venue" xml:space="preserve"><value>מקום</value></data>
+  <data name="Experience.Places" xml:space="preserve"><value>מקומות</value></data>
+  <data name="Experience.Hosts" xml:space="preserve"><value>המארחים</value></data>
+  <data name="Experience.Programme" xml:space="preserve"><value>התוכנית</value></data>
+  <data name="Experience.Locked" xml:space="preserve"><value>השעה, המקום והתוכנית פתוחים לחברי המועדון. ההצטרפות חינם.</value></data>
+  <data name="Experience.LockedInner" xml:space="preserve"><value>השעה, המקום והתוכנית פתוחים לחברי ה-Inner Circle.</value></data>
+  <data name="Experience.RequestsSoon" xml:space="preserve"><value>בקשות השתתפות ייפתחו כאן בקרוב.</value></data>
+  <data name="Experience.Back" xml:space="preserve"><value>חזרה לכל החוויות</value></data>
+  <data name="Partners.Eyebrow" xml:space="preserve"><value>החברים של המועדון</value></data>
+  <data name="Partners.Lead" xml:space="preserve"><value>מלונות, מסעדות, מסעות ובעלי מלאכה שדואגים לחברים שלנו.</value></data>
+  <data name="Partners.Category" xml:space="preserve"><value>קטגוריה</value></data>
+  <data name="Partners.Fiction" xml:space="preserve"><value>כל השותפים וההטבות בדיוניים. התמונות להמחשה ואינן מציגות את השותפים.</value></data>
+  <data name="Partner.Category.hotels" xml:space="preserve"><value>מלונות</value></data>
+  <data name="Partner.Category.dining" xml:space="preserve"><value>מסעדות</value></data>
+  <data name="Partner.Category.travel" xml:space="preserve"><value>נסיעות</value></data>
+  <data name="Partner.Category.brands" xml:space="preserve"><value>מותגים</value></data>
+  <data name="Partner.Category.culture" xml:space="preserve"><value>תרבות</value></data>
+  <data name="Partner.Benefits" xml:space="preserve"><value>הטבות לחברים</value></data>
+  <data name="Partner.Locked" xml:space="preserve"><value>קודי ההטבות פתוחים לחברי המועדון. ההצטרפות חינם.</value></data>
+  <data name="Partner.Back" xml:space="preserve"><value>חזרה לכל השותפים</value></data>
+  <data name="PartnerForm.Title" xml:space="preserve"><value>הצטרפות כשותף</value></data>
+  <data name="PartnerForm.Lead" xml:space="preserve"><value>ספרו לנו מי אתם ומה תרצו להציע לחברי המועדון.</value></data>
+  <data name="PartnerForm.Offer" xml:space="preserve"><value>מה תרצו להציע</value></data>
+  <data name="PartnerForm.SentTitle" xml:space="preserve"><value>הבקשה התקבלה</value></data>
+  <data name="PartnerForm.SentText" xml:space="preserve"><value>תודה. נקרא ונחזור אליכם.</value></data>
+  <data name="Field.Company" xml:space="preserve"><value>חברה</value></data>
+  <data name="Field.Category" xml:space="preserve"><value>קטגוריה</value></data>
+  <data name="Benefits.Lead" xml:space="preserve"><value>מציגים את הקוד לשותף בעת ההזמנה.</value></data>
+  <data name="Benefit.Code" xml:space="preserve"><value>קוד:</value></data>
+  <data name="Benefit.MembersOnly" xml:space="preserve"><value>הקוד לחברים</value></data>
+  <data name="Benefit.InnerCircle" xml:space="preserve"><value>ל-Inner Circle</value></data>
+  <data name="Benefit.ValidUntil" xml:space="preserve"><value>בתוקף עד {0}</value></data>
+  <data name="Memorabilia.Eyebrow" xml:space="preserve"><value>מהוויטרינה של המועדון</value></data>
+  <data name="Memorabilia.Lead" xml:space="preserve"><value>פריטים מהאוסף, לצפייה ולבקשה. שום דבר כאן לא נמכר.</value></data>
+  <data name="Memorabilia.Request" xml:space="preserve"><value>אני רוצה לשמוע עוד</value></data>
+  <data name="Memorabilia.Requested" xml:space="preserve"><value>הבקשה נשלחה</value></data>
+  <data name="Memorabilia.SentTitle" xml:space="preserve"><value>הבקשה התקבלה</value></data>
+  <data name="Memorabilia.SentText" xml:space="preserve"><value>הקונסיירז' יכתוב לך לגביה.</value></data>
+  <data name="Memorabilia.Fiction" xml:space="preserve"><value>האוסף בדיוני. התמונות להמחשה, והפריטים שבהן שייכים לאחרים.</value></data>
+  <data name="Journal.Eyebrow" xml:space="preserve"><value>סיפורים מהמשחק</value></data>
+  <data name="Journal.Lead" xml:space="preserve"><value>הימים, השערים והאנשים שמאחורי האגדות.</value></data>
+  <data name="Journal.Video" xml:space="preserve"><value>עם סרטון</value></data>
+  <data name="Journal.Play" xml:space="preserve"><value>הפעלת הסרטון מערוץ {0}</value></data>
+  <data name="Journal.PlayNote" xml:space="preserve"><value>הסרטון מופעל מ-YouTube, שיקבל את כתובת ה-IP שלך.</value></data>
+  <data name="Journal.Locked" xml:space="preserve"><value>הכתבה המלאה פתוחה לחברי המועדון. ההצטרפות חינם.</value></data>
+  <data name="Journal.About" xml:space="preserve"><value>על</value></data>
+  <data name="Journal.Source" xml:space="preserve"><value>העובדות נבדקו מול ויקיפדיה</value></data>
+  <data name="Journal.Back" xml:space="preserve"><value>חזרה למגזין</value></data>
+  <data name="Members.Nav" xml:space="preserve"><value>אזור החברים</value></data>
+  <data name="Members.Overview" xml:space="preserve"><value>סקירה</value></data>
+  <data name="Members.Benefits" xml:space="preserve"><value>הטבות</value></data>
+  <data name="Members.Memorabilia" xml:space="preserve"><value>אספנות</value></data>
+  <data name="Members.NextExperiences" xml:space="preserve"><value>החוויות הקרובות</value></data>
+  <data name="Members.LatestArticles" xml:space="preserve"><value>מהמגזין</value></data>
+  <data name="Members.SeeAll" xml:space="preserve"><value>הכול</value></data>
+  <data name="Members.Details" xml:space="preserve"><value>הפרטים שלך</value></data>
+  <data name="Player.Experiences" xml:space="preserve"><value>חוויות</value></data>
+  <data name="Player.Articles" xml:space="preserve"><value>במגזין</value></data>
+  <data name="Credits.Places" xml:space="preserve"><value>מקומות וחפצים</value></data>
+  <data name="Journal.Watch" xml:space="preserve"><value>לצפייה בסרטון בערוץ {0}</value></data>
+  <data name="Journal.WatchNote" xml:space="preserve"><value>נפתח ב-YouTube.</value></data>
 </root>

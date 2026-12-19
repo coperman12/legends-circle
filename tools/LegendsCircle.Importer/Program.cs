@@ -1,22 +1,22 @@
 // Builds data/players.json and the player photos from data/selection.json.
 // Facts come from Wikidata (CC0). Photos come from Wikimedia Commons and are kept only under a free licence.
-// Usage: dotnet run --project tools/LegendsCircle.Importer   (from the repository root)
+// Usage, from the repository root:
+//   dotnet run --project tools/LegendsCircle.Importer           players: data/selection.json -> data/players.json
+//   dotnet run --project tools/LegendsCircle.Importer -- club   club photos: data/club.json -> data/media.json
 
 using System.Globalization;
-using System.Net;
 using System.Text;
 using System.Text.Encodings.Web;
 using System.Text.Json;
 using System.Text.Json.Nodes;
 using System.Text.RegularExpressions;
+using LegendsCircle.Core.Club;
 using LegendsCircle.Core.Players;
 using LegendsCircle.Importer;
 
 const string Wikipedia = "https://en.wikipedia.org/w/api.php";
 const string Wikidata = "https://www.wikidata.org/w/api.php";
-const string Commons = "https://commons.wikimedia.org/w/api.php";
 const string Footballer = "Q937857";
-const string PhotoFolder = "src/LegendsCircle.Web/wwwroot/media/players";
 
 var json = new JsonSerializerOptions(JsonSerializerDefaults.Web)
 {
@@ -26,6 +26,20 @@ var json = new JsonSerializerOptions(JsonSerializerDefaults.Web)
 var selection = JsonSerializer.Deserialize<Selection>(File.ReadAllText("data/selection.json"), json)!;
 using var wiki = new WikiClient(Environment.GetEnvironmentVariable("IMPORT_USER_AGENT") ?? "football-data-import/1.0");
 var problems = new List<string>();
+var importer = new PhotoImporter(wiki, problems);
+
+if (args is ["club"])
+{
+    var club = JsonSerializer.Deserialize<ClubSnapshot>(File.ReadAllText("data/club.json"), json)!;
+    var media = await importer.ImportAsync(
+        club.Media.ToDictionary(m => m.Key, m => m.Value.Commons),
+        club.Media.Where(m => m.Value.Author is not null).ToDictionary(m => m.Key, m => m.Value.Author!),
+        "src/LegendsCircle.Web/wwwroot/media/club", 960);
+    File.WriteAllText("data/media.json",
+        JsonSerializer.Serialize(new SortedDictionary<string, PhotoEntry>(media, StringComparer.Ordinal), json) + "\n");
+    Console.WriteLine($"{media.Count} club photos");
+    return Report();
+}
 
 // 1. Article titles -> Wikidata ids
 var ids = new Dictionary<string, string>();
@@ -135,62 +149,21 @@ foreach (var choice in selection.Players)
 }
 
 // 3. Photos with author and licence
-Directory.CreateDirectory(PhotoFolder);
-var photos = new Dictionary<string, PhotoEntry>();
 var authors = selection.Photos.Where(p => p.Value.Author is not null).ToDictionary(p => SlugOf(p.Key), p => p.Value.Author!);
-foreach (var batch in photoFiles.Chunk(50))
-{
-    var result = await wiki.GetJsonAsync(Commons, ("action", "query"), ("prop", "imageinfo"),
-        ("iiprop", "url|extmetadata|mime"), ("iiurlwidth", "500"), ("titles", string.Join('|', batch.Select(b => "File:" + b.Value))));
-    var pages = result["query"]!["pages"]!.AsArray().ToDictionary(p => Normalize((string)p!["title"]!), p => p!);
-    foreach (var (slug, file) in batch)
-    {
-        if (!pages.TryGetValue(Normalize("File:" + file), out var page) || page["imageinfo"]?[0] is not { } info)
-        {
-            problems.Add($"{slug}: photo '{file}' not found on Commons");
-            continue;
-        }
-
-        var meta = info["extmetadata"]!;
-        var license = PlainText(meta["LicenseShortName"]);
-        var author = authors.GetValueOrDefault(slug) ?? CleanAuthor(PlainText(meta["Artist"]));
-        if (author.Length > 120)
-        {
-            problems.Add($"{slug}: the author text needs a short version");
-        }
-
-        if (!IsFree(license))
-        {
-            problems.Add($"{slug}: licence '{license}' is not accepted");
-            continue;
-        }
-
-        var extension = (string)info["mime"]! switch { "image/jpeg" or "image/tiff" => ".jpg", "image/png" => ".png", _ => null };
-        if (extension is null)
-        {
-            problems.Add($"{slug}: unsupported photo type {info["mime"]}");
-            continue;
-        }
-
-        var target = Path.Combine(PhotoFolder, slug + extension);
-        if (!File.Exists(target))
-        {
-            await File.WriteAllBytesAsync(target, await wiki.GetBytesAsync((string)info["thumburl"]!));
-            await Task.Delay(300);
-        }
-
-        photos[slug] = new PhotoEntry(slug + extension, (string)info["descriptionurl"]!,
-            author.Length == 0 ? "Unknown author" : author, license, (string?)meta["LicenseUrl"]?["value"]);
-    }
-}
+var photos = await importer.ImportAsync(photoFiles, authors, "src/LegendsCircle.Web/wwwroot/media/players", 500);
 
 var snapshot = new PlayerSnapshot(selection.Countries, teams, selection.Awards.ToDictionary(a => a.Key, a => new LocalizedName(a.Value.En, a.Value.He)),
     entries.Select(e => e with { Photo = photos.GetValueOrDefault(e.Slug) }).ToList());
 File.WriteAllText("data/players.json", JsonSerializer.Serialize(snapshot, json) + "\n");
 
 Console.WriteLine($"{entries.Count} players, {photos.Count} photos, {teams.Count} teams");
-problems.ForEach(p => Console.WriteLine("! " + p));
-return problems.Count == 0 ? 0 : 1;
+return Report();
+
+int Report()
+{
+    problems.ForEach(p => Console.WriteLine("! " + p));
+    return problems.Count == 0 ? 0 : 1;
+}
 
 async Task<Dictionary<string, JsonNode>> EntitiesAsync(IEnumerable<string> entityIds, string props)
 {
@@ -289,18 +262,7 @@ static bool IsNotSenior(string team) => Regex.IsMatch(team,
     @"under-\d+|youth|reserves|academy|juvenil|castilla|olympic football|amateur football|schools|beach|national (association )?football B|\bB national|\b(II|B|C)$|atlètic$",
     RegexOptions.IgnoreCase);
 
-static string CleanAuthor(string author) =>
-    Regex.Replace(author, @"^Unknown( author)?( Unknown( author)?)+$", "Unknown author").Replace(" ( talk )", "");
-
 static string SlugOf(string article) => Slug(Regex.Replace(article, @"\s*\(.*\)$", ""));
-
-static bool IsFree(string license) =>
-    Regex.IsMatch(license, @"^(CC0|CC BY(-SA)? \d|Public domain|PD|No restrictions|Attribution$|KOGL)", RegexOptions.IgnoreCase);
-
-static string PlainText(JsonNode? field) => Regex.Replace(
-    WebUtility.HtmlDecode(Regex.Replace((string?)field?["value"] ?? "", "<[^>]+>", " ")), @"\s+", " ").Trim();
-
-static string Normalize(string title) => title.Replace('_', ' ').Normalize(NormalizationForm.FormC);
 
 static string Slug(string name)
 {

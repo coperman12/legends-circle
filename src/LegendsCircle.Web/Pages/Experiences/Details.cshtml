@@ -1,0 +1,89 @@
+@page "/experiences/{slug}"
+@model LegendsCircle.Web.Pages.Experiences.DetailsModel
+@{
+    var experience = Model.Experience;
+    ViewData["Title"] = experience.Title;
+}
+
+<section class="hero hero--compact">
+    <div class="container hero__inner cover-hero">
+        <div>
+            <p class="eyebrow eyebrow--gold">@T["Experience.Kind." + experience.Kind] · @experience.City</p>
+            <h1 class="display">@experience.Title</h1>
+            <p class="lead">@experience.Summary</p>
+            <p class="badge-row">
+                @if (experience.InnerCircleOnly)
+                {
+                    <span class="badge badge--gold">@T["Experience.InnerCircleOnly"]</span>
+                }
+                @if (experience.IsComingSoon)
+                {
+                    <span class="badge badge--muted">@T["Experience.ComingSoon"]</span>
+                }
+                @if (Model.IsPast)
+                {
+                    <span class="badge badge--muted">@T["Experience.Ended"]</span>
+                }
+            </p>
+        </div>
+        <figure class="cover-hero__photo">
+            <img src="/media/club/@experience.PhotoFile" alt="@experience.City" />
+            <figcaption><partial name="_PhotoCredit" model="experience" /></figcaption>
+        </figure>
+    </div>
+</section>
+
+<section class="section section--tight">
+    <div class="container container--narrow">
+        @if (experience.StartsAtLocal is { } starts)
+        {
+            <dl class="facts card">
+                <div><dt>@T["Experience.Date"]</dt><dd><time datetime="@starts.ToString("yyyy-MM-dd")">@starts.ToString("dddd, d MMMM yyyy")</time></dd></div>
+                <div><dt>@T["Experience.Places"]</dt><dd>@experience.Capacity</dd></div>
+                @if (Model.DetailsOpen)
+                {
+                    <div><dt>@T["Experience.Time"]</dt><dd>@starts.ToString("HH:mm") (@T["Experience.LocalTime", experience.City])</dd></div>
+                    <div><dt>@T["Experience.Duration"]</dt><dd>@T["Experience.Hours", (experience.DurationMinutes!.Value / 60m).ToString("0.#")]</dd></div>
+                    <div><dt>@T["Experience.Venue"]</dt><dd>@experience.Venue</dd></div>
+                }
+            </dl>
+        }
+
+        @if (experience.Hosts.Count > 0)
+        {
+            <h2 class="spaced">@T["Experience.Hosts"]</h2>
+            <div class="player-grid">
+                @foreach (var host in experience.Hosts)
+                {
+                    <article class="player-card">
+                        <a class="player-card__link" href="/legends/@host.Slug">
+                            <img src="/media/players/@host.PhotoFile" alt="" loading="lazy" />
+                            <span class="player-card__text"><strong>@host.Name(Model.Culture)</strong><span>@host.Country(Model.Culture)</span></span>
+                        </a>
+                        <partial name="_PhotoCredit" model="host" />
+                    </article>
+                }
+            </div>
+        }
+
+        <h2 class="spaced">@T[experience.IsComingSoon ? "Experience.ComingSoon" : "Experience.Programme"]</h2>
+        @if (experience.IsComingSoon || Model.DetailsOpen)
+        {
+            <partial name="_Paragraphs" model="experience.Body" />
+            @if (!Model.IsPast && !experience.IsComingSoon)
+            {
+                <div class="alert alert--info">@T["Experience.RequestsSoon"]</div>
+            }
+        }
+        else if (User.IsMember())
+        {
+            <div class="card locked"><p>@T["Experience.LockedInner"]</p></div>
+        }
+        else
+        {
+            <partial name="_JoinBox" model="@("Experience.Locked")" />
+        }
+        <p class="source-note">@T["Experiences.Fiction"]</p>
+        <p><a href="/experiences">@T["Experience.Back"]</a></p>
+    </div>
+</section>

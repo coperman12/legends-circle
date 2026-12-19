@@ -98,7 +98,7 @@
   <data name="Denied.Title" xml:space="preserve"><value>Members of another circle</value></data>
   <data name="Denied.Lead" xml:space="preserve"><value>Your account does not have access to this page.</value></data>
   <data name="Members.Welcome" xml:space="preserve"><value>Welcome, {0}</value></data>
-  <data name="Members.Lead" xml:space="preserve"><value>Experiences, partners and benefits will open here soon.</value></data>
+  <data name="Members.Lead" xml:space="preserve"><value>What is coming up in the club, your benefits and the latest stories.</value></data>
   <data name="Members.Member" xml:space="preserve"><value>Member</value></data>
   <data name="Members.InnerCircle" xml:space="preserve"><value>Inner Circle</value></data>
   <data name="Members.Since" xml:space="preserve"><value>Member since</value></data>
@@ -151,4 +151,88 @@
   <data name="Player.Wikipedia" xml:space="preserve"><value>Read more on Wikipedia</value></data>
   <data name="Player.Back" xml:space="preserve"><value>Back to all legends</value></data>
   <data name="Credits.Photos" xml:space="preserve"><value>Photos</value></data>
+  <data name="Experiences.Eyebrow" xml:space="preserve"><value>Around the world</value></data>
+  <data name="Experiences.Lead" xml:space="preserve"><value>Dinners, legends matches, stadium tours and final screenings, in the cities that made football.</value></data>
+  <data name="Experiences.SeeAll" xml:space="preserve"><value>See the list</value></data>
+  <data name="Experiences.Kind" xml:space="preserve"><value>Type</value></data>
+  <data name="Experiences.City" xml:space="preserve"><value>City</value></data>
+  <data name="Experiences.When" xml:space="preserve"><value>When</value></data>
+  <data name="Experiences.Upcoming" xml:space="preserve"><value>Upcoming</value></data>
+  <data name="Experiences.Past" xml:space="preserve"><value>Past</value></data>
+  <data name="Experiences.Count" xml:space="preserve"><value>Experiences: {0}</value></data>
+  <data name="Experiences.Empty" xml:space="preserve"><value>Nothing matches. Try fewer filters.</value></data>
+  <data name="Experiences.Fiction" xml:space="preserve"><value>All experiences are fictional. The players and venues named here are not connected to this demo.</value></data>
+  <data name="Experience.Kind.dinner" xml:space="preserve"><value>Dinner</value></data>
+  <data name="Experience.Kind.match" xml:space="preserve"><value>Legends match</value></data>
+  <data name="Experience.Kind.tour" xml:space="preserve"><value>Stadium tour</value></data>
+  <data name="Experience.Kind.screening" xml:space="preserve"><value>Final screening</value></data>
+  <data name="Experience.ComingSoon" xml:space="preserve"><value>Coming soon</value></data>
+  <data name="Experience.Ended" xml:space="preserve"><value>Ended</value></data>
+  <data name="Experience.InnerCircleOnly" xml:space="preserve"><value>Inner Circle only</value></data>
+  <data name="Experience.Date" xml:space="preserve"><value>Date</value></data>
+  <data name="Experience.Time" xml:space="preserve"><value>Start</value></data>
+  <data name="Experience.LocalTime" xml:space="preserve"><value>local time in {0}</value></data>
+  <data name="Experience.Duration" xml:space="preserve"><value>Duration</value></data>
+  <data name="Experience.Hours" xml:space="preserve"><value>{0} hours</value></data>
+  <data name="Experience.Venue" xml:space="preserve"><value>Venue</value></data>
+  <data name="Experience.Places" xml:space="preserve"><value>Places</value></data>
+  <data name="Experience.Hosts" xml:space="preserve"><value>Your hosts</value></data>
+  <data name="Experience.Programme" xml:space="preserve"><value>The programme</value></data>
+  <data name="Experience.Locked" xml:space="preserve"><value>The time, the venue and the programme are open to members. Membership is free.</value></data>
+  <data name="Experience.LockedInner" xml:space="preserve"><value>The time, the venue and the programme are open to the Inner Circle.</value></data>
+  <data name="Experience.RequestsSoon" xml:space="preserve"><value>Requests to take part will open here soon.</value></data>
+  <data name="Experience.Back" xml:space="preserve"><value>Back to all experiences</value></data>
+  <data name="Partners.Eyebrow" xml:space="preserve"><value>Friends of the club</value></data>
+  <data name="Partners.Lead" xml:space="preserve"><value>Hotels, tables, journeys and makers that look after our members.</value></data>
+  <data name="Partners.Category" xml:space="preserve"><value>Category</value></data>
+  <data name="Partners.Fiction" xml:space="preserve"><value>All partners and benefits are fictional. Photos are illustrations and do not show the partners.</value></data>
+  <data name="Partner.Category.hotels" xml:space="preserve"><value>Hotels</value></data>
+  <data name="Partner.Category.dining" xml:space="preserve"><value>Dining</value></data>
+  <data name="Partner.Category.travel" xml:space="preserve"><value>Travel</value></data>
+  <data name="Partner.Category.brands" xml:space="preserve"><value>Makers</value></data>
+  <data name="Partner.Category.culture" xml:space="preserve"><value>Culture</value></data>
+  <data name="Partner.Benefits" xml:space="preserve"><value>Benefits for members</value></data>
+  <data name="Partner.Locked" xml:space="preserve"><value>Benefit codes are open to members. Membership is free.</value></data>
+  <data name="Partner.Back" xml:space="preserve"><value>Back to all partners</value></data>
+  <data name="PartnerForm.Title" xml:space="preserve"><value>Become a partner</value></data>
+  <data name="PartnerForm.Lead" xml:space="preserve"><value>Tell us who you are and what you would like to offer our members.</value></data>
+  <data name="PartnerForm.Offer" xml:space="preserve"><value>What you would like to offer</value></data>
+  <data name="PartnerForm.SentTitle" xml:space="preserve"><value>Request received</value></data>
+  <data name="PartnerForm.SentText" xml:space="preserve"><value>Thank you. We will read it and write back.</value></data>
+  <data name="Field.Company" xml:space="preserve"><value>Company</value></data>
+  <data name="Field.Category" xml:space="preserve"><value>Category</value></data>
+  <data name="Benefits.Lead" xml:space="preserve"><value>Show the code to the partner when you book.</value></data>
+  <data name="Benefit.Code" xml:space="preserve"><value>Code:</value></data>
+  <data name="Benefit.MembersOnly" xml:space="preserve"><value>Code for members</value></data>
+  <data name="Benefit.InnerCircle" xml:space="preserve"><value>For the Inner Circle</value></data>
+  <data name="Benefit.ValidUntil" xml:space="preserve"><value>Valid until {0}</value></data>
+  <data name="Memorabilia.Eyebrow" xml:space="preserve"><value>From the club cabinet</value></data>
+  <data name="Memorabilia.Lead" xml:space="preserve"><value>Pieces from the collection, to look at and to ask about. Nothing here is sold.</value></data>
+  <data name="Memorabilia.Request" xml:space="preserve"><value>Ask about this item</value></data>
+  <data name="Memorabilia.Requested" xml:space="preserve"><value>You asked about this</value></data>
+  <data name="Memorabilia.SentTitle" xml:space="preserve"><value>Request received</value></data>
+  <data name="Memorabilia.SentText" xml:space="preserve"><value>The concierge will write to you about it.</value></data>
+  <data name="Memorabilia.Fiction" xml:space="preserve"><value>The collection is fictional. Photos are illustrations, and the items in them belong to others.</value></data>
+  <data name="Journal.Eyebrow" xml:space="preserve"><value>Stories of the game</value></data>
+  <data name="Journal.Lead" xml:space="preserve"><value>The afternoons, the goals and the people behind the legends.</value></data>
+  <data name="Journal.Video" xml:space="preserve"><value>With video</value></data>
+  <data name="Journal.Play" xml:space="preserve"><value>Play the video from {0}</value></data>
+  <data name="Journal.PlayNote" xml:space="preserve"><value>Plays from YouTube, which then receives your IP address.</value></data>
+  <data name="Journal.Locked" xml:space="preserve"><value>The full story is open to members. Membership is free.</value></data>
+  <data name="Journal.About" xml:space="preserve"><value>About</value></data>
+  <data name="Journal.Source" xml:space="preserve"><value>Facts checked against Wikipedia</value></data>
+  <data name="Journal.Back" xml:space="preserve"><value>Back to the journal</value></data>
+  <data name="Members.Nav" xml:space="preserve"><value>Member area</value></data>
+  <data name="Members.Overview" xml:space="preserve"><value>Overview</value></data>
+  <data name="Members.Benefits" xml:space="preserve"><value>Benefits</value></data>
+  <data name="Members.Memorabilia" xml:space="preserve"><value>Memorabilia</value></data>
+  <data name="Members.NextExperiences" xml:space="preserve"><value>Coming up</value></data>
+  <data name="Members.LatestArticles" xml:space="preserve"><value>From the journal</value></data>
+  <data name="Members.SeeAll" xml:space="preserve"><value>See all</value></data>
+  <data name="Members.Details" xml:space="preserve"><value>Your details</value></data>
+  <data name="Player.Experiences" xml:space="preserve"><value>Experiences</value></data>
+  <data name="Player.Articles" xml:space="preserve"><value>In the journal</value></data>
+  <data name="Credits.Places" xml:space="preserve"><value>Places and objects</value></data>
+  <data name="Journal.Watch" xml:space="preserve"><value>Watch it on the {0} channel</value></data>
+  <data name="Journal.WatchNote" xml:space="preserve"><value>Opens YouTube.</value></data>
 </root>

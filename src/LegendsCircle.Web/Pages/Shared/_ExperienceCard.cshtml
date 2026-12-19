@@ -1,0 +1,21 @@
+@model ExperienceCard
+<article class="card card--media media-card">
+    <a class="media-card__link" href="/experiences/@Model.Slug">
+        <div class="card__media"><img src="/media/club/@Model.PhotoFile" alt="" loading="lazy" /></div>
+        <div class="card__body">
+            <p class="card__meta">
+                <span class="badge">@T["Experience.Kind." + Model.Kind]</span>
+                @if (Model.InnerCircleOnly)
+                {
+                    <span class="badge badge--gold">@T["Members.InnerCircle"]</span>
+                }
+            </p>
+            <h3>@Model.Title</h3>
+            <p>@Model.Summary</p>
+            <p class="media-card__foot">
+                @Model.City · @if (Model.StartsAtLocal is { } starts) { <time datetime="@starts.ToString("yyyy-MM-dd")">@starts.ToString("d MMMM yyyy")</time> } else { @T["Experience.ComingSoon"] }
+            </p>
+        </div>
+    </a>
+    <partial name="_PhotoCredit" model="Model" />
+</article>

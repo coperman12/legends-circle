@@ -1,0 +1,9 @@
+@* Shown where the rest of a page is for members. The model is the text key that says what is behind it. *@
+@model string
+<div class="card locked">
+    <p>@T[Model]</p>
+    <div class="button-row">
+        <a class="btn btn--gold" href="/account/register">@T["Home.CtaJoin"]</a>
+        <a class="btn btn--outline" href="/account/login?returnUrl=@Uri.EscapeDataString(Context.Request.Path)">@T["Nav.Login"]</a>
+    </div>
+</div>

@@ -1,3 +1,4 @@
+using LegendsCircle.Core.Club;
 using LegendsCircle.Core.Localization;
 using LegendsCircle.Core.Players;
 using LegendsCircle.Web.Infrastructure;
@@ -6,11 +7,12 @@ using Microsoft.AspNetCore.Mvc.RazorPages;
 
 namespace LegendsCircle.Web.Pages.Legends;
 
-public class PlayerModel(IPlayerDirectory directory) : PageModel
+public class PlayerModel(IPlayerDirectory directory, IExperienceCatalog experiences, IJournal journal) : PageModel
 {
     public PlayerProfile Player { get; private set; } = null!;
     public string Culture { get; private set; } = "";
-    public bool IsMember => User.Identity?.IsAuthenticated == true;
+    public IReadOnlyList<ExperienceCard> Experiences { get; private set; } = [];
+    public IReadOnlyList<ArticleCard> Articles { get; private set; } = [];
 
     public string ArticleUrl => Culture == SupportedCultures.Hebrew && Player.ArticleHe is not null ? Player.ArticleHe : Player.ArticleEn;
 
@@ -23,6 +25,8 @@ public class PlayerModel(IPlayerDirectory directory) : PageModel
 
         Player = player;
         Culture = this.CurrentCulture();
+        Experiences = await experiences.ListAsync(new ExperienceFilter(PlayerId: player.Id), Culture, cancellationToken);
+        Articles = await journal.ListAsync(Culture, player.Id, cancellationToken: cancellationToken);
         return Page();
     }
 

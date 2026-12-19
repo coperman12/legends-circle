@@ -42,13 +42,7 @@ public class PlayerDataTests
     [Fact]
     public void Every_photo_is_on_disk_with_an_author_and_a_free_licence()
     {
-        var root = new DirectoryInfo(AppContext.BaseDirectory);
-        while (!File.Exists(Path.Combine(root.FullName, "LegendsCircle.slnx")))
-        {
-            root = root.Parent!;
-        }
-
-        var folder = Path.Combine(root.FullName, "src", "LegendsCircle.Web", "wwwroot", "media", "players");
+        var folder = Path.Combine(RepositoryRoot.Path, "src", "LegendsCircle.Web", "wwwroot", "media", "players");
         Assert.All(Data.Players, p =>
         {
             Assert.NotNull(p.Photo);

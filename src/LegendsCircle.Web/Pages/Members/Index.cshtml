@@ -6,14 +6,52 @@
 
 <section class="hero hero--compact">
     <div class="container hero__inner">
-        <p class="eyebrow eyebrow--gold">@(Model.IsInnerCircle ? T["Members.InnerCircle"] : T["Members.Member"])</p>
+        <p class="eyebrow eyebrow--gold">@T[User.IsInnerCircle() ? "Members.InnerCircle" : "Members.Member"]</p>
         <h1 class="display">@T["Members.Welcome", Model.Member.DisplayName]</h1>
         <p class="lead">@T["Members.Lead"]</p>
+    </div>
+</section>
+<partial name="_MemberNav" />
+
+<section class="section section--tight">
+    <div class="container">
+        <header class="row-header"><h2>@T["Members.NextExperiences"]</h2><a href="/experiences">@T["Members.SeeAll"]</a></header>
+        <div class="grid grid--cards">
+            @foreach (var experience in Model.Experiences)
+            {
+                <partial name="_ExperienceCard" model="experience" />
+            }
+        </div>
+    </div>
+</section>
+
+<section class="band band--chalk">
+    <div class="container">
+        <header class="row-header"><h2>@T["Members.Benefits"]</h2><a href="/members/benefits">@T["Members.SeeAll"]</a></header>
+        <div class="grid grid--3">
+            @foreach (var benefit in Model.Benefits)
+            {
+                <partial name="_BenefitCard" model="benefit" />
+            }
+        </div>
     </div>
 </section>
 
 <section class="section section--tight">
     <div class="container">
+        <header class="row-header"><h2>@T["Members.LatestArticles"]</h2><a href="/journal">@T["Members.SeeAll"]</a></header>
+        <div class="grid grid--cards">
+            @foreach (var article in Model.Articles)
+            {
+                <partial name="_ArticleCard" model="article" />
+            }
+        </div>
+    </div>
+</section>
+
+<section class="section section--tight section--flush">
+    <div class="container">
+        <h2>@T["Members.Details"]</h2>
         <dl class="facts card">
             <div><dt>@T["Field.Name"]</dt><dd>@Model.Member.DisplayName</dd></div>
             <div><dt>@T["Field.Email"]</dt><dd dir="ltr">@Model.Member.Email</dd></div>

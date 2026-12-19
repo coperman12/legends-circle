@@ -1,0 +1,51 @@
+@page "/members/memorabilia"
+@model LegendsCircle.Web.Pages.Members.MemorabiliaModel
+@{
+    ViewData["Title"] = T["Members.Memorabilia"].Value;
+}
+
+<section class="hero hero--compact">
+    <div class="container hero__inner">
+        <p class="eyebrow eyebrow--gold">@T["Memorabilia.Eyebrow"]</p>
+        <h1 class="display">@T["Members.Memorabilia"]</h1>
+        <p class="lead">@T["Memorabilia.Lead"]</p>
+    </div>
+</section>
+<partial name="_MemberNav" />
+
+<section class="section section--tight">
+    <div class="container">
+        @if (Model.ItemRequested)
+        {
+            <div class="alert alert--success spaced-below" role="status"><span class="alert__title">@T["Memorabilia.SentTitle"]</span>@T["Memorabilia.SentText"]</div>
+        }
+        <div class="grid grid--cards">
+            @foreach (var item in Model.Items)
+            {
+                <article class="card card--media media-card">
+                    <div class="card__media"><img src="/media/club/@item.PhotoFile" alt="" loading="lazy" /></div>
+                    <div class="card__body">
+                        <p class="card__meta"><span class="badge badge--leather">@item.Era</span></p>
+                        <h2 class="h3">@item.Title</h2>
+                        <p>@item.Body</p>
+                        <div class="media-card__foot">
+                            @if (item.Requested)
+                            {
+                                <span class="badge">@T["Memorabilia.Requested"]</span>
+                            }
+                            else
+                            {
+                                <form method="post">
+                                    <input type="hidden" name="item" value="@item.Slug" />
+                                    <button class="btn btn--outline btn--sm" type="submit" aria-label="@T["Memorabilia.Request"].Value: @item.Title">@T["Memorabilia.Request"]</button>
+                                </form>
+                            }
+                        </div>
+                    </div>
+                    <partial name="_PhotoCredit" model="item" />
+                </article>
+            }
+        </div>
+        <p class="source-note">@T["Memorabilia.Fiction"]</p>
+    </div>
+</section>

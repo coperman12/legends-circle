@@ -1,0 +1,11 @@
+@{
+    var path = Context.Request.Path.Value;
+}
+<nav class="subnav" aria-label="@T["Members.Nav"]">
+    <div class="container">
+        @foreach (var (href, key) in new[] { ("/members", "Members.Overview"), ("/members/benefits", "Members.Benefits"), ("/members/memorabilia", "Members.Memorabilia") })
+        {
+            <a href="@href" aria-current="@(string.Equals(path, href, StringComparison.OrdinalIgnoreCase) ? "page" : null)">@T[key]</a>
+        }
+    </div>
+</nav>

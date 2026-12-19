@@ -19,6 +19,8 @@
     <!-- SQL scripts live in /db and are embedded so the app can migrate on startup. -->
     <EmbeddedResource Include="..\..\db\**\*.sql" LinkBase="db" />
     <EmbeddedResource Include="..\..\data\players.json" LogicalName="players.json" Link="data\players.json" />
+    <EmbeddedResource Include="..\..\data\club.json" LogicalName="club.json" Link="data\club.json" />
+    <EmbeddedResource Include="..\..\data\media.json" LogicalName="media.json" Link="data\media.json" />
   </ItemGroup>
 
   <PropertyGroup>

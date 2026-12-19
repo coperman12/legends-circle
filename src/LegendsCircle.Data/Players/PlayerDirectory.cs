@@ -6,14 +6,14 @@ namespace LegendsCircle.Data.Players;
 
 public sealed class PlayerDirectory(IDbConnectionFactory connections) : IPlayerDirectory
 {
-    private const string CardColumns = """
+    internal const string CardColumns = """
         p.id AS Id, p.slug AS Slug, p.name_en AS NameEn, p.name_he AS NameHe, p.position AS Position,
         c.name_en AS CountryEn, c.name_he AS CountryHe, p.born AS Born, p.died AS Died,
         p.photo_file AS PhotoFile, p.photo_source_url AS PhotoSourceUrl, p.photo_author AS PhotoAuthor,
         p.photo_license AS PhotoLicense, p.photo_license_url AS PhotoLicenseUrl
         """;
 
-    private const string Source = "FROM players p JOIN countries c ON c.code = p.country_code";
+    internal const string Source = "FROM players p JOIN countries c ON c.code = p.country_code";
 
     // Every value is a parameter; a missing filter is NULL. A spell without an end year counts as
     // still running only when it is recent, otherwise the end is simply unknown.

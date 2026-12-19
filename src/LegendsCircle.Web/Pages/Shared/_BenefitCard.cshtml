@@ -1,0 +1,23 @@
+@model Benefit
+<article class="card benefit">
+    <p class="card__meta">
+        <a href="/partners/@Model.PartnerSlug">@Model.PartnerName</a>
+        @if (Model.InnerCircleOnly)
+        {
+            <span class="badge badge--gold">@T["Members.InnerCircle"]</span>
+        }
+    </p>
+    <h3>@Model.Title</h3>
+    <p>@Model.Details</p>
+    <div class="benefit__foot">
+        @if (Model.Code is not null)
+        {
+            <span>@T["Benefit.Code"] <code class="benefit__code">@Model.Code</code></span>
+        }
+        else
+        {
+            <span>@T[Model.InnerCircleOnly ? "Benefit.InnerCircle" : "Benefit.MembersOnly"]</span>
+        }
+        <small>@T["Benefit.ValidUntil", Model.ValidUntil.ToString("d MMMM yyyy")]</small>
+    </div>
+</article>

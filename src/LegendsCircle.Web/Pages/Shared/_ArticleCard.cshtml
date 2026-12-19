@@ -1,0 +1,18 @@
+@model ArticleCard
+<article class="card card--media media-card">
+    <a class="media-card__link" href="/journal/@Model.Slug">
+        <div class="card__media card__media--portrait"><img src="/media/players/@Model.PhotoFile" alt="" loading="lazy" /></div>
+        <div class="card__body">
+            <p class="card__meta">
+                <time datetime="@Model.PublishedOn.ToString("yyyy-MM-dd")">@Model.PublishedOn.ToString("d MMMM yyyy")</time>
+                @if (Model.VideoId is not null)
+                {
+                    <span class="badge badge--leather">@T["Journal.Video"]</span>
+                }
+            </p>
+            <h3>@Model.Title</h3>
+            <p>@Model.Summary</p>
+        </div>
+    </a>
+    <partial name="_PhotoCredit" model="Model" />
+</article>

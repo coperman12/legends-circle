@@ -109,13 +109,7 @@ public class SiteTests(SiteTests.NoDatabaseFactory factory) : IClassFixture<Site
     {
         static string[] Keys(string file) => System.Xml.Linq.XDocument.Load(file).Root!
             .Elements("data").Select(d => d.Attribute("name")!.Value).Order().ToArray();
-        var root = new DirectoryInfo(AppContext.BaseDirectory);
-        while (!File.Exists(Path.Combine(root.FullName, "LegendsCircle.slnx")))
-        {
-            root = root.Parent!;
-        }
-
-        var resources = Path.Combine(root.FullName, "src", "LegendsCircle.Web", "Resources");
+        var resources = Path.Combine(RepositoryRoot.Path, "src", "LegendsCircle.Web", "Resources");
         Assert.Equal(Keys(Path.Combine(resources, "SharedResource.resx")), Keys(Path.Combine(resources, "SharedResource.he.resx")));
     }
 

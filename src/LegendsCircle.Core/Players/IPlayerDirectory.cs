@@ -1,4 +1,5 @@
 using LegendsCircle.Core.Localization;
+using LegendsCircle.Core.Media;
 
 namespace LegendsCircle.Core.Players;
 
@@ -15,7 +16,7 @@ public sealed record PlayerFilter(string? Text = null, string? Position = null, 
     public const int FirstDecade = 1950;
 }
 
-public class PlayerCard
+public class PlayerCard : CreditedPhoto
 {
     public int Id { get; init; }
     public string Slug { get; init; } = "";
@@ -26,11 +27,6 @@ public class PlayerCard
     public string CountryHe { get; init; } = "";
     public DateTime Born { get; init; }
     public DateTime? Died { get; init; }
-    public string? PhotoFile { get; init; }
-    public string? PhotoSourceUrl { get; init; }
-    public string? PhotoAuthor { get; init; }
-    public string? PhotoLicense { get; init; }
-    public string? PhotoLicenseUrl { get; init; }
 
     public string Name(string culture) => culture == SupportedCultures.Hebrew ? NameHe : NameEn;
     public string Country(string culture) => culture == SupportedCultures.Hebrew ? CountryHe : CountryEn;

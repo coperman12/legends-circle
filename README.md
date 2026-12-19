@@ -36,7 +36,7 @@ Without Docker, run `dotnet run --project src/LegendsCircle.Web` with `Connectio
 dotnet test
 ```
 
-Docker must be running: the membership tests start a throwaway MySQL 8.4 with Testcontainers and run the real migrations.
+Docker must be running: the database tests start a throwaway MySQL 8.4 with Testcontainers and run the real migrations.
 
 ## Player data
 
@@ -48,6 +48,25 @@ dotnet run --project tools/LegendsCircle.Importer
 
 The result is committed, so the site never calls Wikimedia at run time. On startup the app loads the file into MySQL if it changed.
 
+## Club content
+
+Experiences, partners, benefits, memorabilia and articles are hand-written in `data/club.json`, in both languages, and loaded the same way. Dates in the file are days from the day of loading, so a fresh database always has something coming up. After adding a photo to the `media` section, fetch it with its credit:
+
+```bash
+dotnet run --project tools/LegendsCircle.Importer -- club
+```
+
+Who sees what:
+
+| | Guest | Member | Inner Circle |
+|---|---|---|---|
+| Experiences | what, where, which day, hosts | + time, venue, programme | + Inner Circle evenings |
+| Benefits | titles | + codes | + Inner Circle codes |
+| Journal | opening | full stories and videos | |
+| Memorabilia | | view and ask | |
+
+Benefit codes a viewer may not use are cut off in the SQL query, not in the page.
+
 ## Layout
 
 ```text
@@ -56,8 +75,8 @@ src/
   LegendsCircle.Core    domain types and interfaces
   LegendsCircle.Data    MySQL access and the migrator
 tools/
-  LegendsCircle.Importer  builds data/players.json and the photos
-data/                   the player selection and the imported snapshot
+  LegendsCircle.Importer  builds data/players.json, data/media.json and the photos
+data/                   players, club content and photo credits
 db/
   migrations/           numbered table scripts, run once
   procedures/           stored procedures, re-created on every deploy
@@ -70,7 +89,7 @@ tests/
 1. Infrastructure and design system ✅
 2. Public site, registration and sign-in ✅
 3. Players directory and import from Wikidata and Wikimedia Commons ✅
-4. Member area: experiences with a 3D globe, partners, benefits, journal
+4. Member area: experiences with a 3D globe, partners, benefits, memorabilia, journal ✅
 5. Bookings, waiting lists and notifications
 6. Donations with Stripe test mode
 7. Full Hebrew content

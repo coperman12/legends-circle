@@ -1,0 +1,26 @@
+@page "/members/benefits"
+@model LegendsCircle.Web.Pages.Members.BenefitsModel
+@{
+    ViewData["Title"] = T["Members.Benefits"].Value;
+}
+
+<section class="hero hero--compact">
+    <div class="container hero__inner">
+        <p class="eyebrow eyebrow--gold">@T[User.IsInnerCircle() ? "Members.InnerCircle" : "Members.Member"]</p>
+        <h1 class="display">@T["Members.Benefits"]</h1>
+        <p class="lead">@T["Benefits.Lead"]</p>
+    </div>
+</section>
+<partial name="_MemberNav" />
+
+<section class="section section--tight">
+    <div class="container">
+        <div class="grid grid--3">
+            @foreach (var benefit in Model.Benefits)
+            {
+                <partial name="_BenefitCard" model="benefit" />
+            }
+        </div>
+        <p class="source-note">@T["Partners.Fiction"]</p>
+    </div>
+</section>

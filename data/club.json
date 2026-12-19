@@ -1,0 +1,1747 @@
+{
+  "media": {
+    "milan": {
+      "commons": "Milano - Galleria Vittorio Emanuele II - dettaglio - 2023-09-13 21-36-46 001.jpg"
+    },
+    "rio": {
+      "commons": "Maracanã stadium.jpg"
+    },
+    "london": {
+      "commons": "London , Wembley - Wembley Stadium - geograph.org.uk - 2112482.jpg"
+    },
+    "munich": {
+      "commons": "Allianz arena golden hour Richard Bartz.jpg"
+    },
+    "barcelona": {
+      "commons": "Camp Nou aerial (cropped).jpg"
+    },
+    "kobe": {
+      "commons": "Kobe Port Tower and Harborland at night 20190202-2.jpg"
+    },
+    "buenos-aires": {
+      "commons": "La Bombonera 2.jpg"
+    },
+    "abidjan": {
+      "commons": "Plateau 2010, Abidjan.jpg"
+    },
+    "new-york": {
+      "commons": "2024-11-17-Lower Manhattan-0593.jpg"
+    },
+    "cape-town": {
+      "commons": "Table Mountain from Cape Town Stadium 03.jpg"
+    },
+    "lisbon": {
+      "commons": "Lisbon Alfama Sao Vicente Pantheon from Sao Jorge Castle, 20250604 1714 9406.jpg"
+    },
+    "turin": {
+      "commons": "Mole antonelliana, Torino panorama - panoramio.jpg"
+    },
+    "hotel-hall": {
+      "commons": "Lobby hall with couches and chandelier at The Fullerton Bay Hotel Singapore.jpg"
+    },
+    "hotel-room": {
+      "commons": "Canopy bed of Khan Pool Suite in Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg"
+    },
+    "hotel-pool": {
+      "commons": "Swimming pool and main building of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg"
+    },
+    "hotel-evening": {
+      "commons": "Entrance lobby of Amantaka luxury Resort & Hotel at blue hour in Luang Prabang Laos.jpg"
+    },
+    "table": {
+      "commons": "DZ6 2629 A cozy table for two - soft lights a single orchid and the promise of a perfect evening.jpg"
+    },
+    "grill": {
+      "commons": "TraditionalAsado.jpg"
+    },
+    "espresso": {
+      "commons": "Espresso machine and counter of a coffee bar in Rome.jpg"
+    },
+    "cellar": {
+      "commons": "Wine Cellar at Chateau Kirwan.jpg"
+    },
+    "train": {
+      "commons": "El Transcantabrico luxury train from the Luxury Train Club (2367213352).jpg"
+    },
+    "sail": {
+      "commons": "Sailing yacht in the sea (52847829009).jpg"
+    },
+    "suitcases": {
+      "commons": "Old suitcases at Carnforth - geograph.org.uk - 5028760.jpg"
+    },
+    "leather": {
+      "commons": "Inside a Leather Workshop.jpg"
+    },
+    "baths": {
+      "commons": "Budapest Gellért Thermal Bath (31410492545).jpg"
+    },
+    "bookshop": {
+      "commons": "Old Haunts Bookshop interior.jpg"
+    },
+    "library": {
+      "commons": "Interior of the library at Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg"
+    },
+    "boots": {
+      "commons": "Vintage (19513885).jpeg"
+    },
+    "signed-ball": {
+      "commons": "National Football Museum Manchester 5741 (14016773519).jpg"
+    },
+    "shirt": {
+      "commons": "National Football Museum Manchester 5686 (14200950872).jpg"
+    },
+    "medal": {
+      "commons": "Modern Medal (FindID 607317).jpg"
+    },
+    "gloves": {
+      "commons": "Guanti da portiere.jpg"
+    },
+    "armband": {
+      "commons": "Humberto Coelho captain armband at Museu Cosme Damião.JPG"
+    }
+  },
+  "cities": [
+    {
+      "slug": "milan",
+      "name": {
+        "en": "Milan",
+        "he": "מילאנו"
+      },
+      "latitude": 45.4642,
+      "longitude": 9.19,
+      "timeZone": "Europe/Rome"
+    },
+    {
+      "slug": "rio",
+      "name": {
+        "en": "Rio de Janeiro",
+        "he": "ריו דה ז'ניירו"
+      },
+      "latitude": -22.9121,
+      "longitude": -43.2302,
+      "timeZone": "America/Sao_Paulo"
+    },
+    {
+      "slug": "london",
+      "name": {
+        "en": "London",
+        "he": "לונדון"
+      },
+      "latitude": 51.556,
+      "longitude": -0.2796,
+      "timeZone": "Europe/London"
+    },
+    {
+      "slug": "munich",
+      "name": {
+        "en": "Munich",
+        "he": "מינכן"
+      },
+      "latitude": 48.2188,
+      "longitude": 11.6247,
+      "timeZone": "Europe/Berlin"
+    },
+    {
+      "slug": "barcelona",
+      "name": {
+        "en": "Barcelona",
+        "he": "ברצלונה"
+      },
+      "latitude": 41.3809,
+      "longitude": 2.1228,
+      "timeZone": "Europe/Madrid"
+    },
+    {
+      "slug": "kobe",
+      "name": {
+        "en": "Kobe",
+        "he": "קובה"
+      },
+      "latitude": 34.6901,
+      "longitude": 135.1956,
+      "timeZone": "Asia/Tokyo"
+    },
+    {
+      "slug": "buenos-aires",
+      "name": {
+        "en": "Buenos Aires",
+        "he": "בואנוס איירס"
+      },
+      "latitude": -34.6357,
+      "longitude": -58.3647,
+      "timeZone": "America/Argentina/Buenos_Aires"
+    },
+    {
+      "slug": "abidjan",
+      "name": {
+        "en": "Abidjan",
+        "he": "אביג'אן"
+      },
+      "latitude": 5.3252,
+      "longitude": -4.0195,
+      "timeZone": "Africa/Abidjan"
+    },
+    {
+      "slug": "new-york",
+      "name": {
+        "en": "New York",
+        "he": "ניו יורק"
+      },
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "timeZone": "America/New_York"
+    },
+    {
+      "slug": "cape-town",
+      "name": {
+        "en": "Cape Town",
+        "he": "קייפטאון"
+      },
+      "latitude": -33.9035,
+      "longitude": 18.4113,
+      "timeZone": "Africa/Johannesburg"
+    },
+    {
+      "slug": "lisbon",
+      "name": {
+        "en": "Lisbon",
+        "he": "ליסבון"
+      },
+      "latitude": 38.7139,
+      "longitude": -9.1334,
+      "timeZone": "Europe/Lisbon"
+    },
+    {
+      "slug": "turin",
+      "name": {
+        "en": "Turin",
+        "he": "טורינו"
+      },
+      "latitude": 45.069,
+      "longitude": 7.6934,
+      "timeZone": "Europe/Rome"
+    }
+  ],
+  "experiences": [
+    {
+      "slug": "the-back-line-dinner",
+      "kind": "dinner",
+      "city": "milan",
+      "photo": "milan",
+      "innerCircleOnly": false,
+      "hosts": [
+        "paolo-maldini",
+        "alessandro-nesta"
+      ],
+      "title": {
+        "en": "The Back Line Dinner",
+        "he": "ארוחת הקו האחורי"
+      },
+      "summary": {
+        "en": "One long table in Milan, two defenders, and the art of not needing to tackle.",
+        "he": "שולחן ארוך אחד במילאנו, שני בלמים, והאמנות של לא להזדקק לתיקול."
+      },
+      "body": {
+        "en": [
+          "Forty seats around one table, under a glass roof in the centre of Milan. The evening opens with an aperitivo and a short film on how the best defences of the nineties moved as one.",
+          "Between courses the hosts take the table through three situations on a screen: where to stand, when to step out, and when to wait. Guests choose what they would do before the answer is shown.",
+          "The kitchen serves a Milanese menu with a vegetarian version of every course. Dress is smart, club scarves are welcome."
+        ],
+        "he": [
+          "ארבעים מקומות סביב שולחן אחד, מתחת לגג זכוכית במרכז מילאנו. הערב נפתח באפרטיבו ובסרט קצר על הדרך שבה ההגנות הגדולות של שנות התשעים זזו כגוף אחד.",
+          "בין המנות המארחים עוברים עם השולחן על שלושה מצבים על המסך: איפה לעמוד, מתי לצאת ומתי לחכות. האורחים בוחרים מה היו עושים לפני שהתשובה מוצגת.",
+          "המטבח מגיש תפריט מילאנזי, עם גרסה צמחונית לכל מנה. הלבוש מכובד, וצעיפים של קבוצות יתקבלו בשמחה."
+        ]
+      },
+      "schedule": {
+        "inDays": 26,
+        "time": "19:30:00",
+        "durationMinutes": 240,
+        "capacity": 40,
+        "venue": {
+          "en": "The Glass Room, Galleria quarter",
+          "he": "חדר הזכוכית, רובע הגלריה"
+        }
+      }
+    },
+    {
+      "slug": "maracana-morning",
+      "kind": "tour",
+      "city": "rio",
+      "photo": "rio",
+      "innerCircleOnly": false,
+      "hosts": [
+        "zico",
+        "jairzinho"
+      ],
+      "title": {
+        "en": "Maracanã at First Light",
+        "he": "מרקאנה עם אור ראשון"
+      },
+      "summary": {
+        "en": "The stadium before the crowds: tunnel, pitch side and the stories of two men who filled it.",
+        "he": "האצטדיון לפני הקהל: המנהרה, קו המגרש והסיפורים של שניים שמילאו אותו."
+      },
+      "body": {
+        "en": [
+          "The gates open for our group two hours before the public. We walk the route the teams take, from the dressing rooms through the tunnel to the edge of the grass.",
+          "In the stands the hosts talk about playing in front of crowds that could be heard across the neighbourhood. There is time for questions, and for the photo everyone came for.",
+          "Breakfast follows on a terrace nearby, with fruit, coffee and fresh pão de queijo. The walk is step-free."
+        ],
+        "he": [
+          "השערים נפתחים לקבוצה שלנו שעתיים לפני הקהל. הולכים במסלול של השחקנים, מחדרי ההלבשה דרך המנהרה ועד קצה הדשא.",
+          "ביציע המארחים מספרים איך זה לשחק מול קהל שנשמע בכל השכונה. יש זמן לשאלות, ולתמונה שבשבילה כולם הגיעו.",
+          "אחר כך ארוחת בוקר במרפסת סמוכה, עם פירות, קפה ופאו דה קז'ו טרי. המסלול נגיש וללא מדרגות."
+        ]
+      },
+      "schedule": {
+        "inDays": 41,
+        "time": "08:00:00",
+        "durationMinutes": 180,
+        "capacity": 30,
+        "venue": {
+          "en": "Maracanã, Gate A",
+          "he": "מרקאנה, שער A"
+        }
+      }
+    },
+    {
+      "slug": "north-london-legends",
+      "kind": "match",
+      "city": "london",
+      "photo": "london",
+      "innerCircleOnly": false,
+      "hosts": [
+        "thierry-henry",
+        "patrick-vieira",
+        "dennis-bergkamp"
+      ],
+      "title": {
+        "en": "A Legends Match at Wembley",
+        "he": "משחק אגדות בוומבלי"
+      },
+      "summary": {
+        "en": "Ninety minutes of old friends and old habits, watched from the halfway line.",
+        "he": "תשעים דקות של חברים ותיקים והרגלים ישנים, מקו האמצע."
+      },
+      "body": {
+        "en": [
+          "Two sides of retired players, two halves of thirty-five minutes, and nobody who wants to lose. Our block is on the halfway line, close enough to hear the calls.",
+          "Before kick-off, members visit the warm-up area in small groups. After the final whistle the hosts join us in a private lounge for an hour.",
+          "Light food is served at half-time. Families are welcome, and children under twelve sit with an adult."
+        ],
+        "he": [
+          "שתי קבוצות של שחקנים שפרשו, שתי מחציות של שלושים וחמש דקות, ואף אחד שמוכן להפסיד. הגוש שלנו נמצא על קו האמצע, קרוב מספיק כדי לשמוע את הקריאות.",
+          "לפני הפתיחה החברים מבקרים באזור החימום בקבוצות קטנות. אחרי שריקת הסיום המארחים מצטרפים אלינו לשעה בטרקלין פרטי.",
+          "בהפסקה מוגש אוכל קל. משפחות מוזמנות, וילדים עד גיל שתים עשרה יושבים עם מבוגר."
+        ]
+      },
+      "schedule": {
+        "inDays": 62,
+        "time": "15:00:00",
+        "durationMinutes": 270,
+        "capacity": 120,
+        "venue": {
+          "en": "Wembley Stadium, Club level",
+          "he": "אצטדיון ומבלי, מפלס המועדון"
+        }
+      }
+    },
+    {
+      "slug": "inside-the-passing-game",
+      "kind": "tour",
+      "city": "barcelona",
+      "photo": "barcelona",
+      "innerCircleOnly": false,
+      "hosts": [
+        "xavi",
+        "carles-puyol"
+      ],
+      "title": {
+        "en": "Inside the Passing Game",
+        "he": "בתוך משחק המסירות"
+      },
+      "summary": {
+        "en": "A stadium walk and a tactics board with two captains of a side that changed how teams keep the ball.",
+        "he": "סיור באצטדיון ולוח טקטיקה עם שני קפטנים של קבוצה ששינתה את החזקת הכדור."
+      },
+      "body": {
+        "en": [
+          "We start high in the stands, where the triangles are easiest to see. The hosts use a live board to show how a passing move is built, and what each player looks at before the ball arrives.",
+          "Then down to pitch level for a short rondo. Trainers are enough, and watching is as welcome as joining.",
+          "The afternoon ends with a small reception and a printed copy of the board to take home."
+        ],
+        "he": [
+          "מתחילים גבוה ביציע, במקום שבו הכי קל לראות את המשולשים. המארחים מראים על לוח חי איך נבנית תנועת מסירות, ולאן כל שחקן מסתכל לפני שהכדור מגיע.",
+          "אחר כך יורדים לגובה הדשא לרונדו קצר. נעלי ספורט מספיקות, ואפשר גם רק לצפות.",
+          "אחר הצהריים נגמר בקבלת פנים קטנה, ועם עותק מודפס של הלוח לקחת הביתה."
+        ]
+      },
+      "schedule": {
+        "inDays": 84,
+        "time": "16:00:00",
+        "durationMinutes": 180,
+        "capacity": 35,
+        "venue": {
+          "en": "Camp Nou, visitors entrance",
+          "he": "קאמפ נואו, כניסת המבקרים"
+        }
+      }
+    },
+    {
+      "slug": "a-quiet-evening-in-kobe",
+      "kind": "dinner",
+      "city": "kobe",
+      "photo": "kobe",
+      "innerCircleOnly": false,
+      "hosts": [
+        "andres-iniesta"
+      ],
+      "title": {
+        "en": "A Quiet Evening in Kobe",
+        "he": "ערב שקט בקובה"
+      },
+      "summary": {
+        "en": "Twenty four guests, a harbour view, and a host who made a second home in Japan.",
+        "he": "עשרים וארבעה אורחים, נוף לנמל, ומארח שמצא ביפן בית שני."
+      },
+      "body": {
+        "en": [
+          "The smallest dinner of the season. Guests sit at four tables of six, and the host moves between them, one course at each.",
+          "The talk is about time: how a player learns to slow a match down, and what it was like to start again in a new league on the other side of the world.",
+          "The menu follows the harbour market, and the kitchen can adapt it to any diet with a week of notice."
+        ],
+        "he": [
+          "הארוחה הקטנה של העונה. האורחים יושבים בארבעה שולחנות של שישה, והמארח עובר ביניהם, מנה אחת בכל שולחן.",
+          "מדברים על זמן: איך שחקן לומד להאט משחק, ואיך זה להתחיל מחדש בליגה חדשה בצד השני של העולם.",
+          "התפריט נקבע לפי שוק הנמל, והמטבח יכול להתאים אותו לכל תזונה בהודעה של שבוע מראש."
+        ]
+      },
+      "schedule": {
+        "inDays": 97,
+        "time": "18:30:00",
+        "durationMinutes": 210,
+        "capacity": 24,
+        "venue": {
+          "en": "Harbour House, Meriken Park",
+          "he": "בית הנמל, פארק מריקן"
+        }
+      }
+    },
+    {
+      "slug": "asado-in-la-boca",
+      "kind": "dinner",
+      "city": "buenos-aires",
+      "photo": "buenos-aires",
+      "innerCircleOnly": true,
+      "hosts": [
+        "gabriel-batistuta",
+        "mario-kempes"
+      ],
+      "title": {
+        "en": "Asado in La Boca",
+        "he": "אסאדו בלה בוקה"
+      },
+      "summary": {
+        "en": "Fire, smoke and two centre forwards, a short walk from the Bombonera.",
+        "he": "אש, עשן ושני חלוצי מרכז, במרחק הליכה קצר מהבומבונרה."
+      },
+      "body": {
+        "en": [
+          "The fire is lit in the afternoon and dinner is ready when it is ready. Until then there is a courtyard, a ball, and two hosts who scored for Argentina at World Cups.",
+          "We eat outside, at wooden tables. A vegetable grill runs next to the main one all evening.",
+          "This evening is kept for the Inner Circle, with sixteen places."
+        ],
+        "he": [
+          "האש נדלקת אחר הצהריים, והארוחה מוכנה כשהיא מוכנה. עד אז יש חצר, כדור, ושני מארחים שכבשו לארגנטינה במונדיאלים.",
+          "אוכלים בחוץ, ליד שולחנות עץ. לצד הגריל הראשי פועל כל הערב גריל ירקות.",
+          "הערב שמור ל-Inner Circle, עם שישה עשר מקומות."
+        ]
+      },
+      "schedule": {
+        "inDays": 118,
+        "time": "20:00:00",
+        "durationMinutes": 240,
+        "capacity": 16,
+        "venue": {
+          "en": "Patio de la Ribera, La Boca",
+          "he": "פטיו דה לה ריברה, לה בוקה"
+        }
+      }
+    },
+    {
+      "slug": "abidjan-legends-day",
+      "kind": "match",
+      "city": "abidjan",
+      "photo": "abidjan",
+      "innerCircleOnly": false,
+      "hosts": [
+        "didier-drogba",
+        "samuel-etoo"
+      ],
+      "title": {
+        "en": "Legends Day in Abidjan",
+        "he": "יום האגדות באביג'אן"
+      },
+      "summary": {
+        "en": "A morning of youth football and an afternoon legends match by the lagoon.",
+        "he": "בוקר של כדורגל נוער ומשחק אגדות אחר הצהריים, ליד הלגונה."
+      },
+      "body": {
+        "en": [
+          "The morning belongs to the children: eight local youth teams play short matches, and members help on the touchline.",
+          "In the afternoon the hosts lead two mixed sides of former professionals. Every goal adds a set of kit for the youth teams.",
+          "Lunch is shared by everyone on the field. Bring a hat, the shade is limited."
+        ],
+        "he": [
+          "הבוקר שייך לילדים: שמונה קבוצות נוער מקומיות משחקות משחקים קצרים, והחברים עוזרים על הקווים.",
+          "אחר הצהריים המארחים מובילים שתי קבוצות מעורבות של מקצוענים לשעבר. כל שער מוסיף ערכת ציוד לקבוצות הנוער.",
+          "ארוחת הצהריים משותפת לכל מי שעל המגרש. כדאי להביא כובע, אין הרבה צל."
+        ]
+      },
+      "schedule": {
+        "inDays": 132,
+        "time": "10:00:00",
+        "durationMinutes": 420,
+        "capacity": 80,
+        "venue": {
+          "en": "Lagoon Sports Ground, Plateau",
+          "he": "מגרש הלגונה, פלאטו"
+        }
+      }
+    },
+    {
+      "slug": "final-night-munich",
+      "kind": "screening",
+      "city": "munich",
+      "photo": "munich",
+      "innerCircleOnly": false,
+      "hosts": [
+        "philipp-lahm",
+        "oliver-kahn"
+      ],
+      "title": {
+        "en": "Final Night in Munich",
+        "he": "ליל הגמר במינכן"
+      },
+      "summary": {
+        "en": "The biggest club match of the season on a big screen, with a captain and a goalkeeper in the room.",
+        "he": "משחק המועדונים הגדול של העונה על מסך גדול, עם קפטן ושוער בחדר."
+      },
+      "body": {
+        "en": [
+          "Doors open two hours early for a preview with the hosts: one question for each team, and one prediction that they will have to live with.",
+          "During the match there are no speeches. At half-time the hosts pick one moment and explain it in two minutes.",
+          "The room stays open for an hour after the trophy is lifted, or after the last penalty."
+        ],
+        "he": [
+          "הדלתות נפתחות שעתיים לפני, לשיחת הכנה עם המארחים: שאלה אחת על כל קבוצה, ותחזית אחת שהם יצטרכו לחיות איתה.",
+          "בזמן המשחק אין נאומים. בהפסקה המארחים בוחרים רגע אחד ומסבירים אותו בשתי דקות.",
+          "החדר נשאר פתוח שעה אחרי הנפת הגביע, או אחרי הפנדל האחרון."
+        ]
+      },
+      "schedule": {
+        "inDays": 155,
+        "time": "19:00:00",
+        "durationMinutes": 300,
+        "capacity": 90,
+        "venue": {
+          "en": "North Stand Lounge, Fröttmaning",
+          "he": "טרקלין היציע הצפוני, פרטמנינג"
+        }
+      }
+    },
+    {
+      "slug": "new-york-screening",
+      "kind": "screening",
+      "city": "new-york",
+      "photo": "new-york",
+      "innerCircleOnly": false,
+      "hosts": [],
+      "title": {
+        "en": "A Final by the River",
+        "he": "גמר על שפת הנהר"
+      },
+      "summary": {
+        "en": "We are looking for the right rooftop. Date and hosts will follow.",
+        "he": "מחפשים את הגג הנכון. התאריך והמארחים יפורסמו בהמשך."
+      },
+      "body": {
+        "en": [
+          "A screening with a skyline behind the screen. We will publish the date, the place and the hosts here as soon as they are settled."
+        ],
+        "he": [
+          "הקרנה עם קו הרקיע מאחורי המסך. התאריך, המקום והמארחים יפורסמו כאן ברגע שייקבעו."
+        ]
+      },
+      "schedule": null
+    },
+    {
+      "slug": "cape-town-match",
+      "kind": "match",
+      "city": "cape-town",
+      "photo": "cape-town",
+      "innerCircleOnly": false,
+      "hosts": [],
+      "title": {
+        "en": "Under Table Mountain",
+        "he": "למרגלות הר השולחן"
+      },
+      "summary": {
+        "en": "A legends match at the southern end of the map. Details to come.",
+        "he": "משחק אגדות בקצה הדרומי של המפה. הפרטים בהמשך."
+      },
+      "body": {
+        "en": [
+          "A legends match with the mountain behind one goal. We will publish the date, the place and the hosts here as soon as they are settled."
+        ],
+        "he": [
+          "משחק אגדות עם ההר מאחורי אחד השערים. התאריך, המקום והמארחים יפורסמו כאן ברגע שייקבעו."
+        ]
+      },
+      "schedule": null
+    },
+    {
+      "slug": "lisbon-by-the-water",
+      "kind": "dinner",
+      "city": "lisbon",
+      "photo": "lisbon",
+      "innerCircleOnly": false,
+      "hosts": [
+        "luis-figo"
+      ],
+      "title": {
+        "en": "Lisbon by the Water",
+        "he": "ליסבון על המים"
+      },
+      "summary": {
+        "en": "An autumn dinner above Alfama, and the long road from a street pitch to the biggest stadiums.",
+        "he": "ארוחת סתיו מעל אלפמה, והדרך הארוכה ממגרש שכונתי לאצטדיונים הגדולים."
+      },
+      "body": {
+        "en": [
+          "Fifty guests met on a terrace above the old town for grilled fish, local wine and a conversation about wingers.",
+          "The evening ended with a short walk down through Alfama, where a small fado house had kept its doors open for us."
+        ],
+        "he": [
+          "חמישים אורחים נפגשו במרפסת מעל העיר העתיקה לדגים על הגריל, יין מקומי ושיחה על שחקני כנף.",
+          "הערב נגמר בהליכה קצרה במורד אלפמה, אל בית פאדו קטן שהשאיר לנו את הדלת פתוחה."
+        ]
+      },
+      "schedule": {
+        "inDays": -38,
+        "time": "19:00:00",
+        "durationMinutes": 240,
+        "capacity": 50,
+        "venue": {
+          "en": "Miradouro Terrace, Alfama",
+          "he": "מרפסת המיראדורו, אלפמה"
+        }
+      }
+    },
+    {
+      "slug": "turin-stadium-walk",
+      "kind": "tour",
+      "city": "turin",
+      "photo": "turin",
+      "innerCircleOnly": false,
+      "hosts": [
+        "alessandro-del-piero",
+        "gianluigi-buffon"
+      ],
+      "title": {
+        "en": "The Turin Stadium Walk",
+        "he": "הסיור בטורינו"
+      },
+      "summary": {
+        "en": "A goalkeeper at one end, a number ten at the other, and a group in between.",
+        "he": "שוער בצד אחד, מספר עשר בצד השני, וקבוצה באמצע."
+      },
+      "body": {
+        "en": [
+          "The group met in the city centre and went out to the stadium together. On the pitch side the hosts set up the same free kick twice, once from each point of view.",
+          "Coffee and gianduja followed, with a question round that ran well past the plan."
+        ],
+        "he": [
+          "הקבוצה נפגשה במרכז העיר ונסעה יחד לאצטדיון. ליד המגרש המארחים הציגו את אותה בעיטה חופשית פעמיים, פעם מכל נקודת מבט.",
+          "אחר כך קפה וג'נדויה, וסבב שאלות שנמשך הרבה מעבר לתכנון."
+        ]
+      },
+      "schedule": {
+        "inDays": -75,
+        "time": "11:00:00",
+        "durationMinutes": 180,
+        "capacity": 30,
+        "venue": {
+          "en": "Stadium main gate, Turin",
+          "he": "השער הראשי של האצטדיון, טורינו"
+        }
+      }
+    }
+  ],
+  "partners": [
+    {
+      "slug": "hotel-tribuna",
+      "category": "hotels",
+      "photo": "hotel-hall",
+      "name": {
+        "en": "Hotel Tribuna",
+        "he": "מלון טריבונה"
+      },
+      "place": {
+        "en": "Milan",
+        "he": "מילאנו"
+      },
+      "summary": {
+        "en": "A grand hall, quiet rooms, and breakfast until the last guest is down.",
+        "he": "אולם גדול, חדרים שקטים, וארוחת בוקר עד שאחרון האורחים יורד."
+      },
+      "body": {
+        "en": [
+          "The kind of lobby where meetings start ten minutes late on purpose. Rooms look onto an inner courtyard, so match nights end in silence.",
+          "Our dinners in Milan are a ten minute walk away, and the front desk knows our members by name."
+        ],
+        "he": [
+          "הלובי שבו פגישות מתחילות בכוונה באיחור של עשר דקות. החדרים פונים לחצר פנימית, ולכן גם לילות משחק נגמרים בשקט.",
+          "הארוחות שלנו במילאנו נמצאות במרחק עשר דקות הליכה, ובקבלה מכירים את החברים שלנו בשם."
+        ]
+      },
+      "benefits": [
+        {
+          "slug": "tribuna-third-night",
+          "code": "LC-TRIBUNA-3",
+          "validForDays": 150,
+          "innerCircleOnly": false,
+          "title": {
+            "en": "Third night free",
+            "he": "לילה שלישי חינם"
+          },
+          "details": {
+            "en": "Book two nights around any club experience and stay a third.",
+            "he": "מזמינים שני לילות סביב חוויה של המועדון ונשארים לילה שלישי."
+          }
+        },
+        {
+          "slug": "tribuna-suite",
+          "code": "LC-TRIBUNA-IC",
+          "validForDays": 90,
+          "innerCircleOnly": true,
+          "title": {
+            "en": "Suite upgrade",
+            "he": "שדרוג לסוויטה"
+          },
+          "details": {
+            "en": "An upgrade to a courtyard suite, when one is free on the day.",
+            "he": "שדרוג לסוויטה הפונה לחצר, אם יש אחת פנויה באותו יום."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "casa-do-relvado",
+      "category": "hotels",
+      "photo": "hotel-room",
+      "name": {
+        "en": "Casa do Relvado",
+        "he": "קאזה דו רלבאדו"
+      },
+      "place": {
+        "en": "Lisbon",
+        "he": "ליסבון"
+      },
+      "summary": {
+        "en": "Nine rooms in an old town house, each named after a position.",
+        "he": "תשעה חדרים בבית עירוני ישן, וכל אחד נקרא על שם עמדה במגרש."
+      },
+      "body": {
+        "en": [
+          "The goalkeeper's room has the thickest walls. The libero is the one with two doors.",
+          "The owners cook dinner twice a week for whoever is in the house."
+        ],
+        "he": [
+          "לחדר השוער יש הקירות הכי עבים. הליברו הוא זה עם שתי דלתות.",
+          "פעמיים בשבוע בעלי הבית מבשלים ארוחת ערב לכל מי שנמצא."
+        ]
+      },
+      "benefits": [
+        {
+          "slug": "relvado-dinner",
+          "code": "LC-RELVADO",
+          "validForDays": 120,
+          "innerCircleOnly": false,
+          "title": {
+            "en": "House dinner for two",
+            "he": "ארוחת בית לזוג"
+          },
+          "details": {
+            "en": "Join a house dinner with any stay of two nights or more.",
+            "he": "הצטרפות לארוחת בית בכל שהות של שני לילות ומעלה."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "the-long-pool",
+      "category": "hotels",
+      "photo": "hotel-pool",
+      "name": {
+        "en": "The Long Pool",
+        "he": "הבריכה הארוכה"
+      },
+      "place": {
+        "en": "Barcelona coast",
+        "he": "חוף ברצלונה"
+      },
+      "summary": {
+        "en": "A garden hotel for the day after, with a pool that takes forty strokes.",
+        "he": "מלון גן ליום שאחרי, עם בריכה של ארבעים תנועות."
+      },
+      "body": {
+        "en": [
+          "Made for recovery days. The garden is quiet until noon, and the kitchen serves late breakfast under the trees.",
+          "Thirty minutes from the city by train."
+        ],
+        "he": [
+          "נבנה לימי התאוששות. הגן שקט עד הצהריים, והמטבח מגיש ארוחת בוקר מאוחרת מתחת לעצים.",
+          "שלושים דקות מהעיר ברכבת."
+        ]
+      },
+      "benefits": [
+        {
+          "slug": "long-pool-day",
+          "code": "LC-POOL-DAY",
+          "validForDays": 75,
+          "innerCircleOnly": false,
+          "title": {
+            "en": "Day guest pass",
+            "he": "כניסה ליום אחד"
+          },
+          "details": {
+            "en": "Pool, garden and lunch for two without a room, on weekdays.",
+            "he": "בריכה, גן וארוחת צהריים לזוג בלי חדר, באמצע השבוע."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "hotel-second-half",
+      "category": "hotels",
+      "photo": "hotel-evening",
+      "name": {
+        "en": "Hotel Second Half",
+        "he": "מלון המחצית השנייה"
+      },
+      "place": {
+        "en": "Kobe",
+        "he": "קובה"
+      },
+      "summary": {
+        "en": "Lanterns at the door, and check-in that starts when you arrive.",
+        "he": "פנסים בכניסה, וצ'ק אין שמתחיל כשמגיעים."
+      },
+      "body": {
+        "en": [
+          "A small hotel for long flights. There is no check-in hour, and tea is served at any time.",
+          "The evening walk to the harbour takes fifteen minutes."
+        ],
+        "he": [
+          "מלון קטן לטיסות ארוכות. אין שעת צ'ק אין, ותה מוגש בכל שעה.",
+          "ההליכה לנמל בערב אורכת חמש עשרה דקות."
+        ]
+      },
+      "benefits": [
+        {
+          "slug": "second-half-late",
+          "code": "LC-LATE-16",
+          "validForDays": 110,
+          "innerCircleOnly": false,
+          "title": {
+            "en": "Check-out at four",
+            "he": "צ'ק אאוט בארבע"
+          },
+          "details": {
+            "en": "Keep the room until 16:00 on the last day.",
+            "he": "החדר נשאר שלך עד 16:00 ביום האחרון."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "table-ninety",
+      "category": "dining",
+      "photo": "table",
+      "name": {
+        "en": "Table Ninety",
+        "he": "שולחן תשעים"
+      },
+      "place": {
+        "en": "London",
+        "he": "לונדון"
+      },
+      "summary": {
+        "en": "A tasting menu in two halves, with a proper break in between.",
+        "he": "תפריט טעימות בשתי מחציות, עם הפסקה אמיתית באמצע."
+      },
+      "body": {
+        "en": [
+          "Ninety minutes, seven small plates, and fifteen minutes at the bar between the fourth and the fifth.",
+          "The menu changes with the season, and always has a full vegetarian side."
+        ],
+        "he": [
+          "תשעים דקות, שבע מנות קטנות, ורבע שעה בבר בין הרביעית לחמישית.",
+          "התפריט מתחלף עם העונה, ותמיד יש לו צד צמחוני מלא."
+        ]
+      },
+      "benefits": [
+        {
+          "slug": "ninety-pairing",
+          "code": "LC-NINETY",
+          "validForDays": 60,
+          "innerCircleOnly": false,
+          "title": {
+            "en": "Pairing on the house",
+            "he": "התאמת משקאות על חשבון הבית"
+          },
+          "details": {
+            "en": "Wine or tea pairing with the full menu, for the whole table.",
+            "he": "התאמת יין או תה לתפריט המלא, לכל השולחן."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "brasa-nueve",
+      "category": "dining",
+      "photo": "grill",
+      "name": {
+        "en": "Brasa Nueve",
+        "he": "בראסה נואבה"
+      },
+      "place": {
+        "en": "Buenos Aires",
+        "he": "בואנוס איירס"
+      },
+      "summary": {
+        "en": "A fire, a grill and a very short menu.",
+        "he": "אש, גריל ותפריט קצר מאוד."
+      },
+      "body": {
+        "en": [
+          "Three cuts, two salads, one dessert. The fire is lit at four and the first table sits at eight.",
+          "The grill master trained as a goalkeeper and still claims everything in his area."
+        ],
+        "he": [
+          "שלושה נתחים, שני סלטים, קינוח אחד. האש נדלקת בארבע, והשולחן הראשון מתיישב בשמונה.",
+          "אחראי הגריל היה פעם שוער, ועדיין יוצא לכל כדור ברחבה שלו."
+        ]
+      },
+      "benefits": [
+        {
+          "slug": "brasa-fireside",
+          "code": "LC-BRASA",
+          "validForDays": 140,
+          "innerCircleOnly": false,
+          "title": {
+            "en": "The fireside table",
+            "he": "השולחן ליד האש"
+          },
+          "details": {
+            "en": "Priority for the table next to the grill, any weekday.",
+            "he": "עדיפות לשולחן שליד הגריל, בכל יום חול."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "bar-mezzala",
+      "category": "dining",
+      "photo": "espresso",
+      "name": {
+        "en": "Bar Mezzala",
+        "he": "בר מצאלה"
+      },
+      "place": {
+        "en": "Rome",
+        "he": "רומא"
+      },
+      "summary": {
+        "en": "Espresso at the counter, and an opinion with every cup.",
+        "he": "אספרסו על הבר, ודעה עם כל כוס."
+      },
+      "body": {
+        "en": [
+          "Open from six in the morning. The sports papers are on the counter, and the seats are for those who have time.",
+          "Try the house blend, and do not order a cappuccino after lunch."
+        ],
+        "he": [
+          "פתוח משש בבוקר. עיתוני הספורט על הדלפק, והכיסאות הם למי שיש לו זמן.",
+          "כדאי לטעום את תערובת הבית, ולא להזמין קפוצ'ינו אחרי הצהריים."
+        ]
+      },
+      "benefits": [
+        {
+          "slug": "mezzala-beans",
+          "code": "LC-MEZZALA",
+          "validForDays": 200,
+          "innerCircleOnly": false,
+          "title": {
+            "en": "A bag of the house blend",
+            "he": "שקית של תערובת הבית"
+          },
+          "details": {
+            "en": "With any breakfast for two, to take home.",
+            "he": "עם כל ארוחת בוקר לזוג, לקחת הביתה."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "cave-des-capitaines",
+      "category": "dining",
+      "photo": "cellar",
+      "name": {
+        "en": "Cave des Capitaines",
+        "he": "מרתף הקפטנים"
+      },
+      "place": {
+        "en": "Bordeaux",
+        "he": "בורדו"
+      },
+      "summary": {
+        "en": "A cellar that opens its old vintages for small groups.",
+        "he": "מרתף שפותח בצירים ישנים לקבוצות קטנות."
+      },
+      "body": {
+        "en": [
+          "The tasting runs through five wines from five decades, and each one comes with a story from that season.",
+          "For guests of legal drinking age. A grape juice tasting is available for everyone else."
+        ],
+        "he": [
+          "הטעימה עוברת בחמישה יינות מחמישה עשורים, וכל אחד מגיע עם סיפור מאותה עונה.",
+          "לאורחים בגיל המותר לשתיית אלכוהול. לכל השאר יש טעימת מיצי ענבים."
+        ]
+      },
+      "benefits": [
+        {
+          "slug": "cave-private",
+          "code": "LC-CAVE-IC",
+          "validForDays": 100,
+          "innerCircleOnly": true,
+          "title": {
+            "en": "Private tasting",
+            "he": "טעימה פרטית"
+          },
+          "details": {
+            "en": "The cellar to yourselves for an evening, up to eight guests.",
+            "he": "המרתף כולו שלכם לערב אחד, עד שמונה אורחים."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "the-away-train",
+      "category": "travel",
+      "photo": "train",
+      "name": {
+        "en": "The Away Train",
+        "he": "רכבת החוץ"
+      },
+      "place": {
+        "en": "Across Europe",
+        "he": "ברחבי אירופה"
+      },
+      "summary": {
+        "en": "Night trains to matches, with dinner at a real table.",
+        "he": "רכבות לילה למשחקים, עם ארוחת ערב ליד שולחן אמיתי."
+      },
+      "body": {
+        "en": [
+          "Leave after work, wake up in the city of the match. The dining car serves two sittings and closes late.",
+          "Routes are published a month ahead."
+        ],
+        "he": [
+          "יוצאים אחרי העבודה ומתעוררים בעיר של המשחק. קרון המסעדה מגיש בשני סבבים ונסגר מאוחר.",
+          "המסלולים מתפרסמים חודש מראש."
+        ]
+      },
+      "benefits": [
+        {
+          "slug": "away-train-cabin",
+          "code": "LC-AWAY-2",
+          "validForDays": 130,
+          "innerCircleOnly": false,
+          "title": {
+            "en": "Two in a cabin for one",
+            "he": "שניים בתא במחיר של אחד"
+          },
+          "details": {
+            "en": "Bring a friend in a double cabin on any midweek departure.",
+            "he": "מצרפים חבר לתא זוגי בכל יציאה באמצע השבוע."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "offside-sailing",
+      "category": "travel",
+      "photo": "sail",
+      "name": {
+        "en": "Offside Sailing",
+        "he": "אופסייד שייט"
+      },
+      "place": {
+        "en": "Adriatic coast",
+        "he": "החוף האדריאטי"
+      },
+      "summary": {
+        "en": "A week on a wooden boat, with no match on the calendar.",
+        "he": "שבוע על סירת עץ, בלי אף משחק בלוח."
+      },
+      "body": {
+        "en": [
+          "For the two weeks in summer when nobody plays. Eight guests, a skipper, and a new bay every evening.",
+          "No sailing experience needed."
+        ],
+        "he": [
+          "לשבועיים בקיץ שבהם אף אחד לא משחק. שמונה אורחים, סקיפר, ומפרץ חדש בכל ערב.",
+          "לא נדרש ניסיון בשיט."
+        ]
+      },
+      "benefits": [
+        {
+          "slug": "offside-early",
+          "code": "LC-OFFSIDE",
+          "validForDays": 180,
+          "innerCircleOnly": false,
+          "title": {
+            "en": "First choice of cabin",
+            "he": "בחירה ראשונה של תא"
+          },
+          "details": {
+            "en": "Choose your cabin before booking opens to the public.",
+            "he": "בוחרים תא לפני שההזמנות נפתחות לקהל."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "carried-by-hand",
+      "category": "travel",
+      "photo": "suitcases",
+      "name": {
+        "en": "Carried by Hand",
+        "he": "נישא ביד"
+      },
+      "place": {
+        "en": "Edinburgh",
+        "he": "אדינבורו"
+      },
+      "summary": {
+        "en": "Your bags leave home before you do, and wait in the room.",
+        "he": "המזוודות יוצאות מהבית לפניך ומחכות בחדר."
+      },
+      "body": {
+        "en": [
+          "A luggage service run by people who miss railway porters. Bags are collected the day before and travel by rail.",
+          "Scarves are ironed on request."
+        ],
+        "he": [
+          "שירות מזוודות של אנשים שמתגעגעים לסבלים של תחנות הרכבת. התיקים נאספים יום לפני ונוסעים ברכבת.",
+          "לפי בקשה, גם מגהצים צעיפים."
+        ]
+      },
+      "benefits": [
+        {
+          "slug": "carried-return",
+          "code": "LC-CARRIED",
+          "validForDays": 95,
+          "innerCircleOnly": false,
+          "title": {
+            "en": "The way back is free",
+            "he": "הדרך חזרה חינם"
+          },
+          "details": {
+            "en": "Send one bag, and its return trip is on them.",
+            "he": "שולחים תיק אחד, והחזרה שלו עליהם."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "cordovan-eleven",
+      "category": "brands",
+      "photo": "leather",
+      "name": {
+        "en": "Cordovan Eleven",
+        "he": "קורדובן אחת עשרה"
+      },
+      "place": {
+        "en": "Porto",
+        "he": "פורטו"
+      },
+      "summary": {
+        "en": "Belts, bags and laced leather footballs, made in one workshop.",
+        "he": "חגורות, תיקים וכדורי עור עם שרוכים, מסדנה אחת."
+      },
+      "body": {
+        "en": [
+          "Eleven people work here, and each piece is signed by the one who made it. The footballs are for the shelf, or for one very good afternoon.",
+          "Repairs are free for life."
+        ],
+        "he": [
+          "אחד עשר אנשים עובדים כאן, וכל פריט חתום בידי מי שהכין אותו. הכדורים נועדו למדף, או לאחר צהריים אחד טוב במיוחד.",
+          "התיקונים חינם לכל החיים."
+        ]
+      },
+      "benefits": [
+        {
+          "slug": "cordovan-initials",
+          "code": "LC-CORDOVAN",
+          "validForDays": 160,
+          "innerCircleOnly": false,
+          "title": {
+            "en": "Your initials, by hand",
+            "he": "ראשי התיבות שלך, בעבודת יד"
+          },
+          "details": {
+            "en": "Free engraving on any order.",
+            "he": "חריטה חינם בכל הזמנה."
+          }
+        },
+        {
+          "slug": "cordovan-workshop",
+          "code": "LC-ELEVEN-IC",
+          "validForDays": 85,
+          "innerCircleOnly": true,
+          "title": {
+            "en": "A morning at the workshop",
+            "he": "בוקר בסדנה"
+          },
+          "details": {
+            "en": "Stitch your own football with one of the eleven.",
+            "he": "תופרים כדור משלכם עם אחד מהאחד עשר."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "extra-time-baths",
+      "category": "culture",
+      "photo": "baths",
+      "name": {
+        "en": "Extra Time Baths",
+        "he": "מרחצאות ההארכה"
+      },
+      "place": {
+        "en": "Budapest",
+        "he": "בודפשט"
+      },
+      "summary": {
+        "en": "Warm water, high ceilings, and nobody checking the clock.",
+        "he": "מים חמים, תקרות גבוהות, ואף אחד לא מסתכל על השעון."
+      },
+      "body": {
+        "en": [
+          "The city where the great Hungarian side of the fifties was made is also a city of baths. This one opens early and closes late.",
+          "Towels are included, and silence is encouraged."
+        ],
+        "he": [
+          "העיר שבה נבנתה הנבחרת ההונגרית הגדולה של שנות החמישים היא גם עיר של מרחצאות. המקום הזה נפתח מוקדם ונסגר מאוחר.",
+          "מגבות כלולות, ושקט מומלץ."
+        ]
+      },
+      "benefits": [
+        {
+          "slug": "baths-morning",
+          "code": "LC-EXTRA-30",
+          "validForDays": 70,
+          "innerCircleOnly": false,
+          "title": {
+            "en": "Thirty minutes of extra time",
+            "he": "שלושים דקות הארכה"
+          },
+          "details": {
+            "en": "Added to any morning ticket.",
+            "he": "תוספת לכל כרטיס בוקר."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "the-back-pages",
+      "category": "culture",
+      "photo": "bookshop",
+      "name": {
+        "en": "The Back Pages",
+        "he": "העמודים האחוריים"
+      },
+      "place": {
+        "en": "Dublin",
+        "he": "דבלין"
+      },
+      "summary": {
+        "en": "A bookshop that shelves football next to poetry.",
+        "he": "חנות ספרים שבה הכדורגל עומד ליד השירה."
+      },
+      "body": {
+        "en": [
+          "Two armchairs, one cat, and a wall of memoirs, match histories and old annuals.",
+          "Once a month the shop closes early for a reading."
+        ],
+        "he": [
+          "שתי כורסאות, חתול אחד, וקיר של זיכרונות, ספרי משחקים ושנתונים ישנים.",
+          "פעם בחודש החנות נסגרת מוקדם לערב קריאה."
+        ]
+      },
+      "benefits": [
+        {
+          "slug": "back-pages-book",
+          "code": "LC-PAGES",
+          "validForDays": 220,
+          "innerCircleOnly": false,
+          "title": {
+            "en": "The bookseller's pick",
+            "he": "הבחירה של המוכר"
+          },
+          "details": {
+            "en": "A second-hand football book of their choice with any purchase.",
+            "he": "ספר כדורגל יד שנייה לפי בחירתם, עם כל קנייה."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "the-reading-room",
+      "category": "culture",
+      "photo": "library",
+      "name": {
+        "en": "The Reading Room",
+        "he": "חדר הקריאה"
+      },
+      "place": {
+        "en": "Munich",
+        "he": "מינכן"
+      },
+      "summary": {
+        "en": "A private library of match programmes, open to our members on weekdays.",
+        "he": "ספרייה פרטית של תוכניות משחק, פתוחה לחברים שלנו באמצע השבוע."
+      },
+      "body": {
+        "en": [
+          "Programmes, team sheets and letters from ninety years of football, in order and behind glass.",
+          "The librarian will find the programme of any match you once attended, if one was kept."
+        ],
+        "he": [
+          "תוכניות, הרכבים ומכתבים מתשעים שנות כדורגל, לפי סדר ומאחורי זכוכית.",
+          "הספרנית תמצא את התוכנייה של כל משחק שהייתם בו, אם נשמרה אחת."
+        ]
+      },
+      "benefits": [
+        {
+          "slug": "reading-room-print",
+          "code": "LC-READING",
+          "validForDays": 170,
+          "innerCircleOnly": false,
+          "title": {
+            "en": "A print of your match",
+            "he": "הדפס של המשחק שלך"
+          },
+          "details": {
+            "en": "A framed copy of one programme from the archive.",
+            "he": "עותק ממוסגר של תוכנייה אחת מהארכיון."
+          }
+        }
+      ]
+    }
+  ],
+  "memorabilia": [
+    {
+      "slug": "laced-boots",
+      "photo": "boots",
+      "era": "1930s",
+      "title": {
+        "en": "Ankle boots with leather studs",
+        "he": "נעליים גבוהות עם פקקי עור"
+      },
+      "body": {
+        "en": "High sides, long laces, and heavy as soon as it rained. The pair was resoled at least twice by someone who knew what he was doing.",
+        "he": "צדדים גבוהים, שרוכים ארוכים, וכבדות מהרגע שירד גשם. הזוג קיבל סוליה חדשה לפחות פעמיים, מידיים מקצועיות."
+      }
+    },
+    {
+      "slug": "ball-and-programmes",
+      "photo": "signed-ball",
+      "era": "1960s",
+      "title": {
+        "en": "A signed ball with match programmes",
+        "he": "כדור חתום עם תוכניות משחק"
+      },
+      "body": {
+        "en": "A ball passed around a dressing room for signatures, kept together with the programmes of the same season.",
+        "he": "כדור שעבר מיד ליד בחדר ההלבשה לחתימות, ונשמר יחד עם תוכניות המשחק של אותה עונה."
+      }
+    },
+    {
+      "slug": "cup-run-shirt",
+      "photo": "shirt",
+      "era": "1961",
+      "title": {
+        "en": "A shirt from a cup run",
+        "he": "חולצה ממסע גביע"
+      },
+      "body": {
+        "en": "Heavy cotton, long sleeves and no name on the back. Worn in spring, washed by hand, and never thrown away.",
+        "he": "כותנה כבדה, שרוולים ארוכים ובלי שם על הגב. נלבשה באביב, נשטפה ביד, ואף פעם לא נזרקה."
+      }
+    },
+    {
+      "slug": "winners-medal",
+      "photo": "medal",
+      "era": "1920s",
+      "title": {
+        "en": "An amateur winners medal",
+        "he": "מדליית זוכים של חובבנים"
+      },
+      "body": {
+        "en": "Small enough to lose in a pocket, which is probably how it was lost. On the back there was once a name.",
+        "he": "קטנה מספיק כדי ללכת לאיבוד בכיס, וכנראה כך היא אבדה. מאחור היה פעם שם."
+      }
+    },
+    {
+      "slug": "keepers-gloves",
+      "photo": "gloves",
+      "era": "1990s",
+      "title": {
+        "en": "A pair of keeper's gloves",
+        "he": "זוג כפפות שוער"
+      },
+      "body": {
+        "en": "The palms are worn on the right side only. Every goalkeeper has a favourite corner.",
+        "he": "הכפות שחוקות רק בצד ימין. לכל שוער יש פינה אהובה."
+      }
+    },
+    {
+      "slug": "captains-armband",
+      "photo": "armband",
+      "era": "1970s",
+      "title": {
+        "en": "A captain's armband",
+        "he": "סרט קפטן"
+      },
+      "body": {
+        "en": "A strip of cloth with one letter. It is the lightest thing in the cabinet, and the one people ask about most.",
+        "he": "רצועת בד עם אות אחת. הפריט הכי קל בוויטרינה, וזה ששואלים עליו הכי הרבה."
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slug": "the-afternoon-wembley-learned",
+      "player": "ferenc-puskas",
+      "daysAgo": 4,
+      "source": "https://en.wikipedia.org/wiki/England_v_Hungary_(1953)",
+      "video": {
+        "id": "yqp6GSgRtRs",
+        "channel": "MLSZ TV Archív"
+      },
+      "title": {
+        "en": "The Afternoon Wembley Learned a New Game",
+        "he": "אחר הצהריים שבו ומבלי למדה משחק חדש"
+      },
+      "summary": {
+        "en": "In November 1953 Hungary came to London unbeaten since 1950, and left with six goals.",
+        "he": "בנובמבר 1953 הגיעה הונגריה ללונדון בלי הפסד מאז 1950, ויצאה משם עם שישה שערים."
+      },
+      "body": {
+        "en": [
+          "On 25 November 1953, 105,000 people came to Wembley for a friendly. England, the country that had invented the game, hosted Hungary, the Olympic champions, on a run of 24 matches without defeat.",
+          "Hungary scored in the first minute. The scorer, Nándor Hidegkuti, was listed as a centre forward but played well behind the attack, and the England centre half never found out whether to follow him or to stay. Either answer left a gap.",
+          "Then came the moment that outlived the match. Ferenc Puskás received the ball near the right side of the goal, and as Billy Wright came in to tackle, rolled it back with the sole of his foot and finished. The drag-back was over before Wright had stopped sliding.",
+          "It ended 6-3. The return match in Budapest a few months later ended 7-1. What made the first one famous was not only the score: it was the discovery that positions could be a starting point and not a rule."
+        ],
+        "he": [
+          "ב-25 בנובמבר 1953 הגיעו 105,000 איש לוומבלי למשחק ידידות. אנגליה, המדינה שהמציאה את המשחק, אירחה את הונגריה, האלופה האולימפית, ברצף של 24 משחקים בלי הפסד.",
+          "הונגריה כבשה כבר בדקה הראשונה. הכובש, נאנדור הידגקוטי, נרשם כחלוץ מרכזי אבל שיחק הרבה מאחורי ההתקפה, והבלם האנגלי לא ידע אם לרדוף אחריו או להישאר במקום. כל תשובה השאירה חור.",
+          "ואז הגיע הרגע ששרד יותר מהמשחק. פרנץ פושקאש קיבל את הכדור בצד ימין של הרחבה, וכשבילי רייט נכנס לתיקול, משך אותו לאחור בסוליה וכבש. התרגיל נגמר לפני שרייט סיים להחליק.",
+          "זה נגמר 3-6. משחק הגומלין בבודפשט, כמה חודשים אחר כך, נגמר 1-7. מה שהפך את המשחק הראשון למפורסם לא היה רק התוצאה: זו הייתה התגלית שעמדות במגרש הן נקודת פתיחה ולא חוק."
+        ]
+      }
+    },
+    {
+      "slug": "seventeen-in-stockholm",
+      "player": "pele",
+      "daysAgo": 11,
+      "source": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_final",
+      "video": {
+        "id": "JE2xPzeSiBc",
+        "channel": "FIFA",
+        "embeddable": false
+      },
+      "title": {
+        "en": "Seventeen, in a World Cup Final",
+        "he": "בן שבע עשרה, בגמר המונדיאל"
+      },
+      "summary": {
+        "en": "Two goals, one of them a header at the very end, and a record that still stands.",
+        "he": "שני שערים, אחד מהם בנגיחה ממש בסוף, ושיא שעדיין מחזיק."
+      },
+      "body": {
+        "en": [
+          "The final was played on 29 June 1958 at Råsunda, just outside Stockholm. Sweden, the hosts, scored first. Their scorer, Nils Liedholm, was 35, and became the oldest player to score in a World Cup final.",
+          "The youngest was on the same pitch. Pelé was 17 years and 249 days old. Ten minutes into the second half he scored the goal that people still describe with their hands.",
+          "Brazil won 5-2, and Pelé added the last goal with a header in stoppage time. It was the first final between a European team and a team from the Americas.",
+          "It was Brazil's first title. It also remains the only World Cup held in Europe that a European team did not win."
+        ],
+        "he": [
+          "הגמר שוחק ב-29 ביוני 1958 באצטדיון רוסונדה, ליד סטוקהולם. שוודיה המארחת כבשה ראשונה. הכובש, נילס לידהולם, היה בן 35, והפך למבוגר ביותר שכבש בגמר מונדיאל.",
+          "הצעיר ביותר היה על אותו מגרש. פלה היה בן 17 ו-249 ימים. עשר דקות אחרי תחילת המחצית השנייה הוא כבש את השער שאנשים עדיין מתארים עם הידיים.",
+          "ברזיל ניצחה 2-5, ופלה הוסיף את השער האחרון בנגיחה בתוספת הזמן. זה היה הגמר הראשון בין נבחרת מאירופה לנבחרת מיבשת אמריקה.",
+          "זה היה התואר הראשון של ברזיל. זה גם נשאר המונדיאל היחיד שנערך באירופה ונבחרת אירופית לא זכתה בו."
+        ]
+      }
+    },
+    {
+      "slug": "the-only-goalkeeper",
+      "player": "lev-yashin",
+      "daysAgo": 19,
+      "source": "https://en.wikipedia.org/wiki/Lev_Yashin",
+      "video": null,
+      "title": {
+        "en": "The Only Goalkeeper",
+        "he": "השוער היחיד"
+      },
+      "summary": {
+        "en": "The Ballon d'Or has been given since 1956. Once, it went to a man in gloves.",
+        "he": "כדור הזהב מוענק מאז 1956. פעם אחת הוא הלך לאיש עם כפפות."
+      },
+      "body": {
+        "en": [
+          "Lev Yashin looked as if he played in black. In truth it was a very dark blue, but the nickname was already decided: the Black Spider.",
+          "He spent his whole career at Dynamo Moscow, where he also kept goal for the ice hockey team and won the Soviet cup with it in 1953. Olympic gold followed in 1956, and the first European Championship in 1960.",
+          "In 1963 he received the Ballon d'Or. He is still the only goalkeeper to have won it.",
+          "In 2019 France Football created a separate prize for the best goalkeeper of the year. There was not much debate about the name. It is the Yashin Trophy."
+        ],
+        "he": [
+          "לב יאשין נראה כאילו הוא משחק בשחור. האמת היא שזה היה כחול כהה מאוד, אבל הכינוי כבר נקבע: העכביש השחור.",
+          "כל הקריירה שלו עברה בדינמו מוסקבה, שם עמד בשער גם בקבוצת הוקי הקרח וזכה איתה בגביע הסובייטי ב-1953. אחר כך באו הזהב האולימפי ב-1956 ואליפות אירופה הראשונה ב-1960.",
+          "ב-1963 הוא קיבל את כדור הזהב. עד היום הוא השוער היחיד שזכה בו.",
+          "ב-2019 יצר פראנס פוטבול פרס נפרד לשוער הטוב בשנה. על השם לא היה הרבה ויכוח: גביע יאשין."
+        ]
+      }
+    },
+    {
+      "slug": "seven-players-one-goal",
+      "player": "carlos-alberto-torres",
+      "daysAgo": 27,
+      "source": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_final",
+      "video": {
+        "id": "kBJVZ5k-F3M",
+        "channel": "FIFA",
+        "embeddable": false
+      },
+      "title": {
+        "en": "Seven Players, One Goal",
+        "he": "שבעה שחקנים, שער אחד"
+      },
+      "summary": {
+        "en": "The fourth goal of the 1970 final took the whole team, and one captain arriving at full speed.",
+        "he": "השער הרביעי בגמר 1970 היה של כל הקבוצה, ושל קפטן אחד שהגיע בכל הכוח."
+      },
+      "body": {
+        "en": [
+          "By the closing minutes at the Azteca on 21 June 1970, the final was already decided. Brazil led Italy 3-1, and could have kept the ball in a corner.",
+          "They did something else. Seven outfield players touched the ball, from the left side to the centre, until it reached Pelé at the edge of the area. He waited, and rolled it into an empty space on his right.",
+          "The space was not empty for long. Carlos Alberto, the right back and captain, arrived running and hit it first time into the far corner.",
+          "The third title gave Brazil the Jules Rimet Trophy to keep. It was stolen in Rio in 1983 and never recovered. The goal is in better condition."
+        ],
+        "he": [
+          "בדקות האחרונות באצטקה, ב-21 ביוני 1970, הגמר כבר הוכרע. ברזיל הובילה 1-3 על איטליה, ויכלה לשמור על הכדור בפינה.",
+          "היא עשתה משהו אחר. שבעה שחקני שדה נגעו בכדור, מצד שמאל אל המרכז, עד שהגיע לפלה על קו הרחבה. הוא חיכה, וגלגל אותו לשטח ריק מימינו.",
+          "השטח לא נשאר ריק הרבה זמן. קרלוס אלברטו, המגן הימני והקפטן, הגיע בריצה ובעט בנגיעה ראשונה לפינה הרחוקה.",
+          "התואר השלישי נתן לברזיל את גביע ז'ול רימה לתמיד. הוא נגנב בריו ב-1983 ולא נמצא. השער במצב טוב יותר."
+        ]
+      }
+    },
+    {
+      "slug": "a-turn-with-a-name",
+      "player": "johan-cruyff",
+      "daysAgo": 36,
+      "source": "https://en.wikipedia.org/wiki/Cruyff_turn",
+      "video": null,
+      "title": {
+        "en": "A Turn With a Name",
+        "he": "הסיבוב שקיבל שם"
+      },
+      "summary": {
+        "en": "It was not the first time anyone did it. It was the time everyone saw it.",
+        "he": "זו לא הייתה הפעם הראשונה שמישהו עשה את זה. זו הייתה הפעם שכולם ראו."
+      },
+      "body": {
+        "en": [
+          "The Netherlands and Sweden met in the group stage of the 1974 World Cup. Midway through the first half Johan Cruyff had the ball on the left, with his back to goal and Jan Olsson tight behind him.",
+          "Cruyff shaped to pass. Instead, he dragged the ball behind his standing leg, turned half a circle, and was gone before Olsson had finished believing the pass.",
+          "No goal came of it, and the match ended 0-0. Others had made the same move before, Pelé among them.",
+          "But a move needs a stage to get a name. Since that evening children in every country learn the Cruyff turn, usually before they learn who Cruyff was."
+        ],
+        "he": [
+          "הולנד ושוודיה נפגשו בשלב הבתים של מונדיאל 1974. באמצע המחצית הראשונה קיבל יוהאן קרויף את הכדור בצד שמאל, עם הגב לשער ועם יאן אולסון צמוד מאחוריו.",
+          "קרויף התכונן למסור. במקום זה הוא משך את הכדור מאחורי רגל העמידה, הסתובב חצי סיבוב, ונעלם לפני שאולסון הפסיק להאמין למסירה.",
+          "שער לא יצא מזה, והמשחק נגמר 0-0. אחרים עשו את התרגיל לפניו, ובהם פלה.",
+          "אבל תרגיל צריך במה כדי לקבל שם. מאז אותו ערב ילדים בכל מדינה לומדים את הסיבוב של קרויף, בדרך כלל לפני שהם יודעים מי היה קרויף."
+        ]
+      }
+    },
+    {
+      "slug": "four-minutes-in-mexico",
+      "player": "diego-maradona",
+      "daysAgo": 48,
+      "source": "https://en.wikipedia.org/wiki/Argentina_v_England_(1986_FIFA_World_Cup)",
+      "video": {
+        "id": "Da_CDPRG2j0",
+        "channel": "FIFA",
+        "embeddable": false
+      },
+      "title": {
+        "en": "Four Minutes in Mexico",
+        "he": "ארבע דקות במקסיקו"
+      },
+      "summary": {
+        "en": "The most argued goal and the most admired one, by the same player, in the same match.",
+        "he": "השער הכי שנוי במחלוקת והשער הכי נערץ, של אותו שחקן, באותו משחק."
+      },
+      "body": {
+        "en": [
+          "Six minutes into the second half of the 1986 quarter-final, Diego Maradona jumped with Peter Shilton for a high ball. Maradona was 18 centimetres shorter. He reached it first, with his hand, and the goal was given.",
+          "Four minutes later he received the ball inside his own half. He went past five England players and scored again.",
+          "Argentina won 2-1. Asked about the first goal, he said it was scored a little with his head and a little with the hand of God.",
+          "The second one was later voted the Goal of the Century. It is hard to think of another match that holds both ends of the game so close together."
+        ],
+        "he": [
+          "שש דקות אחרי תחילת המחצית השנייה של רבע הגמר ב-1986 קפץ דייגו מראדונה עם פיטר שילטון לכדור גבוה. מראדונה היה נמוך ממנו ב-18 סנטימטרים. הוא הגיע ראשון, עם היד, והשער אושר.",
+          "ארבע דקות אחר כך הוא קיבל את הכדור בחצי שלו. הוא עבר חמישה שחקנים אנגלים וכבש שוב.",
+          "ארגנטינה ניצחה 1-2. כשנשאל על השער הראשון אמר שהוא הובקע קצת עם הראש וקצת עם יד האלוהים.",
+          "השני נבחר מאוחר יותר לשער המאה. קשה לחשוב על עוד משחק שמחזיק את שני הקצוות של הכדורגל כל כך קרוב זה לזה."
+        ]
+      }
+    },
+    {
+      "slug": "from-monrovia-to-the-presidency",
+      "player": "george-weah",
+      "daysAgo": 61,
+      "source": "https://en.wikipedia.org/wiki/George_Weah",
+      "video": null,
+      "title": {
+        "en": "A Striker, Then a President",
+        "he": "חלוץ, ואז נשיא"
+      },
+      "summary": {
+        "en": "In 1995 George Weah was the best player in the world. In 2018 he took an oath of office.",
+        "he": "ב-1995 היה ג'ורג' וואה השחקן הטוב בעולם. ב-2018 הוא הושבע לתפקיד."
+      },
+      "body": {
+        "en": [
+          "George Weah was the top scorer of the 1994-95 Champions League with Paris Saint-Germain, and moved to Milan the same summer. By the end of 1995 he had won both the Ballon d'Or and the FIFA World Player of the Year award.",
+          "He is still the only player to win either while representing an African country.",
+          "Politics took longer than football. He lost the presidential election of 2005, ran for vice president in 2011 and lost again, and won in 2017.",
+          "On 22 January 2018 he was sworn in as the 25th president of Liberia, the first former professional footballer in Africa to lead a country. He served until 2024."
+        ],
+        "he": [
+          "ג'ורג' וואה היה מלך השערים של ליגת האלופות בעונת 1994-95 עם פריז סן ז'רמן, ועבר למילאן באותו קיץ. עד סוף 1995 הוא זכה גם בכדור הזהב וגם בתואר שחקן השנה של פיפ\"א.",
+          "הוא עדיין השחקן היחיד שזכה בפרסים האלה כשהוא מייצג מדינה אפריקאית.",
+          "הפוליטיקה לקחה יותר זמן מהכדורגל. הוא הפסיד בבחירות לנשיאות ב-2005, התמודד על תפקיד סגן הנשיא ב-2011 והפסיד שוב, וניצח ב-2017.",
+          "ב-22 בינואר 2018 הוא הושבע לנשיא ה-25 של ליבריה, הכדורגלן המקצועני לשעבר הראשון באפריקה שעמד בראש מדינה. הוא כיהן עד 2024."
+        ]
+      }
+    },
+    {
+      "slug": "the-volley-at-hampden",
+      "player": "zinedine-zidane",
+      "daysAgo": 74,
+      "source": "https://en.wikipedia.org/wiki/2002_UEFA_Champions_League_final",
+      "video": {
+        "id": "7bXAZfRTZQk",
+        "channel": "Real Madrid"
+      },
+      "title": {
+        "en": "The Volley at Hampden",
+        "he": "הוולה בהמפדן"
+      },
+      "summary": {
+        "en": "A high ball, a weaker foot, and the last moments of the first half.",
+        "he": "כדור גבוה, הרגל החלשה, והרגעים האחרונים של המחצית הראשונה."
+      },
+      "body": {
+        "en": [
+          "Glasgow, 15 May 2002. Real Madrid and Bayer Leverkusen were level at 1-1, and the first half of the Champions League final was nearly over.",
+          "Roberto Carlos sent the ball high from the left. It was more of a clearance upwards than a cross, and it took a long time to come down. Zinedine Zidane stood at the edge of the area and waited for it.",
+          "He hit it with his left foot, the weaker one, without letting it bounce. It went into the top corner.",
+          "There were no more goals. The 2-1 win gave Real Madrid a ninth European Cup, and gave everyone else a goal to try in the park."
+        ],
+        "he": [
+          "גלזגו, 15 במאי 2002. ריאל מדריד ובאייר לברקוזן היו בתיקו 1-1, והמחצית הראשונה של גמר ליגת האלופות כמעט נגמרה.",
+          "רוברטו קרלוס שלח את הכדור גבוה מצד שמאל. זה היה יותר כדור לשמיים מאשר הרמה, ולקח לו הרבה זמן לרדת. זינדין זידאן עמד על קו הרחבה וחיכה לו.",
+          "הוא בעט ברגל שמאל, החלשה יותר, בלי לתת לכדור לקפוץ. הכדור נכנס לחיבור.",
+          "שערים נוספים לא היו. הניצחון 1-2 נתן לריאל מדריד גביע אירופה תשיעי, ונתן לכל השאר שער לנסות בפארק."
+        ]
+      }
+    },
+    {
+      "slug": "three-from-one-school",
+      "player": "andres-iniesta",
+      "daysAgo": 88,
+      "source": "https://en.wikipedia.org/wiki/2010_FIFA_Ballon_d%27Or",
+      "video": null,
+      "title": {
+        "en": "Three From One School",
+        "he": "שלושה מבית ספר אחד"
+      },
+      "summary": {
+        "en": "In 2010 all three finalists for the Ballon d'Or had grown up in the same academy.",
+        "he": "ב-2010 כל שלושת המועמדים הסופיים לכדור הזהב גדלו באותה אקדמיה."
+      },
+      "body": {
+        "en": [
+          "The final list for the 2010 Ballon d'Or had three names: Andrés Iniesta, Xavi and Lionel Messi. All three had come through La Masia, the academy of Barcelona. No academy had ever filled the whole list before.",
+          "Messi won it, for the second year in a row. Iniesta had scored the only goal of that summer's World Cup final, and Xavi had set the rhythm of the team that won it.",
+          "None of them was tall, and none of them was the fastest in his position. What they shared was an idea, taught early: know where the next pass goes before this one arrives.",
+          "People still argue about who should have won. At the school, it was probably the one year when the answer did not matter."
+        ],
+        "he": [
+          "ברשימה הסופית לכדור הזהב של 2010 היו שלושה שמות: אנדרס אינייסטה, צ'אבי וליונל מסי. שלושתם צמחו בלה מאסיה, האקדמיה של ברצלונה. אף אקדמיה לא מילאה קודם את כל הרשימה.",
+          "מסי זכה, בשנה השנייה ברציפות. אינייסטה כבש באותו קיץ את השער היחיד בגמר המונדיאל, וצ'אבי קבע את הקצב של הנבחרת שזכתה בו.",
+          "אף אחד מהם לא היה גבוה, ואף אחד לא היה המהיר ביותר בעמדה שלו. המשותף להם היה רעיון שנלמד מוקדם: לדעת לאן הולכת המסירה הבאה לפני שהנוכחית מגיעה.",
+          "עד היום מתווכחים מי היה צריך לזכות. באקדמיה זו הייתה כנראה השנה היחידה שבה התשובה לא שינתה."
+        ]
+      }
+    },
+    {
+      "slug": "the-end-of-a-ten-year-duel",
+      "player": "luka-modric",
+      "daysAgo": 102,
+      "source": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87",
+      "video": null,
+      "title": {
+        "en": "The End of a Ten Year Duel",
+        "he": "סופו של דו קרב בן עשר שנים"
+      },
+      "summary": {
+        "en": "From 2008 to 2017 two players shared every Ballon d'Or. Then came Luka Modrić.",
+        "he": "מ-2008 עד 2017 חלקו שני שחקנים את כל כדורי הזהב. ואז הגיע לוקה מודריץ'."
+      },
+      "body": {
+        "en": [
+          "Luka Modrić was a child when the war in Croatia reached his village, and his family had to flee. They lived for years in a hotel for refugees in Zadar, and he played football in the hotel car park and wherever else there was room.",
+          "A coach later said that his father made him shin guards out of wood. The big club of the region thought he was too young and too light.",
+          "In 2018 he won the Champions League with Real Madrid, led Croatia to its first World Cup final, and was named the best player of the tournament.",
+          "That winter he received the Ballon d'Or. For ten years in a row it had gone to Lionel Messi or Cristiano Ronaldo. The last winner before them was Kaká, in 2007."
+        ],
+        "he": [
+          "לוקה מודריץ' היה ילד כשהמלחמה בקרואטיה הגיעה לכפר שלו, והמשפחה נאלצה לברוח. הם גרו שנים במלון לפליטים בזאדר, והוא שיחק כדורגל בחניון של המלון ובכל מקום אחר שהיה בו שטח.",
+          "מאמן סיפר אחר כך שאביו הכין לו מגיני שוקיים מעץ. המועדון הגדול של האזור חשב שהוא צעיר מדי וקל מדי.",
+          "ב-2018 הוא זכה בליגת האלופות עם ריאל מדריד, הוביל את קרואטיה לגמר המונדיאל הראשון שלה, ונבחר לשחקן הטוב בטורניר.",
+          "באותו חורף הוא קיבל את כדור הזהב. עשר שנים ברציפות הלך הפרס לליונל מסי או לכריסטיאנו רונאלדו. הזוכה האחרון לפניהם היה קאקה, ב-2007."
+        ]
+      }
+    }
+  ]
+}

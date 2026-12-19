@@ -17,5 +17,12 @@
                 <li><a href="/legends/@player.Slug">@player.Name(Model.Culture)</a> <partial name="_PhotoCredit" model="player" /></li>
             }
         </ul>
+        <h2>@T["Credits.Places"]</h2>
+        <ul class="credit-list">
+            @foreach (var photo in Model.OtherPhotos)
+            {
+                <li><img class="credit-list__thumb" src="/media/club/@photo.PhotoFile" alt="" loading="lazy" /> <partial name="_PhotoCredit" model="photo" /></li>
+            }
+        </ul>
     </div>
 </article>

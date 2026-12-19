@@ -1,0 +1,44 @@
+@page "/partners"
+@model LegendsCircle.Web.Pages.Partners.IndexModel
+@{
+    ViewData["Title"] = T["Nav.Partners"].Value;
+}
+
+<section class="hero hero--compact">
+    <div class="container hero__inner">
+        <p class="eyebrow eyebrow--gold">@T["Partners.Eyebrow"]</p>
+        <h1 class="display">@T["Nav.Partners"]</h1>
+        <p class="lead">@T["Partners.Lead"]</p>
+        <a class="btn btn--outline-light" href="/partners/join">@T["PartnerForm.Title"]</a>
+    </div>
+</section>
+
+<section class="section section--tight">
+    <div class="container">
+        <nav class="chips" aria-label="@T["Partners.Category"]">
+            <a href="/partners" aria-current="@(Model.Category is null ? "page" : null)">@T["Legends.Any"]</a>
+            @foreach (var category in PartnerCategories.All)
+            {
+                <a href="/partners?category=@category" aria-current="@(category == Model.Category ? "page" : null)">@T["Partner.Category." + category]</a>
+            }
+        </nav>
+        <div class="grid grid--cards">
+            @foreach (var partner in Model.Partners)
+            {
+                <article class="card card--media media-card">
+                    <a class="media-card__link" href="/partners/@partner.Slug">
+                        <div class="card__media"><img src="/media/club/@partner.PhotoFile" alt="" loading="lazy" /></div>
+                        <div class="card__body">
+                            <p class="card__meta"><span class="badge">@T["Partner.Category." + partner.Category]</span></p>
+                            <h2 class="h3">@partner.Name</h2>
+                            <p>@partner.Summary</p>
+                            <p class="media-card__foot">@partner.Place</p>
+                        </div>
+                    </a>
+                    <partial name="_PhotoCredit" model="partner" />
+                </article>
+            }
+        </div>
+        <p class="source-note">@T["Partners.Fiction"]</p>
+    </div>
+</section>

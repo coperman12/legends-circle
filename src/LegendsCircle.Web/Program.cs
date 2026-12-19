@@ -1,11 +1,14 @@
 using System.Threading.RateLimiting;
+using LegendsCircle.Core.Club;
 using LegendsCircle.Core.Contact;
 using LegendsCircle.Core.Data;
 using LegendsCircle.Core.Email;
 using LegendsCircle.Core.Localization;
+using LegendsCircle.Core.Media;
 using LegendsCircle.Core.Members;
 using LegendsCircle.Core.Players;
 using LegendsCircle.Data;
+using LegendsCircle.Data.Club;
 using LegendsCircle.Data.Identity;
 using LegendsCircle.Data.Players;
 using LegendsCircle.Web;
@@ -56,6 +59,12 @@ else
 builder.Services.AddSingleton<IContactRequestRepository, ContactRequestRepository>();
 builder.Services.AddSingleton<IPlayerDirectory, PlayerDirectory>();
 builder.Services.AddSingleton<PlayerSnapshotLoader>();
+builder.Services.AddSingleton<IExperienceCatalog, ExperienceCatalog>();
+builder.Services.AddSingleton<IPartnerCatalog, PartnerCatalog>();
+builder.Services.AddSingleton<IMemorabiliaCatalog, MemorabiliaCatalog>();
+builder.Services.AddSingleton<IJournal, Journal>();
+builder.Services.AddSingleton<IMediaCredits, MediaCredits>();
+builder.Services.AddSingleton<ClubSnapshotLoader>();
 builder.Services.AddSingleton(TimeProvider.System);
 
 // Members: Identity over the Dapper stores, email is the user name.
@@ -111,6 +120,7 @@ else
 
 builder.Services.AddScoped<EmailTemplates>();
 builder.Services.AddScoped<AccountMailer>();
+builder.Services.AddScoped<AdminNotifier>();
 builder.Services.Configure<SiteOptions>(builder.Configuration.GetSection("Site"));
 builder.Services.Configure<RouteOptions>(options => options.LowercaseUrls = true);
 
@@ -130,6 +140,7 @@ if (hasDatabase && app.Configuration.GetValue("Database:MigrateOnStartup", true)
 {
     DatabaseMigrator.Migrate(connectionString!, app.Logger);
     await app.Services.GetRequiredService<PlayerSnapshotLoader>().LoadAsync();
+    await app.Services.GetRequiredService<ClubSnapshotLoader>().LoadAsync();
 }
 
 if (!app.Environment.IsDevelopment())

@@ -1,0 +1,24 @@
+@page "/journal"
+@model LegendsCircle.Web.Pages.Journal.IndexModel
+@{
+    ViewData["Title"] = T["Nav.Journal"].Value;
+}
+
+<section class="hero hero--compact">
+    <div class="container hero__inner">
+        <p class="eyebrow eyebrow--gold">@T["Journal.Eyebrow"]</p>
+        <h1 class="display">@T["Nav.Journal"]</h1>
+        <p class="lead">@T["Journal.Lead"]</p>
+    </div>
+</section>
+
+<section class="section section--tight">
+    <div class="container">
+        <div class="grid grid--cards">
+            @foreach (var article in Model.Articles)
+            {
+                <partial name="_ArticleCard" model="article" />
+            }
+        </div>
+    </div>
+</section>

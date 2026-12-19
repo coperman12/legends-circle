@@ -1,0 +1,81 @@
+@page "/experiences"
+@using System.Text.Json
+@model LegendsCircle.Web.Pages.Experiences.IndexModel
+@{
+    ViewData["Title"] = T["Nav.Experiences"].Value;
+}
+
+<section class="hero hero--globe">
+    <div class="container hero__inner globe-hero">
+        <div>
+            <p class="eyebrow eyebrow--gold">@T["Experiences.Eyebrow"]</p>
+            <h1 class="display">@T["Nav.Experiences"]</h1>
+            <p class="lead">@T["Experiences.Lead"]</p>
+            <a class="btn btn--outline-light" href="#list">@T["Experiences.SeeAll"]</a>
+        </div>
+        @* A second way into the list below, so it is hidden from assistive technology. Removed without WebGL. *@
+        <div class="globe" dir="ltr" aria-hidden="true" data-globe
+             data-library="@Url.Content("~/lib/globe/globe.gl.min.js")" data-land="@Url.Content("~/lib/globe/land.json")"></div>
+    </div>
+</section>
+
+<section class="section section--tight" id="list">
+    <div class="container">
+        <form class="filters filters--even" method="get" action="/experiences#list">
+            <div class="filters__field">
+                <label class="field__label" for="kind">@T["Experiences.Kind"]</label>
+                <select class="select" id="kind" name="kind">
+                    <option value="">@T["Legends.Any"]</option>
+                    @foreach (var kind in ExperienceKinds.All)
+                    {
+                        <option value="@kind" selected="@(kind == Model.Kind)">@T["Experience.Kind." + kind]</option>
+                    }
+                </select>
+            </div>
+            <div class="filters__field">
+                <label class="field__label" for="city">@T["Experiences.City"]</label>
+                <select class="select" id="city" name="city">
+                    <option value="">@T["Legends.Any"]</option>
+                    @foreach (var city in Model.Cities)
+                    {
+                        <option value="@city.Slug" selected="@(city.Slug == Model.City)">@city.Name</option>
+                    }
+                </select>
+            </div>
+            <div class="filters__field">
+                <label class="field__label" for="when">@T["Experiences.When"]</label>
+                <select class="select" id="when" name="when">
+                    <option value="">@T["Experiences.Upcoming"]</option>
+                    <option value="past" selected="@Model.IsPast">@T["Experiences.Past"]</option>
+                </select>
+            </div>
+            <button class="btn btn--primary" type="submit">@T["Legends.Apply"]</button>
+        </form>
+
+        <p class="results" role="status">
+            @T["Experiences.Count", Model.Experiences.Count]
+            @if (Model.IsFiltered)
+            {
+                <a href="/experiences#list">@T["Legends.Clear"]</a>
+            }
+        </p>
+
+        @if (Model.Experiences.Count == 0)
+        {
+            <p class="lead">@T["Experiences.Empty"]</p>
+        }
+
+        <div class="grid grid--cards">
+            @foreach (var experience in Model.Experiences)
+            {
+                <partial name="_ExperienceCard" model="experience" />
+            }
+        </div>
+        <p class="source-note">@T["Experiences.Fiction"]</p>
+    </div>
+</section>
+
+@section Scripts {
+    <script type="application/json" id="globe-pins">@Html.Raw(JsonSerializer.Serialize(Model.Pins))</script>
+    <script src="~/js/globe.js" asp-append-version="true" defer></script>
+}

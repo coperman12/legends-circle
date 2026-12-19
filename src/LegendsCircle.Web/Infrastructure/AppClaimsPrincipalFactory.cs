@@ -19,9 +19,3 @@ public sealed class AppClaimsPrincipalFactory(
         return identity;
     }
 }
-
-public static class ClaimsPrincipalExtensions
-{
-    public static string DisplayName(this ClaimsPrincipal user) =>
-        user.FindFirstValue(AppClaimsPrincipalFactory.DisplayNameClaim) ?? user.Identity?.Name ?? "";
-}

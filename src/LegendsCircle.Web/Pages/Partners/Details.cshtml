@@ -1,0 +1,42 @@
+@page "/partners/{slug}"
+@model LegendsCircle.Web.Pages.Partners.DetailsModel
+@{
+    var partner = Model.Partner;
+    ViewData["Title"] = partner.Name;
+}
+
+<section class="hero hero--compact">
+    <div class="container hero__inner cover-hero">
+        <div>
+            <p class="eyebrow eyebrow--gold">@T["Partner.Category." + partner.Category] · @partner.Place</p>
+            <h1 class="display">@partner.Name</h1>
+            <p class="lead">@partner.Summary</p>
+        </div>
+        <figure class="cover-hero__photo">
+            <img src="/media/club/@partner.PhotoFile" alt="" />
+            <figcaption><partial name="_PhotoCredit" model="partner" /></figcaption>
+        </figure>
+    </div>
+</section>
+
+<section class="section section--tight">
+    <div class="container container--narrow">
+        <partial name="_Paragraphs" model="partner.Body" />
+        @if (partner.Benefits.Count > 0)
+        {
+            <h2 class="spaced">@T["Partner.Benefits"]</h2>
+            <div class="stack">
+                @foreach (var benefit in partner.Benefits)
+                {
+                    <partial name="_BenefitCard" model="benefit" />
+                }
+                @if (!User.IsMember())
+                {
+                    <partial name="_JoinBox" model="@("Partner.Locked")" />
+                }
+            </div>
+        }
+        <p class="source-note">@T["Partners.Fiction"]</p>
+        <p><a href="/partners">@T["Partner.Back"]</a></p>
+    </div>
+</section>

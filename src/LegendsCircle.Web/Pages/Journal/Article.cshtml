@@ -1,0 +1,58 @@
+@page "/journal/{slug}"
+@model LegendsCircle.Web.Pages.Journal.ArticleModel
+@{
+    var article = Model.Article;
+    ViewData["Title"] = article.Title;
+}
+
+<section class="hero hero--compact">
+    <div class="container hero__inner player-hero">
+        <figure class="player-hero__photo">
+            <img src="/media/players/@article.PhotoFile" alt="@article.PlayerName" />
+            <figcaption><partial name="_PhotoCredit" model="article" /></figcaption>
+        </figure>
+        <div>
+            <p class="eyebrow eyebrow--gold"><time datetime="@article.PublishedOn.ToString("yyyy-MM-dd")">@article.PublishedOn.ToString("d MMMM yyyy")</time></p>
+            <h1 class="display display--article">@article.Title</h1>
+            <p class="lead">@article.Summary</p>
+        </div>
+    </div>
+</section>
+
+<article class="section section--tight">
+    <div class="container container--narrow">
+        @if (User.IsMember())
+        {
+            <div class="article"><partial name="_Paragraphs" model="article.Body" /></div>
+            @if (article.VideoId is not null && article.VideoEmbeddable)
+            {
+                @* YouTube is contacted only after a click. Without JavaScript the link opens the video there. *@
+                <a class="video" href="https://www.youtube.com/watch?v=@article.VideoId" rel="noopener" data-video="@article.VideoId" data-title="@article.Title">
+                    <span class="video__play" aria-hidden="true"></span>
+                    <span>@T["Journal.Play", article.VideoChannel!]</span>
+                    <small>@T["Journal.PlayNote"]</small>
+                </a>
+            }
+            else if (article.VideoId is not null)
+            {
+                <a class="video video--link" href="https://www.youtube.com/watch?v=@article.VideoId" rel="noopener">
+                    <span>@T["Journal.Watch", article.VideoChannel!]</span>
+                    <small>@T["Journal.WatchNote"]</small>
+                </a>
+            }
+        }
+        else
+        {
+            <partial name="_JoinBox" model="@("Journal.Locked")" />
+        }
+        <p class="source-note">
+            @T["Journal.About"] <a href="/legends/@article.PlayerSlug">@article.PlayerName</a> ·
+            <a href="@article.SourceUrl" rel="noopener">@T["Journal.Source"]</a>
+        </p>
+        <p><a href="/journal">@T["Journal.Back"]</a></p>
+    </div>
+</article>
+
+@section Scripts {
+    <script src="~/js/video.js" asp-append-version="true" defer></script>
+}

@@ -1,0 +1,233 @@
+{
+  "abidjan": {
+    "file": "abidjan.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plateau_2010,_Abidjan.jpg",
+    "author": "RyansWorld",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "armband": {
+    "file": "armband.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Humberto_Coelho_captain_armband_at_Museu_Cosme_Dami%C3%A3o.JPG",
+    "author": "Threeohsix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "barcelona": {
+    "file": "barcelona.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial_(cropped).jpg",
+    "author": "Oh-Barcelona.com from Barcelona, Spain",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "baths": {
+    "file": "baths.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Budapest_Gell%C3%A9rt_Thermal_Bath_(31410492545).jpg",
+    "author": "Jorge Franganillo from Barcelona, Spain",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "bookshop": {
+    "file": "bookshop.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Haunts_Bookshop_interior.jpg",
+    "author": "MiaouDee",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "boots": {
+    "file": "boots.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vintage_(19513885).jpeg",
+    "author": "Jamie Hyde",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "buenos-aires": {
+    "file": "buenos-aires.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Bombonera_2.jpg",
+    "author": "Matibro",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "cape-town": {
+    "file": "cape-town.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Table_Mountain_from_Cape_Town_Stadium_03.jpg",
+    "author": "Nkansahrexford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "cellar": {
+    "file": "cellar.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wine_Cellar_at_Chateau_Kirwan.jpg",
+    "author": "Jon",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "espresso": {
+    "file": "espresso.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Espresso_machine_and_counter_of_a_coffee_bar_in_Rome.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "gloves": {
+    "file": "gloves.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guanti_da_portiere.jpg",
+    "author": "Triple 8",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  "grill": {
+    "file": "grill.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:TraditionalAsado.jpg",
+    "author": "Hadriann at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
+  "hotel-evening": {
+    "file": "hotel-evening.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_lobby_of_Amantaka_luxury_Resort_%26_Hotel_at_blue_hour_in_Luang_Prabang_Laos.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hotel-hall": {
+    "file": "hotel-hall.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lobby_hall_with_couches_and_chandelier_at_The_Fullerton_Bay_Hotel_Singapore.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hotel-pool": {
+    "file": "hotel-pool.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swimming_pool_and_main_building_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "hotel-room": {
+    "file": "hotel-room.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canopy_bed_of_Khan_Pool_Suite_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "kobe": {
+    "file": "kobe.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kobe_Port_Tower_and_Harborland_at_night_20190202-2.jpg",
+    "author": "そらみみ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "leather": {
+    "file": "leather.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inside_a_Leather_Workshop.jpg",
+    "author": "AmiraAdel93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "library": {
+    "file": "library.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_the_library_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "lisbon": {
+    "file": "lisbon.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lisbon_Alfama_Sao_Vicente_Pantheon_from_Sao_Jorge_Castle,_20250604_1714_9406.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "london": {
+    "file": "london.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:London_,_Wembley_-_Wembley_Stadium_-_geograph.org.uk_-_2112482.jpg",
+    "author": "Lewis Clarke",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "medal": {
+    "file": "medal.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Modern_Medal_(FindID_607317).jpg",
+    "author": "North Lincolnshire Museum, Martin Foreman, 2014-03-19 15:50:09",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "milan": {
+    "file": "milan.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milano_-_Galleria_Vittorio_Emanuele_II_-_dettaglio_-_2023-09-13_21-36-46_001.jpg",
+    "author": "Terragio67",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "munich": {
+    "file": "munich.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allianz_arena_golden_hour_Richard_Bartz.jpg",
+    "author": "Richard Bartz , Munich aka Makro Freak",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  "new-york": {
+    "file": "new-york.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-11-17-Lower_Manhattan-0593.jpg",
+    "author": "Superbass",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "rio": {
+    "file": "rio.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maracan%C3%A3_stadium.jpg",
+    "author": "Leandro Neumann Ciuffo",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "sail": {
+    "file": "sail.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sailing_yacht_in_the_sea_(52847829009).jpg",
+    "author": "Jernej Furman from Slovenia",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "shirt": {
+    "file": "shirt.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Football_Museum_Manchester_5686_(14200950872).jpg",
+    "author": "tatchie from lisburn, northern ireland",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "signed-ball": {
+    "file": "signed-ball.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Football_Museum_Manchester_5741_(14016773519).jpg",
+    "author": "tatchie from lisburn, northern ireland",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "suitcases": {
+    "file": "suitcases.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_suitcases_at_Carnforth_-_geograph.org.uk_-_5028760.jpg",
+    "author": "Stephen Craven",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "table": {
+    "file": "table.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DZ6_2629_A_cozy_table_for_two_-_soft_lights_a_single_orchid_and_the_promise_of_a_perfect_evening.jpg",
+    "author": "PattayaPatrol",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "train": {
+    "file": "train.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Transcantabrico_luxury_train_from_the_Luxury_Train_Club_(2367213352).jpg",
+    "author": "Simon Pielow",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "turin": {
+    "file": "turin.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mole_antonelliana,_Torino_panorama_-_panoramio.jpg",
+    "author": "Uccio “Uccio2” D'Ago…",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  }
+}
