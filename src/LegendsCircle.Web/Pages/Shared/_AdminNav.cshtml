@@ -1,0 +1,21 @@
+@{
+    var path = Context.Request.Path.Value;
+}
+<section class="hero hero--compact hero--desk">
+    <div class="container hero__inner">
+        <p class="eyebrow eyebrow--gold">@T["Admin.Title"]</p>
+        <h1 class="display">@ViewData["Title"]</h1>
+    </div>
+</section>
+<nav class="subnav" aria-label="@T["Admin.Nav"]">
+    <div class="container">
+        @foreach (var (href, key) in new[]
+        {
+            ("/admin", "Admin.Overview"), ("/admin/bookings", "Admin.Bookings"), ("/admin/members", "Admin.Members"),
+            ("/admin/inbox", "Admin.Inbox"), ("/admin/audit", "Admin.Audit"),
+        })
+        {
+            <a href="@href" aria-current="@(string.Equals(path, href, StringComparison.OrdinalIgnoreCase) ? "page" : null)">@T[key]</a>
+        }
+    </div>
+</nav>

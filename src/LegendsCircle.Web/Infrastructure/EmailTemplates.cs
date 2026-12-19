@@ -1,4 +1,5 @@
 using System.Net;
+using LegendsCircle.Core.Club;
 using Microsoft.Extensions.Localization;
 
 namespace LegendsCircle.Web.Infrastructure;
@@ -14,6 +15,12 @@ public sealed class EmailTemplates(IStringLocalizer<SharedResource> t)
 
     public (string Subject, string Html, string Text) ResetPassword(string name, string link) =>
         Build(t["Email.Reset.Subject"], t["Email.Greeting", name], t["Email.Reset.Body"], t["Email.Reset.Button"], link);
+
+    /// <param name="outcome">approved, promoted, waitlisted or declined</param>
+    public (string Subject, string Html, string Text) BookingUpdate(string outcome, string name, ExperienceCard experience, string link) =>
+        Build(t[$"Email.Booking.{outcome}.Subject", experience.Title], t["Email.Greeting", name],
+            t[$"Email.Booking.{outcome}.Body", experience.Title, experience.StartsAtLocal?.ToString("d MMMM yyyy, HH:mm") ?? "", experience.City],
+            t["Email.Booking.Button"], link);
 
     private (string, string, string) Build(string subject, string greeting, string body, string button, string link)
     {

@@ -1,0 +1,28 @@
+@page "/admin"
+@model LegendsCircle.Web.Pages.Admin.IndexModel
+@{
+    ViewData["Title"] = T["Admin.Overview"].Value;
+    var counts = Model.Counts;
+}
+<partial name="_AdminNav" />
+
+<section class="section section--tight">
+    <div class="container">
+        <div class="stats">
+            @foreach (var (href, key, value) in new[]
+            {
+                ("/admin/bookings", "Admin.OpenRequests", counts.OpenRequests),
+                ("/admin/bookings?status=waitlisted", "Admin.Waiting", counts.Waiting),
+                ("/admin/inbox", "Admin.NewMessages", counts.NewMessages),
+                ("/admin/members", "Admin.MembersCount", counts.Members),
+                ("/admin/members", "Members.InnerCircle", counts.InnerCircle),
+            })
+            {
+                <a class="card stat" href="@href"><strong>@value</strong><span>@T[key]</span></a>
+            }
+        </div>
+        <header class="row-header spaced"><h2>@T["Admin.Latest"]</h2><a href="/admin/audit">@T["Members.SeeAll"]</a></header>
+        <div class="card"><partial name="_AuditList" model="Model.Latest" /></div>
+        <p class="source-note">@T["Admin.Utc"]</p>
+    </div>
+</section>

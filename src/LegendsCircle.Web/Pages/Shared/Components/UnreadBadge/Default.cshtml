@@ -1,0 +1,5 @@
+@model int
+@if (Model > 0)
+{
+    <a class="unread" href="/members/notifications" aria-label="@T["Notifications.Unread", Model]">@(Model > 99 ? "99+" : Model)</a>
+}

@@ -1,0 +1,43 @@
+@page "/admin/inbox"
+@using LegendsCircle.Core.Admin
+@model LegendsCircle.Web.Pages.Admin.InboxModel
+@{
+    ViewData["Title"] = T["Admin.Inbox"].Value;
+}
+<partial name="_AdminNav" />
+
+<section class="section section--tight">
+    <div class="container">
+        <nav class="chips" aria-label="@T["Admin.Status"]">
+            <a href="/admin/inbox" aria-current="@(Model.Handled ? null : "page")">@T["Admin.InboxNew"]</a>
+            <a href="/admin/inbox?handled=true" aria-current="@(Model.Handled ? "page" : null)">@T["Admin.InboxHandled"]</a>
+        </nav>
+        @if (Model.Messages.Count == 0)
+        {
+            <div class="card locked"><p>@T["Admin.Empty"]</p></div>
+        }
+        <ul class="rows">
+            @foreach (var message in Model.Messages)
+            {
+                <li class="card row-card">
+                    <div class="row-card__main">
+                        <p class="badge-row"><span class="badge badge--leather">@T["Admin.Source." + message.Source]</span></p>
+                        <h2 class="h3"><bdi>@message.Name</bdi> · @(message.Source == MessageSources.Contact ? T["Contact.Topic." + message.Subject].Value : message.Subject)</h2>
+                        @if (message.Message is not null)
+                        {
+                            <p class="row-card__note">@message.Message</p>
+                        }
+                        <p class="row-card__meta"><a href="mailto:@message.Email"><bdi>@message.Email</bdi></a> · @message.CreatedAt.ToString("d MMM yyyy, HH:mm")</p>
+                    </div>
+                    <form method="post">
+                        <input type="hidden" name="source" value="@message.Source" />
+                        <input type="hidden" name="id" value="@message.Id" />
+                        <input type="hidden" name="handled" value="@(Model.Handled ? "true" : "false")" />
+                        <button class="btn btn--outline btn--sm" type="submit" aria-label="@T[Model.Handled ? "Admin.Reopen" : "Admin.MarkHandled"].Value: @message.Name">@T[Model.Handled ? "Admin.Reopen" : "Admin.MarkHandled"]</button>
+                    </form>
+                </li>
+            }
+        </ul>
+        <p class="source-note">@T["Admin.Utc"]</p>
+    </div>
+</section>

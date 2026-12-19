@@ -1,6 +1,7 @@
 using Dapper;
 using LegendsCircle.Core.Data;
 using LegendsCircle.Core.Players;
+using LegendsCircle.Data.Club;
 
 namespace LegendsCircle.Data.Players;
 
@@ -32,7 +33,7 @@ public sealed class PlayerDirectory(IDbConnectionFactory connections) : IPlayerD
     {
         var parameters = new
         {
-            Text = string.IsNullOrWhiteSpace(filter.Text) ? null : $"%{EscapeLike(filter.Text.Trim())}%",
+            Text = string.IsNullOrWhiteSpace(filter.Text) ? null : $"%{ClubSql.EscapeLike(filter.Text.Trim())}%",
             filter.Position,
             filter.Country,
             filter.Decade,
@@ -89,7 +90,4 @@ public sealed class PlayerDirectory(IDbConnectionFactory connections) : IPlayerD
             $"SELECT {CardColumns} {Source} WHERE p.photo_file IS NOT NULL ORDER BY p.name_en",
             cancellationToken: cancellationToken))).AsList();
     }
-
-    private static string EscapeLike(string text) =>
-        text.Replace("\\", "\\\\").Replace("%", "\\%").Replace("_", "\\_");
 }

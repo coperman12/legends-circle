@@ -1,0 +1,13 @@
+@page "/admin/audit"
+@model LegendsCircle.Web.Pages.Admin.AuditModel
+@{
+    ViewData["Title"] = T["Admin.Audit"].Value;
+}
+<partial name="_AdminNav" />
+
+<section class="section section--tight">
+    <div class="container">
+        <div class="card"><partial name="_AuditList" model="Model.Entries" /></div>
+        <p class="source-note">@T["Admin.Utc"]</p>
+    </div>
+</section>

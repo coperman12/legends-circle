@@ -53,6 +53,7 @@
                     @if (User.Identity?.IsAuthenticated == true)
                     {
                         <a class="btn btn--ghost btn--sm" href="/members" title="@T["Nav.Account"]">@User.DisplayName()</a>
+                        @await Component.InvokeAsync("UnreadBadge")
                         <form method="post" action="/account/logout" asp-antiforgery="true">
                             <button class="btn btn--outline-light btn--sm" type="submit">@T["Nav.Logout"]</button>
                         </form>

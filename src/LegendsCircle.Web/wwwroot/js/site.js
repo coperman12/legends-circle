@@ -26,3 +26,6 @@
     }
   });
 })();
+
+// On a narrow screen the sub navigation scrolls sideways: bring the current page into view.
+document.querySelector('.subnav [aria-current="page"]')?.scrollIntoView({ block: "nearest", inline: "center" });

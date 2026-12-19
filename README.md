@@ -67,11 +67,26 @@ Who sees what:
 
 Benefit codes a viewer may not use are cut off in the SQL query, not in the page.
 
+## Bookings
+
+A member asks to join, an admin answers at `/admin`. Every change runs in a stored procedure (`db/procedures/booking_*.sql`) that locks the experience row first, so two admins approving the last place at the same moment cannot overbook it. There is a test that approves ten requests in parallel.
+
+- Approving when every place is taken puts the request on the waiting list.
+- When an approved member cancels, the first in line gets the place automatically, in the same transaction.
+- An approved place can be cancelled until 48 hours before the start.
+- Members get a notification on the site and, unless they turned it off, an email in their own language with an `.ics` calendar file.
+
+The first admin is made from the command line, after registering and confirming the email on the site:
+
+```bash
+docker compose exec web dotnet LegendsCircle.Web.dll grant-admin you@example.com
+```
+
 ## Layout
 
 ```text
 src/
-  LegendsCircle.Web     pages, layout, localization, /admin (planned)
+  LegendsCircle.Web     pages, layout, localization, /admin
   LegendsCircle.Core    domain types and interfaces
   LegendsCircle.Data    MySQL access and the migrator
 tools/
@@ -90,7 +105,7 @@ tests/
 2. Public site, registration and sign-in ✅
 3. Players directory and import from Wikidata and Wikimedia Commons ✅
 4. Member area: experiences with a 3D globe, partners, benefits, memorabilia, journal ✅
-5. Bookings, waiting lists and notifications
+5. Bookings, waiting lists, notifications, profile and the admin area ✅
 6. Donations with Stripe test mode
 7. Full Hebrew content
 8. Live demo

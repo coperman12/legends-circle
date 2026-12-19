@@ -70,9 +70,9 @@
         @if (experience.IsComingSoon || Model.DetailsOpen)
         {
             <partial name="_Paragraphs" model="experience.Body" />
-            @if (!Model.IsPast && !experience.IsComingSoon)
+            @if (Model.Booking is not null)
             {
-                <div class="alert alert--info">@T["Experience.RequestsSoon"]</div>
+                <partial name="_BookingBox" model="Model" />
             }
         }
         else if (User.IsMember())

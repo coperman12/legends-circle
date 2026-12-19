@@ -180,7 +180,6 @@
   <data name="Experience.Programme" xml:space="preserve"><value>התוכנית</value></data>
   <data name="Experience.Locked" xml:space="preserve"><value>השעה, המקום והתוכנית פתוחים לחברי המועדון. ההצטרפות חינם.</value></data>
   <data name="Experience.LockedInner" xml:space="preserve"><value>השעה, המקום והתוכנית פתוחים לחברי ה-Inner Circle.</value></data>
-  <data name="Experience.RequestsSoon" xml:space="preserve"><value>בקשות השתתפות ייפתחו כאן בקרוב.</value></data>
   <data name="Experience.Back" xml:space="preserve"><value>חזרה לכל החוויות</value></data>
   <data name="Partners.Eyebrow" xml:space="preserve"><value>החברים של המועדון</value></data>
   <data name="Partners.Lead" xml:space="preserve"><value>מלונות, מסעדות, מסעות ובעלי מלאכה שדואגים לחברים שלנו.</value></data>
@@ -235,4 +234,128 @@
   <data name="Credits.Places" xml:space="preserve"><value>מקומות וחפצים</value></data>
   <data name="Journal.Watch" xml:space="preserve"><value>לצפייה בסרטון בערוץ {0}</value></data>
   <data name="Journal.WatchNote" xml:space="preserve"><value>נפתח ב-YouTube.</value></data>
+  <data name="Members.Experiences" xml:space="preserve"><value>החוויות שלי</value></data>
+  <data name="Members.Notifications" xml:space="preserve"><value>התראות</value></data>
+  <data name="Members.Profile" xml:space="preserve"><value>פרופיל</value></data>
+  <data name="Members.EditProfile" xml:space="preserve"><value>עריכת פרופיל</value></data>
+  <data name="MyExperiences.Lead" xml:space="preserve"><value>כל מה שביקשתם להצטרף אליו, ומה המצב.</value></data>
+  <data name="MyExperiences.Empty" xml:space="preserve"><value>עוד לא ביקשתם להצטרף לאף חוויה.</value></data>
+  <data name="Booking.Title" xml:space="preserve"><value>הצטרפות לחוויה</value></data>
+  <data name="Booking.PlacesLeft" xml:space="preserve"><value>{0} מתוך {1} מקומות פנויים. שולחים בקשה, והצוות יענה במייל וכאן באתר.</value></data>
+  <data name="Booking.Full" xml:space="preserve"><value>כל המקומות תפוסים. עדיין אפשר לבקש, ולהיכנס לרשימת ההמתנה אם הצוות יאשר.</value></data>
+  <data name="Booking.Note" xml:space="preserve"><value>הערה לצוות (לא חובה)</value></data>
+  <data name="Booking.NoteHint" xml:space="preserve"><value>למשל, למה הערב הזה חשוב לכם. נא לא לכתוב פרטים רפואיים או מידע רגיש אחר.</value></data>
+  <data name="Booking.Submit" xml:space="preserve"><value>שליחת בקשה</value></data>
+  <data name="Booking.SubmitWaiting" xml:space="preserve"><value>בקשה להצטרף לרשימת ההמתנה</value></data>
+  <data name="Booking.Status.requested" xml:space="preserve"><value>נשלחה בקשה</value></data>
+  <data name="Booking.Status.approved" xml:space="preserve"><value>אושר</value></data>
+  <data name="Booking.Status.waitlisted" xml:space="preserve"><value>רשימת המתנה</value></data>
+  <data name="Booking.Status.declined" xml:space="preserve"><value>לא אושר</value></data>
+  <data name="Booking.Status.cancelled" xml:space="preserve"><value>בוטל</value></data>
+  <data name="Booking.requested.Title" xml:space="preserve"><value>הבקשה שלכם אצל הצוות</value></data>
+  <data name="Booking.requested.Text" xml:space="preserve"><value>נעדכן אתכם ברגע שתהיה תשובה.</value></data>
+  <data name="Booking.approved.Title" xml:space="preserve"><value>אתם ברשימת האורחים</value></data>
+  <data name="Booking.approved.Text" xml:space="preserve"><value>המקום שלכם שמור. כדאי להוסיף את המועד ליומן.</value></data>
+  <data name="Booking.waitlisted.Title" xml:space="preserve"><value>אתם מספר {0} ברשימת ההמתנה</value></data>
+  <data name="Booking.waitlisted.Text" xml:space="preserve"><value>אם מתפנה מקום הוא עובר אוטומטית לראשון בתור, ונשלח לכם מייל.</value></data>
+  <data name="Booking.declined.Title" xml:space="preserve"><value>הפעם לא הסתדר</value></data>
+  <data name="Booking.declined.Text" xml:space="preserve"><value>הצוות לא הצליח להציע לכם מקום בחוויה הזו.</value></data>
+  <data name="Booking.Calendar" xml:space="preserve"><value>הוספה ליומן</value></data>
+  <data name="Booking.GiveUp" xml:space="preserve"><value>כבר לא אוכל להגיע</value></data>
+  <data name="Booking.GiveUpText" xml:space="preserve"><value>המקום יעבור לחבר הבא ברשימת ההמתנה, וייתכן שלא תוכלו לקבל אותו בחזרה.</value></data>
+  <data name="Booking.Withdraw" xml:space="preserve"><value>ביטול הבקשה</value></data>
+  <data name="Booking.WithdrawText" xml:space="preserve"><value>אפשר לשלוח בקשה חדשה אחר כך, אבל המקום בתור יאבד.</value></data>
+  <data name="Booking.CancelConfirm" xml:space="preserve"><value>כן, לבטל</value></data>
+  <data name="Booking.CancelDone" xml:space="preserve"><value>בוטל. אפשר לבקש שוב כל עוד החוויה לא התחילה.</value></data>
+  <data name="Booking.TooLate" xml:space="preserve"><value>אי אפשר לבטל באתר מקום שמור ב-{0} השעות האחרונות. נא לפנות דרך טופס יצירת הקשר.</value></data>
+  <data name="Booking.Refused" xml:space="preserve"><value>לא ניתן היה לשלוח את הבקשה. ייתכן שהחוויה השתנתה בינתיים.</value></data>
+  <data name="Booking.Guests" xml:space="preserve"><value>חברים שתפגשו</value></data>
+  <data name="Notifications.Unread" xml:space="preserve"><value>התראות שלא נקראו: {0}</value></data>
+  <data name="Notifications.Show" xml:space="preserve"><value>הצגה</value></data>
+  <data name="Notifications.Filter.All" xml:space="preserve"><value>הכול</value></data>
+  <data name="Notifications.Filter.Unread" xml:space="preserve"><value>לא נקראו</value></data>
+  <data name="Notifications.Filter.Important" xml:space="preserve"><value>חשובות</value></data>
+  <data name="Notifications.MarkAll" xml:space="preserve"><value>סימון הכול כנקרא</value></data>
+  <data name="Notifications.MarkRead" xml:space="preserve"><value>סימון כנקרא</value></data>
+  <data name="Notifications.Empty" xml:space="preserve"><value>אין כאן התראות.</value></data>
+  <data name="Notifications.New" xml:space="preserve"><value>חדש</value></data>
+  <data name="Notifications.Important" xml:space="preserve"><value>חשוב</value></data>
+  <data name="Notifications.Open" xml:space="preserve"><value>לעמוד החוויה</value></data>
+  <data name="Notification.booking_approved" xml:space="preserve"><value>אתם ברשימת האורחים של "{0}".</value></data>
+  <data name="Notification.booking_waitlisted" xml:space="preserve"><value>אתם ברשימת ההמתנה של "{0}".</value></data>
+  <data name="Notification.booking_declined" xml:space="preserve"><value>הצוות לא הצליח להציע לכם מקום ב"{0}".</value></data>
+  <data name="Notification.booking_promoted" xml:space="preserve"><value>התפנה מקום: אתם ברשימת האורחים של "{0}".</value></data>
+  <data name="Notification.inner_circle_granted" xml:space="preserve"><value>ברוכים הבאים ל-Inner Circle. הערבים וההטבות שלו פתוחים בפניכם.</value></data>
+  <data name="Notification.inner_circle_removed" xml:space="preserve"><value>החברות שלכם ב-Inner Circle הסתיימה. אתם עדיין חברי המועדון.</value></data>
+  <data name="Profile.Lead" xml:space="preserve"><value>רק השם הוא חובה.</value></data>
+  <data name="Profile.Saved" xml:space="preserve"><value>הפרופיל נשמר.</value></data>
+  <data name="Profile.City" xml:space="preserve"><value>עיר</value></data>
+  <data name="Profile.Club" xml:space="preserve"><value>מועדון אהוב</value></data>
+  <data name="Profile.Player" xml:space="preserve"><value>אגדה אהובה</value></data>
+  <data name="Profile.NoChoice" xml:space="preserve"><value>ללא בחירה</value></data>
+  <data name="Profile.Interests" xml:space="preserve"><value>מה מעניין אתכם</value></data>
+  <data name="Profile.InterestsHint" xml:space="preserve"><value>אלה יופיעו ראשונים בעמוד החברים שלכם.</value></data>
+  <data name="Profile.Privacy" xml:space="preserve"><value>קשר ופרטיות</value></data>
+  <data name="Profile.EmailUpdates" xml:space="preserve"><value>לשלוח לי מייל כשיש תשובה לבקשה</value></data>
+  <data name="Profile.ShowToMembers" xml:space="preserve"><value>להציג את השם שלי לחברים אחרים ברשימת האורחים</value></data>
+  <data name="Profile.Submit" xml:space="preserve"><value>שמירה</value></data>
+  <data name="Email.Booking.Button" xml:space="preserve"><value>לעמוד החוויה</value></data>
+  <data name="Email.Booking.approved.Subject" xml:space="preserve"><value>המקום שלכם שמור: {0}</value></data>
+  <data name="Email.Booking.approved.Body" xml:space="preserve"><value>אתם ברשימת האורחים של "{0}". מתחילים ב-{1}, לפי שעון {2}. הקובץ המצורף מוסיף את המועד ליומן.</value></data>
+  <data name="Email.Booking.promoted.Subject" xml:space="preserve"><value>התפנה מקום: {0}</value></data>
+  <data name="Email.Booking.promoted.Body" xml:space="preserve"><value>התפנה מקום והייתם הבאים בתור, ולכן אתם ברשימת האורחים של "{0}". מתחילים ב-{1}, לפי שעון {2}. הקובץ המצורף מוסיף את המועד ליומן. אם כבר לא תוכלו להגיע, נא לבטל באתר.</value></data>
+  <data name="Email.Booking.waitlisted.Subject" xml:space="preserve"><value>אתם ברשימת ההמתנה: {0}</value></data>
+  <data name="Email.Booking.waitlisted.Body" xml:space="preserve"><value>אין כרגע מקום פנוי ב"{0}", ולכן אתם ברשימת ההמתנה. אם מתפנה מקום הוא עובר אוטומטית לראשון בתור, ונשלח לכם מייל.</value></data>
+  <data name="Email.Booking.declined.Subject" xml:space="preserve"><value>לגבי הבקשה שלכם: {0}</value></data>
+  <data name="Email.Booking.declined.Body" xml:space="preserve"><value>הצוות לא הצליח להציע לכם הפעם מקום ב"{0}". נשמח לראות אתכם בחוויה אחרת.</value></data>
+  <data name="Admin.Title" xml:space="preserve"><value>ניהול</value></data>
+  <data name="Admin.Nav" xml:space="preserve"><value>דפי ניהול</value></data>
+  <data name="Admin.Overview" xml:space="preserve"><value>סקירה</value></data>
+  <data name="Admin.Bookings" xml:space="preserve"><value>בקשות</value></data>
+  <data name="Admin.Members" xml:space="preserve"><value>חברים</value></data>
+  <data name="Admin.Inbox" xml:space="preserve"><value>הודעות</value></data>
+  <data name="Admin.Audit" xml:space="preserve"><value>יומן פעולות</value></data>
+  <data name="Admin.OpenRequests" xml:space="preserve"><value>בקשות שמחכות לתשובה</value></data>
+  <data name="Admin.Waiting" xml:space="preserve"><value>ברשימות המתנה</value></data>
+  <data name="Admin.NewMessages" xml:space="preserve"><value>הודעות חדשות</value></data>
+  <data name="Admin.MembersCount" xml:space="preserve"><value>חברים מאומתים</value></data>
+  <data name="Admin.Latest" xml:space="preserve"><value>פעולות אחרונות</value></data>
+  <data name="Admin.Utc" xml:space="preserve"><value>השעות לפי UTC.</value></data>
+  <data name="Admin.Status" xml:space="preserve"><value>מצב</value></data>
+  <data name="Admin.Empty" xml:space="preserve"><value>אין כאן כלום.</value></data>
+  <data name="Admin.Taken" xml:space="preserve"><value>{0} מתוך {1} מקומות תפוסים</value></data>
+  <data name="Admin.Approve" xml:space="preserve"><value>אישור</value></data>
+  <data name="Admin.Waitlist" xml:space="preserve"><value>לרשימת המתנה</value></data>
+  <data name="Admin.Decline" xml:space="preserve"><value>דחייה</value></data>
+  <data name="Admin.Decision.Approved" xml:space="preserve"><value>אושר. החבר קיבל עדכון.</value></data>
+  <data name="Admin.Decision.Waitlisted" xml:space="preserve"><value>הועבר לרשימת ההמתנה. החבר קיבל עדכון.</value></data>
+  <data name="Admin.Decision.Declined" xml:space="preserve"><value>נדחה. החבר קיבל עדכון.</value></data>
+  <data name="Admin.Decision.Full" xml:space="preserve"><value>כל המקומות תפוסים, ולכן החבר נשאר ברשימת ההמתנה.</value></data>
+  <data name="Admin.Decision.Closed" xml:space="preserve"><value>החוויה הזו כבר התחילה.</value></data>
+  <data name="Admin.Decision.Unchanged" xml:space="preserve"><value>לא השתנה דבר: הבקשה כבר נענתה או בוטלה.</value></data>
+  <data name="Admin.Decision.Unknown" xml:space="preserve"><value>הבקשה הזו כבר לא קיימת.</value></data>
+  <data name="Admin.SearchMembers" xml:space="preserve"><value>שם או מייל</value></data>
+  <data name="Admin.Joined" xml:space="preserve"><value>הצטרפות: {0}</value></data>
+  <data name="Admin.ApprovedCount" xml:space="preserve"><value>מקומות שאושרו: {0}</value></data>
+  <data name="Admin.GrantInner" xml:space="preserve"><value>צירוף ל-Inner Circle</value></data>
+  <data name="Admin.RemoveInner" xml:space="preserve"><value>הסרה מה-Inner Circle</value></data>
+  <data name="Admin.MembersNote" xml:space="preserve"><value>עד {0} החשבונות החדשים ביותר שמתאימים לחיפוש.</value></data>
+  <data name="Admin.InboxNew" xml:space="preserve"><value>חדשות</value></data>
+  <data name="Admin.InboxHandled" xml:space="preserve"><value>טופלו</value></data>
+  <data name="Admin.MarkHandled" xml:space="preserve"><value>סימון כטופל</value></data>
+  <data name="Admin.Reopen" xml:space="preserve"><value>פתיחה מחדש</value></data>
+  <data name="Admin.Source.contact" xml:space="preserve"><value>טופס יצירת קשר</value></data>
+  <data name="Admin.Source.partner" xml:space="preserve"><value>פניית שותף</value></data>
+  <data name="Admin.Source.memorabilia" xml:space="preserve"><value>אספנות</value></data>
+  <data name="Audit.Empty" xml:space="preserve"><value>אין עדיין פעולות.</value></data>
+  <data name="Audit.System" xml:space="preserve"><value>המערכת</value></data>
+  <data name="Audit.booking_approved" xml:space="preserve"><value>אישור בקשה</value></data>
+  <data name="Audit.booking_waitlisted" xml:space="preserve"><value>העברה לרשימת ההמתנה</value></data>
+  <data name="Audit.booking_declined" xml:space="preserve"><value>דחיית בקשה</value></data>
+  <data name="Audit.booking_promoted" xml:space="preserve"><value>העברת מקום שהתפנה לבא בתור</value></data>
+  <data name="Audit.inner_circle_granted" xml:space="preserve"><value>צירוף ל-Inner Circle</value></data>
+  <data name="Audit.inner_circle_removed" xml:space="preserve"><value>הסרה מה-Inner Circle</value></data>
+  <data name="Audit.admin_granted" xml:space="preserve"><value>מינוי למנהל</value></data>
+  <data name="Audit.message_handled" xml:space="preserve"><value>סימון הודעה כטופלה</value></data>
+  <data name="Audit.message_reopened" xml:space="preserve"><value>פתיחת הודעה מחדש</value></data>
 </root>

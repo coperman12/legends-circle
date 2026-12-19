@@ -1,9 +1,18 @@
 @{
     var path = Context.Request.Path.Value;
+    var links = new List<(string Href, string Key)>
+    {
+        ("/members", "Members.Overview"), ("/members/experiences", "Members.Experiences"), ("/members/benefits", "Members.Benefits"),
+        ("/members/memorabilia", "Members.Memorabilia"), ("/members/notifications", "Members.Notifications"), ("/members/profile", "Members.Profile"),
+    };
+    if (User.IsAdmin())
+    {
+        links.Add(("/admin", "Admin.Title"));
+    }
 }
 <nav class="subnav" aria-label="@T["Members.Nav"]">
     <div class="container">
-        @foreach (var (href, key) in new[] { ("/members", "Members.Overview"), ("/members/benefits", "Members.Benefits"), ("/members/memorabilia", "Members.Memorabilia") })
+        @foreach (var (href, key) in links)
         {
             <a href="@href" aria-current="@(string.Equals(path, href, StringComparison.OrdinalIgnoreCase) ? "page" : null)">@T[key]</a>
         }

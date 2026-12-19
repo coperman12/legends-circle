@@ -8,13 +8,13 @@ namespace LegendsCircle.Data.Club;
 
 public sealed class ExperienceCatalog(IDbConnectionFactory connections, TimeProvider clock) : IExperienceCatalog
 {
-    private static string Card(string lang) => $"""
+    internal static string Card(string lang) => $"""
         e.id AS Id, e.slug AS Slug, e.kind AS Kind, c.name_{lang} AS City, c.time_zone AS TimeZone,
         e.title_{lang} AS Title, e.summary_{lang} AS Summary, e.inner_circle_only AS InnerCircleOnly,
         e.starts_at_utc AS StartsAtUtc, {ClubSql.PhotoColumns}
         """;
 
-    private const string Source = "FROM experiences e JOIN cities c ON c.slug = e.city_slug JOIN media m ON m.file = e.photo_file";
+    internal const string Source = "FROM experiences e JOIN cities c ON c.slug = e.city_slug JOIN media m ON m.file = e.photo_file";
 
     public async Task<IReadOnlyList<ExperienceCard>> ListAsync(
         ExperienceFilter filter, string culture, CancellationToken cancellationToken = default)

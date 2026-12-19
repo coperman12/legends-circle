@@ -15,16 +15,19 @@ public static class CultureEndpoints
                 return Results.NotFound();
             }
 
-            context.Response.Cookies.Append(
-                CookieRequestCultureProvider.DefaultCookieName,
-                CookieRequestCultureProvider.MakeCookieValue(new RequestCulture(culture.ToLowerInvariant())),
-                new CookieOptions { Expires = DateTimeOffset.UtcNow.AddYears(1), IsEssential = true, HttpOnly = true, SameSite = SameSiteMode.Lax });
+            context.Response.RememberCulture(culture.ToLowerInvariant());
 
             // Only local paths, so the switcher cannot be used as an open redirect.
             var target = IsLocalUrl(returnUrl) ? returnUrl! : "/";
             return Results.LocalRedirect(target);
         });
     }
+
+    public static void RememberCulture(this HttpResponse response, string culture) =>
+        response.Cookies.Append(
+            CookieRequestCultureProvider.DefaultCookieName,
+            CookieRequestCultureProvider.MakeCookieValue(new RequestCulture(culture)),
+            new CookieOptions { Expires = DateTimeOffset.UtcNow.AddYears(1), IsEssential = true, HttpOnly = true, SameSite = SameSiteMode.Lax });
 
     private static bool IsLocalUrl(string? url) =>
         !string.IsNullOrEmpty(url)

@@ -1,0 +1,60 @@
+@page "/admin/bookings"
+@model LegendsCircle.Web.Pages.Admin.BookingsModel
+@{
+    ViewData["Title"] = T["Admin.Bookings"].Value;
+}
+<partial name="_AdminNav" />
+
+<section class="section section--tight">
+    <div class="container">
+        <nav class="chips" aria-label="@T["Admin.Status"]">
+            @foreach (var status in BookingStatuses.All)
+            {
+                <a href="/admin/bookings?status=@status" aria-current="@(status == Model.Current ? "page" : null)">@T["Booking.Status." + status]</a>
+            }
+        </nav>
+        @if (Model.Result is { } result)
+        {
+            <div class="alert alert--info spaced-below" role="status">@T["Admin.Decision." + result]</div>
+        }
+        @if (Model.Rows.Count == 0)
+        {
+            <div class="card locked"><p>@T["Admin.Empty"]</p></div>
+        }
+        <ul class="rows">
+            @foreach (var row in Model.Rows)
+            {
+                <li class="card row-card">
+                    <div class="row-card__main">
+                        <h2 class="h3">
+                            <bdi>@row.MemberName</bdi>
+                            @if (row.IsInnerCircle)
+                            {
+                                <span class="badge badge--gold">@T["Members.InnerCircle"]</span>
+                            }
+                        </h2>
+                        <p><a href="/experiences/@row.ExperienceSlug">@row.ExperienceTitle</a> · @T["Admin.Taken", row.Approved, row.Capacity ?? 0]</p>
+                        @if (row.Note is not null)
+                        {
+                            <p class="row-card__note">@row.Note</p>
+                        }
+                        <p class="row-card__meta"><bdi>@row.MemberEmail</bdi> · @row.RequestedAt.ToString("d MMM yyyy, HH:mm")</p>
+                    </div>
+                    @if (row.IsOpen(Model.Now))
+                    {
+                        <form method="post" class="button-row">
+                            <input type="hidden" name="id" value="@row.Id" />
+                            <button class="btn btn--primary btn--sm" name="decision" value="@BookingStatuses.Approved" aria-label="@T["Admin.Approve"].Value: @row.MemberName">@T["Admin.Approve"]</button>
+                            @if (row.Status == BookingStatuses.Requested)
+                            {
+                                <button class="btn btn--outline btn--sm" name="decision" value="@BookingStatuses.Waitlisted" aria-label="@T["Admin.Waitlist"].Value: @row.MemberName">@T["Admin.Waitlist"]</button>
+                            }
+                            <button class="btn btn--danger btn--sm" name="decision" value="@BookingStatuses.Declined" aria-label="@T["Admin.Decline"].Value: @row.MemberName">@T["Admin.Decline"]</button>
+                        </form>
+                    }
+                </li>
+            }
+        </ul>
+        <p class="source-note">@T["Admin.Utc"]</p>
+    </div>
+</section>

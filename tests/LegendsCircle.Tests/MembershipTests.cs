@@ -4,6 +4,7 @@ using System.Text.RegularExpressions;
 using Dapper;
 using LegendsCircle.Core.Email;
 using Microsoft.AspNetCore.Hosting;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.AspNetCore.TestHost;
 using Microsoft.Extensions.DependencyInjection;
@@ -31,7 +32,8 @@ public sealed class MySqlSiteFactory : WebApplicationFactory<Program>, IAsyncLif
 
     public async Task<T?> ScalarAsync<T>(string sql, object? parameters = null)
     {
-        await using var db = new MySqlConnection(_mysql.GetConnectionString());
+        // The same as the site: CHAR(36) ids are text.
+        await using var db = new MySqlConnection(_mysql.GetConnectionString() + ";GuidFormat=None");
         return await db.ExecuteScalarAsync<T>(sql, parameters);
     }
 
@@ -40,7 +42,12 @@ public sealed class MySqlSiteFactory : WebApplicationFactory<Program>, IAsyncLif
         builder.UseSetting("ConnectionStrings:LegendsCircle", _mysql.GetConnectionString());
         builder.UseSetting("RateLimiting:FormPermitsPerMinute", "10000");
         builder.UseSetting("Site:AdminEmail", "admin@legends.test");
-        builder.ConfigureTestServices(services => services.AddSingleton<IEmailSender>(new OutboxSender(Outbox)));
+        builder.ConfigureTestServices(services =>
+        {
+            services.AddSingleton<IEmailSender>(new OutboxSender(Outbox));
+            // Check the sign-in cookie on every request instead of once a minute.
+            services.Configure<SecurityStampValidatorOptions>(options => options.ValidationInterval = TimeSpan.Zero);
+        });
     }
 
     private sealed class OutboxSender(ConcurrentQueue<EmailMessage> outbox) : IEmailSender

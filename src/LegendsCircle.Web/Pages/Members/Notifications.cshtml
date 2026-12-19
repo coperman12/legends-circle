@@ -1,0 +1,69 @@
+@page "/members/notifications"
+@using LegendsCircle.Core.Members
+@model LegendsCircle.Web.Pages.Members.NotificationsModel
+@{
+    ViewData["Title"] = T["Members.Notifications"].Value;
+}
+
+<section class="hero hero--compact">
+    <div class="container hero__inner">
+        <p class="eyebrow eyebrow--gold">@T[User.IsInnerCircle() ? "Members.InnerCircle" : "Members.Member"]</p>
+        <h1 class="display">@T["Members.Notifications"]</h1>
+    </div>
+</section>
+<partial name="_MemberNav" />
+
+<section class="section section--tight">
+    <div class="container container--narrow">
+        <nav class="chips" aria-label="@T["Notifications.Show"]">
+            @foreach (var filter in Enum.GetValues<NotificationFilter>())
+            {
+                <a href="/members/notifications?show=@filter.ToString().ToLowerInvariant()" aria-current="@(filter == Model.Filter ? "page" : null)">@T["Notifications.Filter." + filter]</a>
+            }
+        </nav>
+        @if (Model.Items.Any(n => n.ReadAt is null))
+        {
+            <form method="post" class="spaced-below">
+                <button class="btn btn--outline btn--sm" type="submit">@T["Notifications.MarkAll"]</button>
+            </form>
+        }
+        @if (Model.Items.Count == 0)
+        {
+            <div class="card locked"><p>@T["Notifications.Empty"]</p></div>
+        }
+        <ul class="rows">
+            @foreach (var item in Model.Items)
+            {
+                <li class="card row-card @(item.ReadAt is null ? "row-card--new" : null)">
+                    <div class="row-card__main">
+                        <p class="badge-row">
+                            @if (item.ReadAt is null)
+                            {
+                                <span class="badge badge--gold">@T["Notifications.New"]</span>
+                            }
+                            @if (item.IsImportant)
+                            {
+                                <span class="badge badge--dark">@T["Notifications.Important"]</span>
+                            }
+                        </p>
+                        <p>
+                            @T["Notification." + item.Kind, item.ExperienceTitle ?? ""]
+                            @if (item.ExperienceSlug is not null)
+                            {
+                                <a href="/experiences/@item.ExperienceSlug">@T["Notifications.Open"]</a>
+                            }
+                        </p>
+                        <p class="row-card__meta">@item.CreatedAt.ToString("d MMMM yyyy")</p>
+                    </div>
+                    @if (item.ReadAt is null)
+                    {
+                        <form method="post">
+                            <input type="hidden" name="id" value="@item.Id" />
+                            <button class="btn btn--outline btn--sm" type="submit">@T["Notifications.MarkRead"]</button>
+                        </form>
+                    }
+                </li>
+            }
+        </ul>
+    </div>
+</section>

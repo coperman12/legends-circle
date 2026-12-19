@@ -1,0 +1,76 @@
+@model DetailsModel
+@{
+    var booking = Model.Booking!;
+    var slug = Model.Experience.Slug;
+}
+<section class="card card--feature booking spaced" id="booking" aria-labelledby="booking-title">
+    @if (Model.BookingMessage is { } message)
+    {
+        <div class="alert alert--info spaced-below" role="status">@T[message, BookingRules.CancelNoticeHours]</div>
+    }
+
+    @if (booking.IsActive)
+    {
+        <p class="badge-row"><span class="badge @(booking.Status == BookingStatuses.Approved ? "badge--dark" : "badge--gold")">@T["Booking.Status." + booking.Status]</span></p>
+        <h2 id="booking-title" class="h3">@T[$"Booking.{booking.Status}.Title", booking.QueuePosition ?? 0]</h2>
+        <p>@T[$"Booking.{booking.Status}.Text"]</p>
+        <div class="button-row">
+            @if (booking.Status == BookingStatuses.Approved)
+            {
+                <a class="btn btn--gold" href="/experiences/@slug/calendar.ics">@T["Booking.Calendar"]</a>
+            }
+        </div>
+        @if (Model.CanCancel)
+        {
+            <details class="confirm">
+                <summary>@T[booking.Status == BookingStatuses.Approved ? "Booking.GiveUp" : "Booking.Withdraw"]</summary>
+                <p>@T[booking.Status == BookingStatuses.Approved ? "Booking.GiveUpText" : "Booking.WithdrawText"]</p>
+                <form method="post" asp-page-handler="Cancel" asp-route-slug="@slug">
+                    <button class="btn btn--danger btn--sm" type="submit">@T["Booking.CancelConfirm"]</button>
+                </form>
+            </details>
+        }
+        else
+        {
+            <p class="field__hint">@T["Booking.TooLate", BookingRules.CancelNoticeHours]</p>
+        }
+    }
+    else if (booking.Status == BookingStatuses.Declined)
+    {
+        <h2 id="booking-title" class="h3">@T["Booking.declined.Title"]</h2>
+        <p>@T["Booking.declined.Text"] <a href="/experiences">@T["Members.SeeAll"]</a></p>
+    }
+    else
+    {
+        <h2 id="booking-title" class="h3">@T["Booking.Title"]</h2>
+        <p>
+            @if (Model.PlacesLeft > 0)
+            {
+                @T["Booking.PlacesLeft", Model.PlacesLeft, Model.Experience.Capacity!]
+            }
+            else
+            {
+                @T["Booking.Full"]
+            }
+        </p>
+        <form method="post" asp-page-handler="Join" asp-route-slug="@slug">
+            <div class="field">
+                <label class="field__label" for="note">@T["Booking.Note"]</label>
+                <textarea class="textarea" id="note" name="note" rows="3" maxlength="@BookingRules.MaxNoteLength" aria-describedby="note-hint"></textarea>
+                <span class="field__hint" id="note-hint">@T["Booking.NoteHint"]</span>
+            </div>
+            <button class="btn btn--primary" type="submit">@T[Model.PlacesLeft > 0 ? "Booking.Submit" : "Booking.SubmitWaiting"]</button>
+        </form>
+    }
+
+    @if (booking.Guests.Count > 0)
+    {
+        <h3 class="booking__guests">@T["Booking.Guests"]</h3>
+        <ul class="badge-row">
+            @foreach (var guest in booking.Guests)
+            {
+                <li class="badge badge--muted">@guest</li>
+            }
+        </ul>
+    }
+</section>

@@ -11,9 +11,11 @@ public static class ClaimsPrincipalExtensions
 
     public static bool IsMember(this ClaimsPrincipal user) => user.Identity?.IsAuthenticated == true;
 
+    public static bool IsAdmin(this ClaimsPrincipal user) => user.IsInRole(AppRole.Admin);
+
     /// <summary>The team sees everything an Inner Circle member sees.</summary>
     public static bool IsInnerCircle(this ClaimsPrincipal user) =>
-        user.IsInRole(AppRole.InnerCircle) || user.IsInRole(AppRole.Admin);
+        user.IsInRole(AppRole.InnerCircle) || user.IsAdmin();
 
     public static BenefitAccess BenefitAccess(this ClaimsPrincipal user) =>
         user.IsInnerCircle() ? Core.Club.BenefitAccess.InnerCircle

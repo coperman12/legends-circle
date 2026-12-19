@@ -1,0 +1,55 @@
+@page "/members/experiences"
+@model LegendsCircle.Web.Pages.Members.ExperiencesModel
+@{
+    ViewData["Title"] = T["Members.Experiences"].Value;
+}
+
+<section class="hero hero--compact">
+    <div class="container hero__inner">
+        <p class="eyebrow eyebrow--gold">@T[User.IsInnerCircle() ? "Members.InnerCircle" : "Members.Member"]</p>
+        <h1 class="display">@T["Members.Experiences"]</h1>
+        <p class="lead">@T["MyExperiences.Lead"]</p>
+    </div>
+</section>
+<partial name="_MemberNav" />
+
+<section class="section section--tight">
+    <div class="container container--narrow">
+        @if (Model.Bookings.Count == 0)
+        {
+            <div class="card locked">
+                <p>@T["MyExperiences.Empty"]</p>
+                <a class="btn btn--gold" href="/experiences">@T["Experiences.SeeAll"]</a>
+            </div>
+        }
+        <ul class="rows">
+            @foreach (var (status, experience) in Model.Bookings)
+            {
+                var past = experience.IsPast(Model.Now);
+                <li class="card row-card">
+                    <div class="row-card__main">
+                        <p class="badge-row">
+                            <span class="badge @(status switch { BookingStatuses.Approved => "badge--dark", BookingStatuses.Declined => "badge--muted", _ => "badge--gold" })">@T["Booking.Status." + status]</span>
+                            @if (past)
+                            {
+                                <span class="badge badge--muted">@T["Experience.Ended"]</span>
+                            }
+                        </p>
+                        <h2 class="h3"><a href="/experiences/@experience.Slug">@experience.Title</a></h2>
+                        <p class="row-card__meta">
+                            @experience.City
+                            @if (experience.StartsAtLocal is { } starts)
+                            {
+                                <text>· @starts.ToString("d MMMM yyyy, HH:mm")</text>
+                            }
+                        </p>
+                    </div>
+                    @if (status == BookingStatuses.Approved && !past)
+                    {
+                        <a class="btn btn--outline btn--sm" href="/experiences/@experience.Slug/calendar.ics" aria-label="@T["Booking.Calendar"].Value: @experience.Title">@T["Booking.Calendar"]</a>
+                    }
+                </li>
+            }
+        </ul>
+    </div>
+</section>

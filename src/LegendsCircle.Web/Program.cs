@@ -1,4 +1,5 @@
 using System.Threading.RateLimiting;
+using LegendsCircle.Core.Admin;
 using LegendsCircle.Core.Club;
 using LegendsCircle.Core.Contact;
 using LegendsCircle.Core.Data;
@@ -8,8 +9,10 @@ using LegendsCircle.Core.Media;
 using LegendsCircle.Core.Members;
 using LegendsCircle.Core.Players;
 using LegendsCircle.Data;
+using LegendsCircle.Data.Admin;
 using LegendsCircle.Data.Club;
 using LegendsCircle.Data.Identity;
+using LegendsCircle.Data.Members;
 using LegendsCircle.Data.Players;
 using LegendsCircle.Web;
 using LegendsCircle.Web.Infrastructure;
@@ -24,10 +27,12 @@ builder.Services.AddLocalization(options => options.ResourcesPath = "Resources")
 builder.Services.AddRazorPages(options =>
     {
         options.Conventions.AuthorizeFolder("/Members");
+        options.Conventions.AuthorizeFolder("/Admin", AppRole.Admin);
     })
     .AddViewLocalization()
     .AddDataAnnotationsLocalization(options =>
         options.DataAnnotationLocalizerProvider = (_, factory) => factory.Create(typeof(SharedResource)));
+builder.Services.AddAuthorizationBuilder().AddPolicy(AppRole.Admin, policy => policy.RequireRole(AppRole.Admin));
 builder.Services.Configure<RequestLocalizationOptions>(options =>
 {
     options.SetDefaultCulture(SupportedCultures.Default)
@@ -65,6 +70,10 @@ builder.Services.AddSingleton<IMemorabiliaCatalog, MemorabiliaCatalog>();
 builder.Services.AddSingleton<IJournal, Journal>();
 builder.Services.AddSingleton<IMediaCredits, MediaCredits>();
 builder.Services.AddSingleton<ClubSnapshotLoader>();
+builder.Services.AddSingleton<IBookings, Bookings>();
+builder.Services.AddSingleton<INotifications, Notifications>();
+builder.Services.AddSingleton<IMemberProfiles, MemberProfiles>();
+builder.Services.AddSingleton<IAdminDesk, AdminDesk>();
 builder.Services.AddSingleton(TimeProvider.System);
 
 // Members: Identity over the Dapper stores, email is the user name.
@@ -87,6 +96,9 @@ builder.Services
     .AddErrorDescriber<LocalizedIdentityErrorDescriber>()
     .AddClaimsPrincipalFactory<AppClaimsPrincipalFactory>()
     .AddDefaultTokenProviders();
+
+// The cookie is checked against the database once a minute, so a new role or a deleted account takes effect quickly.
+builder.Services.Configure<SecurityStampValidatorOptions>(options => options.ValidationInterval = TimeSpan.FromMinutes(1));
 
 builder.Services.ConfigureApplicationCookie(options =>
 {
@@ -121,6 +133,7 @@ else
 builder.Services.AddScoped<EmailTemplates>();
 builder.Services.AddScoped<AccountMailer>();
 builder.Services.AddScoped<AdminNotifier>();
+builder.Services.AddScoped<BookingMailer>();
 builder.Services.Configure<SiteOptions>(builder.Configuration.GetSection("Site"));
 builder.Services.Configure<RouteOptions>(options => options.LowercaseUrls = true);
 
@@ -129,9 +142,11 @@ var permitsPerMinute = builder.Configuration.GetValue("RateLimiting:FormPermitsP
 builder.Services.AddRateLimiter(options =>
 {
     options.RejectionStatusCode = StatusCodes.Status429TooManyRequests;
-    options.AddPolicy(RateLimits.Forms, context => RateLimitPartition.GetFixedWindowLimiter(
-        context.Connection.RemoteIpAddress?.ToString() ?? "unknown",
-        _ => new FixedWindowRateLimiterOptions { PermitLimit = permitsPerMinute, Window = TimeSpan.FromMinutes(1) }));
+    options.AddPolicy(RateLimits.Forms, context => HttpMethods.IsPost(context.Request.Method)
+        ? RateLimitPartition.GetFixedWindowLimiter(
+            context.Connection.RemoteIpAddress?.ToString() ?? "unknown",
+            _ => new FixedWindowRateLimiterOptions { PermitLimit = permitsPerMinute, Window = TimeSpan.FromMinutes(1) })
+        : RateLimitPartition.GetNoLimiter("view"));
 });
 
 var app = builder.Build();
@@ -141,6 +156,12 @@ if (hasDatabase && app.Configuration.GetValue("Database:MigrateOnStartup", true)
     DatabaseMigrator.Migrate(connectionString!, app.Logger);
     await app.Services.GetRequiredService<PlayerSnapshotLoader>().LoadAsync();
     await app.Services.GetRequiredService<ClubSnapshotLoader>().LoadAsync();
+}
+
+if (args is [GrantAdminCommand.Name, ..])
+{
+    Environment.ExitCode = await GrantAdminCommand.RunAsync(app.Services, args.ElementAtOrDefault(1), Console.Out);
+    return;
 }
 
 if (!app.Environment.IsDevelopment())
@@ -162,6 +183,7 @@ app.MapStaticAssets();
 app.MapRazorPages().WithStaticAssets();
 app.MapHealthChecks("/health");
 app.MapCultureSwitch();
+app.MapExperienceCalendar();
 
 app.Run();
 

@@ -12,7 +12,8 @@ public class IndexModel(
     SignInManager<AppUser> signIn,
     IExperienceCatalog experiences,
     IPartnerCatalog partners,
-    IJournal journal) : PageModel
+    IJournal journal,
+    IMemberProfiles profiles) : PageModel
 {
     private const int PerSection = 3;
 
@@ -33,7 +34,11 @@ public class IndexModel(
 
         Member = member;
         var culture = this.CurrentCulture();
-        Experiences = await experiences.ListAsync(new ExperienceFilter(Take: PerSection), culture, cancellationToken);
+
+        // What the member is interested in comes first, each group still in order of date.
+        var interests = (await profiles.GetAsync(member.Id, cancellationToken)).Interests;
+        var upcoming = await experiences.ListAsync(new ExperienceFilter(), culture, cancellationToken);
+        Experiences = upcoming.OrderByDescending(e => interests.Contains(e.Kind)).Take(PerSection).ToList();
         Benefits = await partners.BenefitsAsync(User.BenefitAccess(), culture, PerSection, cancellationToken);
         Articles = await journal.ListAsync(culture, take: PerSection, cancellationToken: cancellationToken);
         return Page();

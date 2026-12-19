@@ -1,0 +1,49 @@
+@page "/admin/members"
+@model LegendsCircle.Web.Pages.Admin.MembersModel
+@{
+    ViewData["Title"] = T["Admin.Members"].Value;
+}
+<partial name="_AdminNav" />
+
+<section class="section section--tight">
+    <div class="container">
+        <form class="search spaced-below" method="get" role="search">
+            <label class="visually-hidden" for="q">@T["Admin.SearchMembers"]</label>
+            <input class="input" id="q" name="q" type="search" value="@Model.Q" placeholder="@T["Admin.SearchMembers"]" />
+            <button class="btn btn--primary" type="submit">@T["Legends.Apply"]</button>
+        </form>
+        @if (Model.Rows.Count == 0)
+        {
+            <div class="card locked"><p>@T["Admin.Empty"]</p></div>
+        }
+        <ul class="rows">
+            @foreach (var row in Model.Rows)
+            {
+                <li class="card row-card">
+                    <div class="row-card__main">
+                        <h2 class="h3">
+                            <bdi>@row.Name</bdi>
+                            @if (row.IsAdmin)
+                            {
+                                <span class="badge badge--dark">@T["Admin.Title"]</span>
+                            }
+                            @if (row.IsInnerCircle)
+                            {
+                                <span class="badge badge--gold">@T["Members.InnerCircle"]</span>
+                            }
+                        </h2>
+                        <p class="row-card__meta">
+                            <bdi>@row.Email</bdi> · @T["Admin.Joined", row.CreatedAt.ToString("d MMM yyyy")] · @T["Admin.ApprovedCount", row.Approved]
+                        </p>
+                    </div>
+                    <form method="post">
+                        <input type="hidden" name="id" value="@row.Id" />
+                        <input type="hidden" name="q" value="@Model.Q" />
+                        <button class="btn btn--outline btn--sm" name="inner" value="@(row.IsInnerCircle ? "false" : "true")" aria-label="@T[row.IsInnerCircle ? "Admin.RemoveInner" : "Admin.GrantInner"].Value: @row.Name">@T[row.IsInnerCircle ? "Admin.RemoveInner" : "Admin.GrantInner"]</button>
+                    </form>
+                </li>
+            }
+        </ul>
+        <p class="source-note">@T["Admin.MembersNote", Core.Admin.IAdminDesk.PageSize]</p>
+    </div>
+</section>

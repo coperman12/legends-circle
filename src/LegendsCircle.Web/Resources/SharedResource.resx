@@ -180,7 +180,6 @@
   <data name="Experience.Programme" xml:space="preserve"><value>The programme</value></data>
   <data name="Experience.Locked" xml:space="preserve"><value>The time, the venue and the programme are open to members. Membership is free.</value></data>
   <data name="Experience.LockedInner" xml:space="preserve"><value>The time, the venue and the programme are open to the Inner Circle.</value></data>
-  <data name="Experience.RequestsSoon" xml:space="preserve"><value>Requests to take part will open here soon.</value></data>
   <data name="Experience.Back" xml:space="preserve"><value>Back to all experiences</value></data>
   <data name="Partners.Eyebrow" xml:space="preserve"><value>Friends of the club</value></data>
   <data name="Partners.Lead" xml:space="preserve"><value>Hotels, tables, journeys and makers that look after our members.</value></data>
@@ -235,4 +234,128 @@
   <data name="Credits.Places" xml:space="preserve"><value>Places and objects</value></data>
   <data name="Journal.Watch" xml:space="preserve"><value>Watch it on the {0} channel</value></data>
   <data name="Journal.WatchNote" xml:space="preserve"><value>Opens YouTube.</value></data>
+  <data name="Members.Experiences" xml:space="preserve"><value>My experiences</value></data>
+  <data name="Members.Notifications" xml:space="preserve"><value>Notifications</value></data>
+  <data name="Members.Profile" xml:space="preserve"><value>Profile</value></data>
+  <data name="Members.EditProfile" xml:space="preserve"><value>Edit profile</value></data>
+  <data name="MyExperiences.Lead" xml:space="preserve"><value>Everything you asked to join, and where it stands.</value></data>
+  <data name="MyExperiences.Empty" xml:space="preserve"><value>You have not asked to join anything yet.</value></data>
+  <data name="Booking.Title" xml:space="preserve"><value>Join this experience</value></data>
+  <data name="Booking.PlacesLeft" xml:space="preserve"><value>{0} of {1} places are open. Send a request and the team will answer by email and here on the site.</value></data>
+  <data name="Booking.Full" xml:space="preserve"><value>Every place is taken. You can still ask, and join the waiting list if the team approves.</value></data>
+  <data name="Booking.Note" xml:space="preserve"><value>A note to the team (optional)</value></data>
+  <data name="Booking.NoteHint" xml:space="preserve"><value>For example, why this evening matters to you. Please do not add medical or other sensitive details.</value></data>
+  <data name="Booking.Submit" xml:space="preserve"><value>Ask to join</value></data>
+  <data name="Booking.SubmitWaiting" xml:space="preserve"><value>Ask to join the waiting list</value></data>
+  <data name="Booking.Status.requested" xml:space="preserve"><value>Requested</value></data>
+  <data name="Booking.Status.approved" xml:space="preserve"><value>Approved</value></data>
+  <data name="Booking.Status.waitlisted" xml:space="preserve"><value>Waiting list</value></data>
+  <data name="Booking.Status.declined" xml:space="preserve"><value>Declined</value></data>
+  <data name="Booking.Status.cancelled" xml:space="preserve"><value>Cancelled</value></data>
+  <data name="Booking.requested.Title" xml:space="preserve"><value>Your request is with the team</value></data>
+  <data name="Booking.requested.Text" xml:space="preserve"><value>We will let you know as soon as there is an answer.</value></data>
+  <data name="Booking.approved.Title" xml:space="preserve"><value>You are on the guest list</value></data>
+  <data name="Booking.approved.Text" xml:space="preserve"><value>Your place is saved. Add the date to your calendar so it does not slip by.</value></data>
+  <data name="Booking.waitlisted.Title" xml:space="preserve"><value>You are number {0} on the waiting list</value></data>
+  <data name="Booking.waitlisted.Text" xml:space="preserve"><value>If a place opens up it goes to the first in line automatically, and we will email you.</value></data>
+  <data name="Booking.declined.Title" xml:space="preserve"><value>Not this time</value></data>
+  <data name="Booking.declined.Text" xml:space="preserve"><value>The team could not offer you a place at this experience.</value></data>
+  <data name="Booking.Calendar" xml:space="preserve"><value>Add to calendar</value></data>
+  <data name="Booking.GiveUp" xml:space="preserve"><value>I can no longer come</value></data>
+  <data name="Booking.GiveUpText" xml:space="preserve"><value>Your place will go to the next member on the waiting list, and you may not get it back.</value></data>
+  <data name="Booking.Withdraw" xml:space="preserve"><value>Cancel my request</value></data>
+  <data name="Booking.WithdrawText" xml:space="preserve"><value>You can send a new request later, but you would lose your place in line.</value></data>
+  <data name="Booking.CancelConfirm" xml:space="preserve"><value>Yes, cancel</value></data>
+  <data name="Booking.CancelDone" xml:space="preserve"><value>Cancelled. You can ask to join again as long as the experience has not started.</value></data>
+  <data name="Booking.TooLate" xml:space="preserve"><value>A saved place cannot be cancelled online in the last {0} hours. Please use the contact form.</value></data>
+  <data name="Booking.Refused" xml:space="preserve"><value>This request could not be sent. The experience may have changed in the meantime.</value></data>
+  <data name="Booking.Guests" xml:space="preserve"><value>Members you will meet</value></data>
+  <data name="Notifications.Unread" xml:space="preserve"><value>Unread notifications: {0}</value></data>
+  <data name="Notifications.Show" xml:space="preserve"><value>Show</value></data>
+  <data name="Notifications.Filter.All" xml:space="preserve"><value>All</value></data>
+  <data name="Notifications.Filter.Unread" xml:space="preserve"><value>Unread</value></data>
+  <data name="Notifications.Filter.Important" xml:space="preserve"><value>Important</value></data>
+  <data name="Notifications.MarkAll" xml:space="preserve"><value>Mark all as read</value></data>
+  <data name="Notifications.MarkRead" xml:space="preserve"><value>Mark as read</value></data>
+  <data name="Notifications.Empty" xml:space="preserve"><value>Nothing here.</value></data>
+  <data name="Notifications.New" xml:space="preserve"><value>New</value></data>
+  <data name="Notifications.Important" xml:space="preserve"><value>Important</value></data>
+  <data name="Notifications.Open" xml:space="preserve"><value>View the experience</value></data>
+  <data name="Notification.booking_approved" xml:space="preserve"><value>You are on the guest list for “{0}”.</value></data>
+  <data name="Notification.booking_waitlisted" xml:space="preserve"><value>You are on the waiting list for “{0}”.</value></data>
+  <data name="Notification.booking_declined" xml:space="preserve"><value>The team could not offer you a place at “{0}”.</value></data>
+  <data name="Notification.booking_promoted" xml:space="preserve"><value>A place opened up: you are on the guest list for “{0}”.</value></data>
+  <data name="Notification.inner_circle_granted" xml:space="preserve"><value>Welcome to the Inner Circle. Its evenings and benefits are now open to you.</value></data>
+  <data name="Notification.inner_circle_removed" xml:space="preserve"><value>Your Inner Circle membership has ended. You are still a member of the club.</value></data>
+  <data name="Profile.Lead" xml:space="preserve"><value>Only your name is required.</value></data>
+  <data name="Profile.Saved" xml:space="preserve"><value>Profile saved.</value></data>
+  <data name="Profile.City" xml:space="preserve"><value>City</value></data>
+  <data name="Profile.Club" xml:space="preserve"><value>Favourite club</value></data>
+  <data name="Profile.Player" xml:space="preserve"><value>Favourite legend</value></data>
+  <data name="Profile.NoChoice" xml:space="preserve"><value>No choice</value></data>
+  <data name="Profile.Interests" xml:space="preserve"><value>What interests you</value></data>
+  <data name="Profile.InterestsHint" xml:space="preserve"><value>These come first on your member page.</value></data>
+  <data name="Profile.Privacy" xml:space="preserve"><value>Contact and privacy</value></data>
+  <data name="Profile.EmailUpdates" xml:space="preserve"><value>Email me when a request is answered</value></data>
+  <data name="Profile.ShowToMembers" xml:space="preserve"><value>Show my name to other members on the guest list</value></data>
+  <data name="Profile.Submit" xml:space="preserve"><value>Save</value></data>
+  <data name="Email.Booking.Button" xml:space="preserve"><value>View the experience</value></data>
+  <data name="Email.Booking.approved.Subject" xml:space="preserve"><value>You are in: {0}</value></data>
+  <data name="Email.Booking.approved.Body" xml:space="preserve"><value>You are on the guest list for “{0}”. It starts on {1}, {2} time. The attached file adds it to your calendar.</value></data>
+  <data name="Email.Booking.promoted.Subject" xml:space="preserve"><value>A place opened up: {0}</value></data>
+  <data name="Email.Booking.promoted.Body" xml:space="preserve"><value>A place opened up and you were next in line, so you are now on the guest list for “{0}”. It starts on {1}, {2} time. The attached file adds it to your calendar. If you can no longer come, please cancel on the site.</value></data>
+  <data name="Email.Booking.waitlisted.Subject" xml:space="preserve"><value>You are on the waiting list: {0}</value></data>
+  <data name="Email.Booking.waitlisted.Body" xml:space="preserve"><value>“{0}” is full, so you are on the waiting list. If a place opens up it goes to the first in line automatically, and we will email you.</value></data>
+  <data name="Email.Booking.declined.Subject" xml:space="preserve"><value>About your request: {0}</value></data>
+  <data name="Email.Booking.declined.Body" xml:space="preserve"><value>The team could not offer you a place at “{0}” this time. We hope to see you at another one.</value></data>
+  <data name="Admin.Title" xml:space="preserve"><value>Admin</value></data>
+  <data name="Admin.Nav" xml:space="preserve"><value>Admin pages</value></data>
+  <data name="Admin.Overview" xml:space="preserve"><value>Overview</value></data>
+  <data name="Admin.Bookings" xml:space="preserve"><value>Requests</value></data>
+  <data name="Admin.Members" xml:space="preserve"><value>Members</value></data>
+  <data name="Admin.Inbox" xml:space="preserve"><value>Messages</value></data>
+  <data name="Admin.Audit" xml:space="preserve"><value>Activity log</value></data>
+  <data name="Admin.OpenRequests" xml:space="preserve"><value>Requests to answer</value></data>
+  <data name="Admin.Waiting" xml:space="preserve"><value>On waiting lists</value></data>
+  <data name="Admin.NewMessages" xml:space="preserve"><value>New messages</value></data>
+  <data name="Admin.MembersCount" xml:space="preserve"><value>Confirmed members</value></data>
+  <data name="Admin.Latest" xml:space="preserve"><value>Latest activity</value></data>
+  <data name="Admin.Utc" xml:space="preserve"><value>Times are in UTC.</value></data>
+  <data name="Admin.Status" xml:space="preserve"><value>Status</value></data>
+  <data name="Admin.Empty" xml:space="preserve"><value>Nothing here.</value></data>
+  <data name="Admin.Taken" xml:space="preserve"><value>{0} of {1} places taken</value></data>
+  <data name="Admin.Approve" xml:space="preserve"><value>Approve</value></data>
+  <data name="Admin.Waitlist" xml:space="preserve"><value>Waiting list</value></data>
+  <data name="Admin.Decline" xml:space="preserve"><value>Decline</value></data>
+  <data name="Admin.Decision.Approved" xml:space="preserve"><value>Approved. The member has been told.</value></data>
+  <data name="Admin.Decision.Waitlisted" xml:space="preserve"><value>Moved to the waiting list. The member has been told.</value></data>
+  <data name="Admin.Decision.Declined" xml:space="preserve"><value>Declined. The member has been told.</value></data>
+  <data name="Admin.Decision.Full" xml:space="preserve"><value>Every place is taken, so the member stays on the waiting list.</value></data>
+  <data name="Admin.Decision.Closed" xml:space="preserve"><value>This experience has already started.</value></data>
+  <data name="Admin.Decision.Unchanged" xml:space="preserve"><value>Nothing changed: this request was already answered or cancelled.</value></data>
+  <data name="Admin.Decision.Unknown" xml:space="preserve"><value>This request no longer exists.</value></data>
+  <data name="Admin.SearchMembers" xml:space="preserve"><value>Name or email</value></data>
+  <data name="Admin.Joined" xml:space="preserve"><value>Joined {0}</value></data>
+  <data name="Admin.ApprovedCount" xml:space="preserve"><value>Approved places: {0}</value></data>
+  <data name="Admin.GrantInner" xml:space="preserve"><value>Add to the Inner Circle</value></data>
+  <data name="Admin.RemoveInner" xml:space="preserve"><value>Remove from the Inner Circle</value></data>
+  <data name="Admin.MembersNote" xml:space="preserve"><value>The {0} newest accounts that match.</value></data>
+  <data name="Admin.InboxNew" xml:space="preserve"><value>New</value></data>
+  <data name="Admin.InboxHandled" xml:space="preserve"><value>Handled</value></data>
+  <data name="Admin.MarkHandled" xml:space="preserve"><value>Mark as handled</value></data>
+  <data name="Admin.Reopen" xml:space="preserve"><value>Reopen</value></data>
+  <data name="Admin.Source.contact" xml:space="preserve"><value>Contact form</value></data>
+  <data name="Admin.Source.partner" xml:space="preserve"><value>Partner application</value></data>
+  <data name="Admin.Source.memorabilia" xml:space="preserve"><value>Memorabilia</value></data>
+  <data name="Audit.Empty" xml:space="preserve"><value>No activity yet.</value></data>
+  <data name="Audit.System" xml:space="preserve"><value>System</value></data>
+  <data name="Audit.booking_approved" xml:space="preserve"><value>approved a request</value></data>
+  <data name="Audit.booking_waitlisted" xml:space="preserve"><value>moved a request to the waiting list</value></data>
+  <data name="Audit.booking_declined" xml:space="preserve"><value>declined a request</value></data>
+  <data name="Audit.booking_promoted" xml:space="preserve"><value>gave a freed place to the next in line</value></data>
+  <data name="Audit.inner_circle_granted" xml:space="preserve"><value>added to the Inner Circle</value></data>
+  <data name="Audit.inner_circle_removed" xml:space="preserve"><value>removed from the Inner Circle</value></data>
+  <data name="Audit.admin_granted" xml:space="preserve"><value>made an admin</value></data>
+  <data name="Audit.message_handled" xml:space="preserve"><value>marked a message as handled</value></data>
+  <data name="Audit.message_reopened" xml:space="preserve"><value>reopened a message</value></data>
 </root>

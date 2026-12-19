@@ -1,0 +1,77 @@
+@page "/members/profile"
+@model LegendsCircle.Web.Pages.Members.ProfileModel
+@{
+    ViewData["Title"] = T["Members.Profile"].Value;
+}
+
+<section class="hero hero--compact">
+    <div class="container hero__inner">
+        <p class="eyebrow eyebrow--gold">@T[User.IsInnerCircle() ? "Members.InnerCircle" : "Members.Member"]</p>
+        <h1 class="display">@T["Members.Profile"]</h1>
+        <p class="lead">@T["Profile.Lead"]</p>
+    </div>
+</section>
+<partial name="_MemberNav" />
+
+<section class="section section--tight">
+    <div class="container container--narrow">
+        @if (Model.Saved)
+        {
+            <div class="alert alert--success spaced-below" role="status">@T["Profile.Saved"]</div>
+        }
+        <form class="card" method="post">
+            <div class="field">
+                <label class="field__label" asp-for="Input.DisplayName"></label>
+                <input class="input" asp-for="Input.DisplayName" type="text" autocomplete="name" required />
+                <span class="field__error" asp-validation-for="Input.DisplayName"></span>
+            </div>
+            <div class="field">
+                <span class="field__label">@T["Field.Email"]</span>
+                <span dir="ltr" class="field__static">@User.Identity!.Name</span>
+            </div>
+            <div class="field">
+                <label class="field__label" asp-for="Input.Language"></label>
+                <select class="select" asp-for="Input.Language">
+                    <option value="en" lang="en">English</option>
+                    <option value="he" lang="he">עברית</option>
+                </select>
+            </div>
+            <div class="field">
+                <label class="field__label" asp-for="Input.City"></label>
+                <input class="input" asp-for="Input.City" type="text" autocomplete="address-level2" />
+                <span class="field__error" asp-validation-for="Input.City"></span>
+            </div>
+            <div class="field">
+                <label class="field__label" asp-for="Input.Club"></label>
+                <select class="select" asp-for="Input.Club" asp-items="Model.Clubs">
+                    <option value="">@T["Profile.NoChoice"]</option>
+                </select>
+            </div>
+            <div class="field">
+                <label class="field__label" asp-for="Input.Player"></label>
+                <select class="select" asp-for="Input.Player" asp-items="Model.Players">
+                    <option value="">@T["Profile.NoChoice"]</option>
+                </select>
+            </div>
+            <fieldset class="field choices">
+                <legend class="field__label">@T["Profile.Interests"]</legend>
+                <span class="field__hint">@T["Profile.InterestsHint"]</span>
+                <div class="choices__list">
+                    @foreach (var kind in ExperienceKinds.All)
+                    {
+                        <label class="check">
+                            <input type="checkbox" name="Input.Interests" value="@kind" checked="@Model.Input.Interests.Contains(kind)" />
+                            @T["Experience.Kind." + kind]
+                        </label>
+                    }
+                </div>
+            </fieldset>
+            <fieldset class="field choices">
+                <legend class="field__label">@T["Profile.Privacy"]</legend>
+                <label class="check"><input asp-for="Input.EmailUpdates" /> @T["Profile.EmailUpdates"]</label>
+                <label class="check"><input asp-for="Input.ShowToMembers" /> @T["Profile.ShowToMembers"]</label>
+            </fieldset>
+            <button class="btn btn--primary" type="submit">@T["Profile.Submit"]</button>
+        </form>
+    </div>
+</section>
