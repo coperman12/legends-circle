@@ -16,6 +16,9 @@ public sealed class AppUser
     /// <summary>UTC. Identity sees it as a DateTimeOffset through the store.</summary>
     public DateTime? LockoutEndUtc { get; set; }
     public int AccessFailedCount { get; set; }
+    /// <summary>Opened with a demo button. Set once, when the account is created.</summary>
+    public bool IsDemo { get; set; }
+
     public DateTime CreatedAt { get; set; }
     public DateTime? LastLoginAt { get; set; }
 }

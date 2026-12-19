@@ -14,11 +14,11 @@ public class InboxModel(IAdminDesk desk) : PageModel
     public IReadOnlyList<InboxMessage> Messages { get; private set; } = [];
 
     public async Task OnGetAsync(CancellationToken cancellationToken) =>
-        Messages = await desk.InboxAsync(Handled, this.CurrentCulture(), cancellationToken);
+        Messages = await desk.InboxAsync(Handled, this.CurrentCulture(), User.DeskScope(), cancellationToken);
 
     public async Task<IActionResult> OnPostAsync(string source, int id, CancellationToken cancellationToken)
     {
-        await desk.SetHandledAsync(source, id, !Handled, User.MemberId(), cancellationToken);
+        await desk.SetHandledAsync(source, id, !Handled, User.MemberId(), User.DeskScope(), cancellationToken);
         return RedirectToPage(Handled ? new { Handled } : null);
     }
 }

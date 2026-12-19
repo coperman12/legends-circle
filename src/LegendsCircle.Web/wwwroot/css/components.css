@@ -488,6 +488,28 @@ a.card:hover,
   margin-bottom: var(--space-5);
 }
 
+.demo-entry {
+  margin-bottom: var(--space-6);
+  padding: var(--space-5);
+  border: 1px solid var(--gold-500);
+  border-radius: var(--radius-md);
+}
+
+.demo-entry p {
+  margin-block: var(--space-2) var(--space-4);
+  color: var(--color-muted);
+}
+
+.demo-entry form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.demo-entry .btn {
+  flex: 1 1 auto;
+}
+
 .auth__row {
   display: flex;
   flex-wrap: wrap;

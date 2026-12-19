@@ -1,0 +1,14 @@
+@using LegendsCircle.Web.Infrastructure
+@using Microsoft.Extensions.Options
+@inject IOptions<SiteOptions> Site
+@if (Site.Value.DemoAccounts)
+{
+    <div class="demo-entry" id="demo">
+        <h2 class="h3">@T["Demo.EntryTitle"]</h2>
+        <p>@T["Demo.EntryText"]</p>
+        <form method="post" action="/account/demo" asp-antiforgery="true">
+            <button class="btn btn--gold" name="role" value="member" type="submit">@T["Demo.EnterMember"]</button>
+            <button class="btn btn--outline" name="role" value="admin" type="submit">@T["Demo.EnterAdmin"]</button>
+        </form>
+    </div>
+}

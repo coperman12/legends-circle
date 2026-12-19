@@ -23,11 +23,30 @@ public sealed class ClubSnapshotLoader(IDbConnectionFactory connections, TimePro
     public static IReadOnlyDictionary<string, PhotoEntry> ReadMedia() =>
         Parse<Dictionary<string, PhotoEntry>>(EmbeddedData.Read("media.json"));
 
-    public async Task LoadAsync(CancellationToken cancellationToken = default)
+    public Task LoadAsync(CancellationToken cancellationToken = default) => LoadAsync(force: false, cancellationToken);
+
+    /// <summary>
+    /// Dates in the file are days from the day it is loaded. Once the first upcoming experience is over,
+    /// everything is dated again, so a demo that stays online never runs out of upcoming experiences.
+    /// </summary>
+    public async Task RefreshDatesAsync(CancellationToken cancellationToken = default)
+    {
+        var upcoming = ReadClub().Experiences.Count(e => e.Schedule is { InDays: > 0 });
+        await using var db = await connections.OpenAsync(cancellationToken);
+        var left = await db.ExecuteScalarAsync<int>(new CommandDefinition(
+            "SELECT COUNT(*) FROM experiences WHERE starts_at_utc > @Now",
+            new { Now = clock.GetUtcNow().UtcDateTime }, cancellationToken: cancellationToken));
+        if (left < upcoming)
+        {
+            await LoadAsync(force: true, cancellationToken);
+        }
+    }
+
+    private async Task LoadAsync(bool force, CancellationToken cancellationToken)
     {
         var hash = EmbeddedData.Hash(EmbeddedData.Read("club.json"), EmbeddedData.Read("media.json"));
         await using var db = await connections.OpenAsync(cancellationToken);
-        if (await DataSnapshots.IsLoadedAsync(db, Name, hash))
+        if (!force && await DataSnapshots.IsLoadedAsync(db, Name, hash))
         {
             return;
         }

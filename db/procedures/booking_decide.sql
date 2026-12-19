@@ -3,10 +3,12 @@ DROP PROCEDURE IF EXISTS booking_decide;
 DELIMITER $$
 -- An admin approves, waitlists or declines a request. Approving when every place is taken puts it on the waiting list.
 -- Returns result: approved, waitlisted, declined, full (already waiting and still no place), closed, unchanged or unknown.
+-- With p_demo_only a booking of a real member is unknown.
 CREATE PROCEDURE booking_decide(
     IN p_booking_id INT UNSIGNED,
     IN p_decision   VARCHAR(12),
     IN p_actor_id   CHAR(36),
+    IN p_demo_only  TINYINT(1),
     IN p_now        DATETIME(3))
 BEGIN
     DECLARE v_experience_id INT UNSIGNED;
@@ -25,7 +27,9 @@ BEGIN
 
     -- Read before the transaction starts: a plain read inside it would fix the snapshot
     -- before the lock is granted, and the count below would miss the latest approvals.
-    SELECT experience_id INTO v_experience_id FROM bookings WHERE id = p_booking_id;
+    SELECT b.experience_id INTO v_experience_id
+    FROM bookings b JOIN users u ON u.id = b.user_id
+    WHERE b.id = p_booking_id AND (NOT p_demo_only OR u.is_demo = 1);
 
     START TRANSACTION;
 
@@ -33,7 +37,7 @@ BEGIN
     FROM experiences WHERE id = v_experience_id FOR UPDATE;
 
     SELECT status, user_id INTO v_status, v_user_id
-    FROM bookings WHERE id = p_booking_id FOR UPDATE;
+    FROM bookings WHERE id = p_booking_id AND experience_id = v_experience_id FOR UPDATE;
 
     SELECT COUNT(*) INTO v_approved
     FROM bookings WHERE experience_id = v_experience_id AND status = 'approved';

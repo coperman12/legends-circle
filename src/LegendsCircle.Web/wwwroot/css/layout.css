@@ -17,6 +17,12 @@
   text-align: center;
 }
 
+.demo-banner a {
+  margin-inline-start: var(--space-2);
+  color: inherit;
+  font-weight: 600;
+}
+
 /* Header */
 .site-header {
   position: sticky;

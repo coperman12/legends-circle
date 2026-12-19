@@ -1,0 +1,92 @@
+# The demo on a VPS, behind an existing Traefik reverse proxy that handles HTTPS.
+# On the server this file lives in /docker/legends, with the source in ./src (receive.sh replaces it).
+# Secrets and the host name come from /docker/legends/.env (see env.example).
+name: legends
+
+services:
+  db:
+    image: mysql:8.4
+    restart: unless-stopped
+    # Small on purpose: a demo database of a few MB next to other sites.
+    command: ["--innodb-buffer-pool-size=128M", "--performance-schema=OFF", "--max-connections=60", "--skip-log-bin"]
+    environment:
+      MYSQL_DATABASE: legends_circle
+      MYSQL_USER: legends
+      MYSQL_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD in .env}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?set DB_ROOT_PASSWORD in .env}
+    volumes:
+      - db-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-u", "root", "-p$$MYSQL_ROOT_PASSWORD"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+    mem_limit: 768m
+    # Internal only: no port is published on the host
+    networks: [internal]
+
+  web:
+    build: ./src
+    image: legends-circle:latest
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      # Trust X-Forwarded-For and X-Forwarded-Proto from Traefik: links in emails and from Stripe are https,
+      # and the form limit counts visitors, not the proxy. Safe because only Traefik can reach this container.
+      ASPNETCORE_FORWARDEDHEADERS_ENABLED: "true"
+      AllowedHosts: ${LEGENDS_HOST:?set LEGENDS_HOST in .env};localhost
+      ConnectionStrings__LegendsCircle: "Server=db;Port=3306;Database=legends_circle;User ID=legends;Password=${DB_PASSWORD};MaximumPoolSize=40"
+      DataProtection__KeysPath: /app/keys
+      Site__DemoAccounts: "true"
+      Site__RegistrationOpen: ${REGISTRATION_OPEN:-false}
+      Site__AdminEmail: ${ADMIN_EMAIL:-}
+      Smtp__Host: ${SMTP_HOST:-}
+      Smtp__Port: ${SMTP_PORT:-587}
+      Smtp__User: ${SMTP_USER:-}
+      Smtp__Password: ${SMTP_PASSWORD:-}
+      Smtp__FromAddress: ${SMTP_FROM:-no-reply@legends.copermans.tech}
+      Stripe__SecretKey: ${STRIPE_SECRET_KEY:-}
+      Stripe__WebhookSecret: ${STRIPE_WEBHOOK_SECRET:-}
+    volumes:
+      # Cookie encryption keys: without a volume, every deploy would sign everyone out
+      - web-keys:/app/keys
+    mem_limit: 512m
+    networks: [internal, proxy]
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=n8n_default
+      - traefik.http.routers.legends.rule=Host(`${LEGENDS_HOST}`)
+      - traefik.http.routers.legends.entrypoints=websecure
+      - traefik.http.routers.legends.tls=true
+      - traefik.http.routers.legends.tls.certresolver=mytlschallenge
+      - traefik.http.services.legends.loadbalancer.server.port=8080
+
+  # Dumps the database every night at 02:30 UTC, before the demo clean-up, and once when it starts.
+  backup:
+    image: mysql:8.4
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_PASSWORD: ${DB_PASSWORD}
+    entrypoint: ["bash", "/backup.sh"]
+    volumes:
+      - ./backup.sh:/backup.sh:ro
+      - ./backups:/backups
+    mem_limit: 128m
+    networks: [internal]
+
+volumes:
+  db-data:
+  web-keys:
+
+networks:
+  internal:
+  # The network Traefik already watches
+  proxy:
+    external: true
+    name: n8n_default

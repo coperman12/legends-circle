@@ -21,7 +21,7 @@ public sealed class UserStore(IDbConnectionFactory connections) :
         password_hash AS PasswordHash, security_stamp AS SecurityStamp, concurrency_stamp AS ConcurrencyStamp,
         display_name AS DisplayName, preferred_culture AS PreferredCulture, lockout_enabled AS LockoutEnabled,
         lockout_end AS LockoutEndUtc, access_failed_count AS AccessFailedCount, created_at AS CreatedAt,
-        last_login_at AS LastLoginAt
+        last_login_at AS LastLoginAt, is_demo AS IsDemo
         """;
 
     // IUserStore
@@ -31,9 +31,9 @@ public sealed class UserStore(IDbConnectionFactory connections) :
         await using var db = await connections.OpenAsync(cancellationToken);
         await db.ExecuteAsync(new CommandDefinition("""
             INSERT INTO users (id, email, normalized_email, email_confirmed, password_hash, security_stamp,
-                concurrency_stamp, display_name, preferred_culture, lockout_enabled, lockout_end, access_failed_count)
+                concurrency_stamp, display_name, preferred_culture, lockout_enabled, lockout_end, access_failed_count, is_demo)
             VALUES (@Id, @Email, @NormalizedEmail, @EmailConfirmed, @PasswordHash, @SecurityStamp,
-                @ConcurrencyStamp, @DisplayName, @PreferredCulture, @LockoutEnabled, @LockoutEndUtc, @AccessFailedCount)
+                @ConcurrencyStamp, @DisplayName, @PreferredCulture, @LockoutEnabled, @LockoutEndUtc, @AccessFailedCount, @IsDemo)
             """, user, cancellationToken: cancellationToken));
         return IdentityResult.Success;
     }

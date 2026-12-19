@@ -147,7 +147,7 @@ public class BookingTests(MySqlSiteFactory site) : IClassFixture<MySqlSiteFactor
             ids.Add(await BookingIdAsync(slug, email));
         }
 
-        var results = await Task.WhenAll(ids.Select(id => Task.Run(() => Bookings.DecideAsync(id, "approved", adminId))));
+        var results = await Task.WhenAll(ids.Select(id => Task.Run(() => Bookings.DecideAsync(id, "approved", adminId, DeskScope.Everyone))));
 
         Assert.Equal(3, results.Count(r => r == BookingDecisionResult.Approved));
         Assert.Equal(7, results.Count(r => r == BookingDecisionResult.Waitlisted));

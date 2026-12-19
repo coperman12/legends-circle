@@ -1,3 +1,4 @@
+using LegendsCircle.Core.Demo;
 using LegendsCircle.Core.Email;
 using MailKit;
 using MailKit.Net.Smtp;
@@ -22,6 +23,11 @@ public sealed class SmtpEmailSender(SmtpOptions options, ILogger<SmtpEmailSender
 {
     public async Task SendAsync(EmailMessage message, CancellationToken cancellationToken = default)
     {
+        if (message.To.EndsWith(DemoAccounts.EmailDomain, StringComparison.OrdinalIgnoreCase))
+        {
+            return;
+        }
+
         var mime = new MimeMessage();
         mime.From.Add(new MailboxAddress(options.FromName, options.FromAddress));
         mime.To.Add(MailboxAddress.Parse(message.To));

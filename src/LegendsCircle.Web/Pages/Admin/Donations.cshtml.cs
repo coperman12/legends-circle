@@ -1,4 +1,5 @@
 using LegendsCircle.Core.Donations;
+using LegendsCircle.Web.Infrastructure;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 
@@ -15,7 +16,7 @@ public class DonationsModel(IDonations donations) : PageModel
 
     public async Task OnGetAsync(CancellationToken cancellationToken)
     {
-        Rows = await donations.ListAsync(Current, cancellationToken);
+        Rows = await donations.ListAsync(Current, User.DeskScope(), cancellationToken);
         Totals = await donations.TotalsAsync(cancellationToken);
     }
 }

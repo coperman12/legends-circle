@@ -25,7 +25,7 @@
                         <h2 class="h3"><bdi>@message.Name</bdi> · @(message.Source == MessageSources.Contact ? T["Contact.Topic." + message.Subject].Value : message.Subject)</h2>
                         @if (message.Message is not null)
                         {
-                            <p class="row-card__note">@message.Message</p>
+                            <p class="row-card__note"><bdi>@message.Message</bdi></p>
                         }
                         <p class="row-card__meta"><a href="mailto:@message.Email"><bdi>@message.Email</bdi></a> · @message.CreatedAt.ToString("d MMM yyyy, HH:mm")</p>
                     </div>

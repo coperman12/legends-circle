@@ -1,4 +1,5 @@
 using System.Globalization;
+using LegendsCircle.Core.Admin;
 
 namespace LegendsCircle.Core.Donations;
 
@@ -37,7 +38,7 @@ public sealed class Donation
     public string PublicId { get; init; } = "";
     public string? UserId { get; init; }
     public string? DonorName { get; init; }
-    public string? DonorEmail { get; init; }
+    public string? DonorEmail { get; set; }
     public int AmountCents { get; init; }
     public string Status { get; init; } = "";
     public string Culture { get; init; } = "";
@@ -79,8 +80,8 @@ public interface IDonations
     /// <summary>Paid donations of one member, latest first.</summary>
     Task<IReadOnlyList<Donation>> ForMemberAsync(string userId, CancellationToken cancellationToken = default);
 
-    /// <summary>For the admin list, latest first.</summary>
-    Task<IReadOnlyList<Donation>> ListAsync(string status, CancellationToken cancellationToken = default);
+    /// <summary>For the admin list, latest first. The email a visitor typed on the payment page is left out for a demo admin.</summary>
+    Task<IReadOnlyList<Donation>> ListAsync(string status, DeskScope scope, CancellationToken cancellationToken = default);
 
     /// <summary>Everything that was paid.</summary>
     Task<DonationTotals> TotalsAsync(CancellationToken cancellationToken = default);

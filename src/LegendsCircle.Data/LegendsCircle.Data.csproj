@@ -21,6 +21,7 @@
     <EmbeddedResource Include="..\..\data\players.json" LogicalName="players.json" Link="data\players.json" />
     <EmbeddedResource Include="..\..\data\club.json" LogicalName="club.json" Link="data\club.json" />
     <EmbeddedResource Include="..\..\data\media.json" LogicalName="media.json" Link="data\media.json" />
+    <EmbeddedResource Include="..\..\data\demo.json" LogicalName="demo.json" Link="data\demo.json" />
   </ItemGroup>
 
   <PropertyGroup>

@@ -15,7 +15,7 @@ A members club where football fans meet the legends: dinners, legends matches an
 | Schema | Numbered SQL scripts applied by DbUp on startup |
 | Auth | ASP.NET Core Identity with hand-written Dapper stores, confirmed email, lockout |
 | i18n | English and Hebrew, full right-to-left layout through logical CSS properties |
-| Ops | Docker Compose, GitHub Actions, Traefik on a VPS *(planned)* |
+| Ops | Docker Compose, GitHub Actions, Traefik on a VPS |
 
 ## Run locally
 
@@ -113,6 +113,25 @@ db/
 tests/
   LegendsCircle.Tests   unit and HTTP-level tests
 ```
+
+## The public demo
+
+With `Site:DemoAccounts` on, the sign-in page has two buttons: enter as a member, or as an admin. Each click opens a new account without a password, so visitors do not change each other's profile.
+
+- Anyone can become a demo admin, so a demo admin reads and changes demo rows only. The limit is in the SQL of every admin query and in `booking_decide`, not in the pages, and the tests try to get around it.
+- Demo addresses end in `@demo.invalid`, a reserved domain, and no email is sent to them.
+- Every night at 03:00 UTC demo accounts are deleted and the examples of `data/demo.json` are written again. Registered accounts go after 30 days without a sign-in.
+- Experience dates move forward once the first one is over, so the demo always has something coming up.
+
+## Deploy
+
+`deploy/` runs the site on a server that already has Traefik: the web app, MySQL on a private network, and a nightly dump kept for 14 days. Put `docker-compose.yml`, `backup.sh`, `receive.sh` and a filled-in `.env` in `/docker/legends`, then send the committed code:
+
+```bash
+./deploy/deploy.sh my-server
+```
+
+Registration stays closed until an SMTP server is set, because an address has to be confirmed.
 
 ## Roadmap
 

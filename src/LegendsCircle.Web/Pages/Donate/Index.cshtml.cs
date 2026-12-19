@@ -76,7 +76,7 @@ public class IndexModel(
         try
         {
             var checkout = await gateway.OpenCheckoutAsync(new CheckoutRequest(
-                id, cents, t["Donate.Product"], User.IsMember() ? User.Identity!.Name : null, culture,
+                id, cents, t["Donate.Product"], User.IsMember() && !User.IsDemo() ? User.Identity!.Name : null, culture,
                 // Not through the URL helper: it would encode the braces Stripe looks for.
                 SuccessUrl: this.AbsolutePage("/Donate/Thanks") + "?session_id={CHECKOUT_SESSION_ID}",
                 CancelUrl: this.AbsolutePage("/Donate/Index", new { cancelled = true })), cancellationToken);

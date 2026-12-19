@@ -1,7 +1,9 @@
 using System.Data;
 using Dapper;
+using LegendsCircle.Core.Admin;
 using LegendsCircle.Core.Club;
 using LegendsCircle.Core.Data;
+using LegendsCircle.Data.Admin;
 
 namespace LegendsCircle.Data.Club;
 
@@ -67,17 +69,18 @@ public sealed class Bookings(IDbConnectionFactory connections, TimeProvider cloc
     }
 
     public async Task<BookingDecisionResult> DecideAsync(
-        int bookingId, string decision, string adminId, CancellationToken cancellationToken = default)
+        int bookingId, string decision, string adminId, DeskScope scope, CancellationToken cancellationToken = default)
     {
         await using var db = await connections.OpenAsync(cancellationToken);
         var result = await db.QuerySingleAsync<string>(Procedure("booking_decide", new
         {
-            p_booking_id = bookingId, p_decision = decision, p_actor_id = adminId, p_now = Now,
+            p_booking_id = bookingId, p_decision = decision, p_actor_id = adminId, p_demo_only = AdminDesk.IsDemoOnly(scope), p_now = Now,
         }, cancellationToken));
         return Parse<BookingDecisionResult>(result);
     }
 
-    public async Task<IReadOnlyList<BookingRow>> ListAsync(string status, string culture, CancellationToken cancellationToken = default)
+    public async Task<IReadOnlyList<BookingRow>> ListAsync(
+        string status, string culture, DeskScope scope, CancellationToken cancellationToken = default)
     {
         await using var db = await connections.OpenAsync(cancellationToken);
         return (await db.QueryAsync<BookingRow>(new CommandDefinition($"""
@@ -89,13 +92,13 @@ public sealed class Bookings(IDbConnectionFactory connections, TimeProvider cloc
                 e.starts_at_utc AS StartsAtUtc, e.capacity AS Capacity,
                 (SELECT COUNT(*) FROM bookings a WHERE a.experience_id = e.id AND a.status = 'approved') AS Approved
             FROM bookings b JOIN users u ON u.id = b.user_id JOIN experiences e ON e.id = b.experience_id
-            WHERE b.status = @status
+            WHERE b.status = @status AND {AdminDesk.InScope("u")}
             ORDER BY CASE b.status
                     WHEN 'requested' THEN b.requested_at
                     WHEN 'waitlisted' THEN b.waitlisted_at END,
                 b.decided_at DESC, b.id
             LIMIT 200
-            """, new { status }, cancellationToken: cancellationToken))).AsList();
+            """, new { status, DemoOnly = AdminDesk.IsDemoOnly(scope) }, cancellationToken: cancellationToken))).AsList();
     }
 
     public async Task<BookingNotice?> NoticeAsync(int bookingId, CancellationToken cancellationToken = default)

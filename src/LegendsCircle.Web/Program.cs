@@ -3,6 +3,7 @@ using LegendsCircle.Core.Admin;
 using LegendsCircle.Core.Club;
 using LegendsCircle.Core.Contact;
 using LegendsCircle.Core.Data;
+using LegendsCircle.Core.Demo;
 using LegendsCircle.Core.Donations;
 using LegendsCircle.Core.Email;
 using LegendsCircle.Core.Localization;
@@ -12,6 +13,7 @@ using LegendsCircle.Core.Players;
 using LegendsCircle.Data;
 using LegendsCircle.Data.Admin;
 using LegendsCircle.Data.Club;
+using LegendsCircle.Data.Demo;
 using LegendsCircle.Data.Donations;
 using LegendsCircle.Data.Identity;
 using LegendsCircle.Data.Members;
@@ -76,6 +78,7 @@ builder.Services.AddSingleton<IBookings, Bookings>();
 builder.Services.AddSingleton<INotifications, Notifications>();
 builder.Services.AddSingleton<IMemberProfiles, MemberProfiles>();
 builder.Services.AddSingleton<IAdminDesk, AdminDesk>();
+builder.Services.AddSingleton<IDemoData, DemoData>();
 builder.Services.AddSingleton(TimeProvider.System);
 
 // Members: Identity over the Dapper stores, email is the user name.
@@ -112,6 +115,8 @@ builder.Services.ConfigureApplicationCookie(options =>
     options.ExpireTimeSpan = TimeSpan.FromDays(14);
 });
 
+builder.Services.AddAntiforgery(options => options.Cookie.SecurePolicy = CookieSecurePolicy.SameAsRequest);
+
 // Keys for auth cookies and email tokens must survive restarts and redeploys.
 var keysPath = builder.Configuration["DataProtection:KeysPath"];
 var dataProtection = builder.Services.AddDataProtection().SetApplicationName("LegendsCircle");
@@ -145,6 +150,11 @@ builder.Services.AddScoped<AccountMailer>();
 builder.Services.AddScoped<AdminNotifier>();
 builder.Services.AddScoped<BookingMailer>();
 builder.Services.Configure<SiteOptions>(builder.Configuration.GetSection("Site"));
+if (hasDatabase && builder.Configuration.GetValue<bool>("Site:DemoAccounts"))
+{
+    builder.Services.AddHostedService<DemoMaintenance>();
+}
+
 builder.Services.Configure<RouteOptions>(options => options.LowercaseUrls = true);
 
 // Forms are rate limited per client address. No third-party CAPTCHA.

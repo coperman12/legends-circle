@@ -1,5 +1,6 @@
 using System.Data;
 using Dapper;
+using LegendsCircle.Core.Admin;
 using LegendsCircle.Core.Data;
 using LegendsCircle.Core.Donations;
 
@@ -66,8 +67,23 @@ public sealed class DonationRepository(IDbConnectionFactory connections, TimePro
     public Task<IReadOnlyList<Donation>> ForMemberAsync(string userId, CancellationToken cancellationToken = default) =>
         ManyAsync("WHERE user_id = @value AND status = 'paid' ORDER BY paid_at DESC, id DESC LIMIT 200", userId, cancellationToken);
 
-    public Task<IReadOnlyList<Donation>> ListAsync(string status, CancellationToken cancellationToken = default) =>
-        ManyAsync("WHERE status = @value ORDER BY created_at DESC, id DESC LIMIT 200", status, cancellationToken);
+    public async Task<IReadOnlyList<Donation>> ListAsync(string status, DeskScope scope, CancellationToken cancellationToken = default)
+    {
+        if (scope == DeskScope.Everyone)
+        {
+            return await ManyAsync("WHERE status = @value ORDER BY created_at DESC, id DESC LIMIT 200", status, cancellationToken);
+        }
+
+        var rows = await ManyAsync("""
+            WHERE status = @value AND user_id IN (SELECT id FROM users WHERE is_demo = 1) ORDER BY created_at DESC, id DESC LIMIT 200
+            """, status, cancellationToken);
+        foreach (var row in rows)
+        {
+            row.DonorEmail = null;
+        }
+
+        return rows;
+    }
 
     public async Task<DonationTotals> TotalsAsync(CancellationToken cancellationToken = default)
     {

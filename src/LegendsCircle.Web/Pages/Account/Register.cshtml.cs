@@ -6,12 +6,16 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.RateLimiting;
 using Microsoft.Extensions.Localization;
+using Microsoft.Extensions.Options;
 
 namespace LegendsCircle.Web.Pages.Account;
 
 [EnableRateLimiting(RateLimits.Forms)]
-public class RegisterModel(UserManager<AppUser> users, AccountMailer mailer, IStringLocalizer<SharedResource> t) : PageModel
+public class RegisterModel(
+    UserManager<AppUser> users, AccountMailer mailer, IOptions<SiteOptions> site, IStringLocalizer<SharedResource> t) : PageModel
 {
+    public bool IsOpen => site.Value.RegistrationOpen;
+
     [BindProperty]
     public InputModel Input { get; set; } = new();
 
@@ -23,6 +27,11 @@ public class RegisterModel(UserManager<AppUser> users, AccountMailer mailer, ISt
 
     public async Task<IActionResult> OnPostAsync(CancellationToken cancellationToken)
     {
+        if (!IsOpen)
+        {
+            return RedirectToPage();
+        }
+
         if (!string.IsNullOrEmpty(Website))
         {
             return RedirectToPage("CheckEmail");

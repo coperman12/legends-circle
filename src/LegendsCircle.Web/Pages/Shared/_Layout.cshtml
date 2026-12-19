@@ -1,5 +1,7 @@
 @using System.Globalization
 @using LegendsCircle.Web.Infrastructure
+@using Microsoft.Extensions.Options
+@inject IOptions<SiteOptions> Site
 @{
     var culture = CultureInfo.CurrentUICulture;
     var dir = SupportedCultures.IsRightToLeft(culture) ? "rtl" : "ltr";
@@ -26,7 +28,20 @@
 <body>
     <a class="skip-link" href="#main">@T["SkipToContent"]</a>
 
-    <div class="demo-banner" role="note">@T["Demo.Banner"]</div>
+    <div class="demo-banner" role="note">
+        @if (User.IsDemo())
+        {
+            @T["Demo.AccountBanner"]
+        }
+        else
+        {
+            @T["Demo.Banner"]
+            @if (Site.Value.DemoAccounts && !User.IsMember())
+            {
+                <a href="/account/login#demo">@T["Demo.BannerLink"]</a>
+            }
+        }
+    </div>
 
     <header class="site-header">
         <div class="container site-header__inner">

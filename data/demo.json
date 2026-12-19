@@ -1,0 +1,68 @@
+{
+  "desk": { "name": "Maya Adler", "culture": "en" },
+  "members": [
+    {
+      "name": "Oliver Grant", "culture": "en", "city": "Manchester", "item": "cup-run-shirt",
+      "bookings": [
+        { "experience": "north-london-legends", "status": "requested", "daysAgo": 2, "note": "I saw most of these players from the stand. This time I would like to say thank you." },
+        { "experience": "lisbon-by-the-water", "status": "approved", "daysAgo": 60 }
+      ]
+    },
+    {
+      "name": "Daniela Conti", "culture": "en", "city": "Turin", "innerCircle": true,
+      "bookings": [
+        { "experience": "asado-in-la-boca", "status": "requested", "daysAgo": 1, "note": "Vegetarian, and happy to help with the fire." },
+        { "experience": "turin-stadium-walk", "status": "approved", "daysAgo": 90 }
+      ]
+    },
+    {
+      "name": "יעל ברק", "culture": "he", "city": "תל אביב", "item": "keepers-gloves",
+      "bookings": [
+        { "experience": "the-back-line-dinner", "status": "requested", "daysAgo": 1, "note": "שיחקתי בלם כל החיים. זו הארוחה שחיכיתי לה." },
+        { "experience": "final-night-munich", "status": "approved", "daysAgo": 6 }
+      ]
+    },
+    {
+      "name": "Kenji Mori", "culture": "en", "city": "Kobe", "innerCircle": true,
+      "bookings": [
+        { "experience": "a-quiet-evening-in-kobe", "status": "approved", "daysAgo": 8 },
+        { "experience": "asado-in-la-boca", "status": "waitlisted", "daysAgo": 5 }
+      ]
+    },
+    {
+      "name": "Amina Diallo", "culture": "en", "city": "Abidjan",
+      "bookings": [
+        { "experience": "abidjan-legends-day", "status": "requested", "daysAgo": 3, "note": "I coach one of the local youth teams and can bring twelve players." }
+      ]
+    },
+    {
+      "name": "אורי שגב", "culture": "he", "city": "חיפה", "innerCircle": true, "item": "captains-armband",
+      "bookings": [
+        { "experience": "inside-the-passing-game", "status": "approved", "daysAgo": 7 },
+        { "experience": "maracana-morning", "status": "requested", "daysAgo": 2, "note": "מגיעים שניים, אבא ואני." }
+      ]
+    },
+    {
+      "name": "Lucas Ferreira", "culture": "en", "city": "Porto",
+      "bookings": [
+        { "experience": "maracana-morning", "status": "waitlisted", "daysAgo": 4 },
+        { "experience": "lisbon-by-the-water", "status": "approved", "daysAgo": 55 }
+      ]
+    },
+    {
+      "name": "Sofie Lund", "culture": "en", "city": "Copenhagen",
+      "bookings": [
+        { "experience": "the-back-line-dinner", "status": "approved", "daysAgo": 9 },
+        { "experience": "north-london-legends", "status": "declined", "daysAgo": 10 }
+      ]
+    }
+  ],
+  "contact": [
+    { "name": "Peter Novak", "topic": "press", "culture": "en", "daysAgo": 1, "message": "I write about football history and would like to cover the dinner in Milan. Who can I talk to?" },
+    { "name": "רונית אשל", "topic": "membership", "culture": "he", "daysAgo": 2, "message": "אפשר להגיע עם ילד בן עשר למשחק בלונדון?" },
+    { "name": "Grace Okafor", "topic": "general", "culture": "en", "daysAgo": 6, "handled": true, "message": "The evening in Lisbon was lovely. Please thank the hosts." }
+  ],
+  "partners": [
+    { "company": "The Corner Flag Inn", "name": "Tom Ashby", "category": "hotels", "culture": "en", "daysAgo": 3, "message": "Nine rooms, two minutes from the ground. We would offer members a late breakfast on match days." }
+  ]
+}

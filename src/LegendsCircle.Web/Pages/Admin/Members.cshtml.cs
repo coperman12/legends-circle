@@ -15,12 +15,12 @@ public class MembersModel(IAdminDesk desk, UserManager<AppUser> users, INotifica
     public IReadOnlyList<MemberRow> Rows { get; private set; } = [];
 
     public async Task OnGetAsync(CancellationToken cancellationToken) =>
-        Rows = await desk.MembersAsync(Q, cancellationToken);
+        Rows = await desk.MembersAsync(Q, User.DeskScope(), cancellationToken);
 
     /// <summary>The member's open session picks the role up within a minute, see the validation interval in Program.cs.</summary>
     public async Task<IActionResult> OnPostAsync(string id, bool inner, CancellationToken cancellationToken)
     {
-        if (await users.FindByIdAsync(id) is not { } member)
+        if (await users.FindByIdAsync(id) is not { } member || (User.IsDemo() && !member.IsDemo))
         {
             return NotFound();
         }

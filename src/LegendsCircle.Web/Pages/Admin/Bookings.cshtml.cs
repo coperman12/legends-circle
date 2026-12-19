@@ -19,7 +19,7 @@ public class BookingsModel(IBookings bookings, BookingMailer mailer, TimeProvide
     public string? Result { get; set; }
 
     public async Task OnGetAsync(CancellationToken cancellationToken) =>
-        Rows = await bookings.ListAsync(Current, this.CurrentCulture(), cancellationToken);
+        Rows = await bookings.ListAsync(Current, this.CurrentCulture(), User.DeskScope(), cancellationToken);
 
     public async Task<IActionResult> OnPostAsync(int id, string decision, CancellationToken cancellationToken)
     {
@@ -28,7 +28,7 @@ public class BookingsModel(IBookings bookings, BookingMailer mailer, TimeProvide
             return BadRequest();
         }
 
-        var result = await bookings.DecideAsync(id, decision, User.MemberId(), cancellationToken);
+        var result = await bookings.DecideAsync(id, decision, User.MemberId(), User.DeskScope(), cancellationToken);
         if (result is BookingDecisionResult.Approved or BookingDecisionResult.Waitlisted or BookingDecisionResult.Declined)
         {
             await mailer.SendAsync(id, this, promoted: false, cancellationToken);

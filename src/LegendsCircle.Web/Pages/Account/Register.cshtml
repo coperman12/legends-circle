@@ -7,6 +7,13 @@
 <section class="auth">
     <div class="card auth__card">
         <h1>@T["Register.Title"]</h1>
+        <partial name="_DemoEntry" />
+        @if (!Model.IsOpen)
+        {
+            <div class="alert alert--warning" role="note">@T["Register.Closed"]</div>
+        }
+        else
+        {
         <p class="auth__lead">@T["Register.Lead"]</p>
         <div class="form-errors" asp-validation-summary="ModelOnly"></div>
         <form method="post">
@@ -33,6 +40,7 @@
         <partial name="_Honeypot" />
         <button class="btn btn--primary btn--block" type="submit">@T["Register.Submit"]</button>
         </form>
+        }
         <p class="auth__foot">@T["Register.HaveAccount"] <a href="/account/login">@T["Nav.Login"]</a></p>
     </div>
 </section>

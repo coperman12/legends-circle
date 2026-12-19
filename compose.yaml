@@ -31,6 +31,8 @@ services:
       Smtp__Port: "1025"
       Smtp__UseStartTls: "false"
       Site__AdminEmail: admin@legends.test
+      # true: the one-click demo accounts and their nightly clean-up, as on the public demo
+      Site__DemoAccounts: ${DEMO_ACCOUNTS:-false}
       # Optional. Without a key the donation form is closed.
       Stripe__SecretKey: ${STRIPE_SECRET_KEY:-}
       Stripe__WebhookSecret: ${STRIPE_WEBHOOK_SECRET:-}

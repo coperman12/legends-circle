@@ -11,7 +11,7 @@ public class IndexModel(IAdminDesk desk) : PageModel
 
     public async Task OnGetAsync(CancellationToken cancellationToken)
     {
-        Counts = await desk.CountsAsync(cancellationToken);
-        Latest = await desk.AuditAsync(this.CurrentCulture(), take: 10, cancellationToken);
+        Counts = await desk.CountsAsync(User.DeskScope(), cancellationToken);
+        Latest = await desk.AuditAsync(this.CurrentCulture(), User.DeskScope(), take: 10, cancellationToken);
     }
 }

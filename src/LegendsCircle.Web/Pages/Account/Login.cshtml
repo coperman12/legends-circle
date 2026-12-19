@@ -16,6 +16,7 @@
             <div class="alert alert--warning" role="alert">@T["Login.NotConfirmed"] <a href="/account/resend-confirmation">@T["Login.Resend"]</a></div>
         }
         <div class="form-errors" asp-validation-summary="ModelOnly"></div>
+        <partial name="_DemoEntry" />
         <form method="post">
             <input type="hidden" asp-for="ReturnUrl" />
         <div class="field">

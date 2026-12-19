@@ -7,6 +7,14 @@
   <data name="SkipToContent" xml:space="preserve"><value>Skip to content</value></data>
   <data name="Brand.Tagline" xml:space="preserve"><value>Where fans meet legends</value></data>
   <data name="Demo.Banner" xml:space="preserve"><value>Demo project. Not affiliated with any player, club or league.</value></data>
+  <data name="Demo.MemberName" xml:space="preserve"><value>Demo member</value></data>
+  <data name="Demo.AdminName" xml:space="preserve"><value>Demo admin</value></data>
+  <data name="Demo.EntryTitle" xml:space="preserve"><value>Look around without signing up</value></data>
+  <data name="Demo.EntryText" xml:space="preserve"><value>A demo account opens in one click and is deleted overnight.</value></data>
+  <data name="Demo.EnterMember" xml:space="preserve"><value>Enter as a member</value></data>
+  <data name="Demo.EnterAdmin" xml:space="preserve"><value>Enter as an admin</value></data>
+  <data name="Demo.BannerLink" xml:space="preserve"><value>Try it without signing up</value></data>
+  <data name="Demo.AccountBanner" xml:space="preserve"><value>Demo account. Other visitors can see what you write here, and it is deleted overnight.</value></data>
   <data name="Nav.Main" xml:space="preserve"><value>Main navigation</value></data>
   <data name="Nav.Menu" xml:space="preserve"><value>Menu</value></data>
   <data name="Nav.Experiences" xml:space="preserve"><value>Experiences</value></data>
@@ -68,6 +76,7 @@
   <data name="Identity.PasswordUniqueChars" xml:space="preserve"><value>Use at least {0} different characters</value></data>
   <data name="Register.Title" xml:space="preserve"><value>Join the Circle</value></data>
   <data name="Register.Lead" xml:space="preserve"><value>Membership is free. We will email you a link to confirm your address.</value></data>
+  <data name="Register.Closed" xml:space="preserve"><value>Registration is closed on this demo for now.</value></data>
   <data name="Register.PasswordHint" xml:space="preserve"><value>At least 10 characters. A short sentence works well.</value></data>
   <data name="Register.Submit" xml:space="preserve"><value>Create account</value></data>
   <data name="Register.HaveAccount" xml:space="preserve"><value>Already a member?</value></data>

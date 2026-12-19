@@ -36,7 +36,7 @@
                         <p><a href="/experiences/@row.ExperienceSlug">@row.ExperienceTitle</a> · @T["Admin.Taken", row.Approved, row.Capacity ?? 0]</p>
                         @if (row.Note is not null)
                         {
-                            <p class="row-card__note">@row.Note</p>
+                            <p class="row-card__note"><bdi>@row.Note</bdi></p>
                         }
                         <p class="row-card__meta"><bdi>@row.MemberEmail</bdi> · @row.RequestedAt.ToString("d MMM yyyy, HH:mm")</p>
                     </div>

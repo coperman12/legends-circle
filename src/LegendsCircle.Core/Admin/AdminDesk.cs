@@ -15,6 +15,15 @@ public static class AuditActions
     ];
 }
 
+/// <summary>Whose rows an admin works with. Every admin query asks for it, so no page can forget.</summary>
+public enum DeskScope
+{
+    Everyone,
+
+    /// <summary>Anyone can become a demo admin, so it must not reach what real visitors sent.</summary>
+    DemoOnly,
+}
+
 public sealed class DeskCounts
 {
     public int OpenRequests { get; init; }
@@ -75,17 +84,20 @@ public interface IAdminDesk
 {
     const int PageSize = 100;
 
-    Task<DeskCounts> CountsAsync(CancellationToken cancellationToken = default);
+    Task<DeskCounts> CountsAsync(DeskScope scope, CancellationToken cancellationToken = default);
 
     /// <summary>Confirmed and unconfirmed accounts, newest first, <see cref="PageSize"/> at most.</summary>
-    Task<IReadOnlyList<MemberRow>> MembersAsync(string? text, CancellationToken cancellationToken = default);
+    Task<IReadOnlyList<MemberRow>> MembersAsync(string? text, DeskScope scope, CancellationToken cancellationToken = default);
 
-    Task<IReadOnlyList<InboxMessage>> InboxAsync(bool handled, string culture, CancellationToken cancellationToken = default);
+    Task<IReadOnlyList<InboxMessage>> InboxAsync(
+        bool handled, string culture, DeskScope scope, CancellationToken cancellationToken = default);
 
     /// <returns>False when there is no such message or it already is in that state.</returns>
-    Task<bool> SetHandledAsync(string source, int id, bool handled, string adminId, CancellationToken cancellationToken = default);
+    Task<bool> SetHandledAsync(
+        string source, int id, bool handled, string adminId, DeskScope scope, CancellationToken cancellationToken = default);
 
-    Task<IReadOnlyList<AuditEntry>> AuditAsync(string culture, int take = PageSize, CancellationToken cancellationToken = default);
+    Task<IReadOnlyList<AuditEntry>> AuditAsync(
+        string culture, DeskScope scope, int take = PageSize, CancellationToken cancellationToken = default);
 
     Task RecordAsync(string action, string? actorId, string? memberId, CancellationToken cancellationToken = default);
 }

@@ -9,5 +9,5 @@ public class AuditModel(IAdminDesk desk) : PageModel
     public IReadOnlyList<AuditEntry> Entries { get; private set; } = [];
 
     public async Task OnGetAsync(CancellationToken cancellationToken) =>
-        Entries = await desk.AuditAsync(this.CurrentCulture(), cancellationToken: cancellationToken);
+        Entries = await desk.AuditAsync(this.CurrentCulture(), User.DeskScope(), cancellationToken: cancellationToken);
 }

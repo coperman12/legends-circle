@@ -1,3 +1,5 @@
+using LegendsCircle.Core.Admin;
+
 namespace LegendsCircle.Core.Club;
 
 public static class BookingStatuses
@@ -88,10 +90,12 @@ public interface IBookings
     /// <returns>The result, and the booking that moved up from the waiting list if there is one.</returns>
     Task<(BookingCancelResult Result, int? PromotedId)> CancelAsync(int experienceId, string userId, CancellationToken cancellationToken = default);
 
-    Task<BookingDecisionResult> DecideAsync(int bookingId, string decision, string adminId, CancellationToken cancellationToken = default);
+    Task<BookingDecisionResult> DecideAsync(
+        int bookingId, string decision, string adminId, DeskScope scope, CancellationToken cancellationToken = default);
 
     /// <summary>For the admin list: open requests by age, the waiting list by place in the queue.</summary>
-    Task<IReadOnlyList<BookingRow>> ListAsync(string status, string culture, CancellationToken cancellationToken = default);
+    Task<IReadOnlyList<BookingRow>> ListAsync(
+        string status, string culture, DeskScope scope, CancellationToken cancellationToken = default);
 
     Task<BookingNotice?> NoticeAsync(int bookingId, CancellationToken cancellationToken = default);
 }

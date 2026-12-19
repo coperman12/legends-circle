@@ -7,6 +7,14 @@
   <data name="SkipToContent" xml:space="preserve"><value>דילוג לתוכן</value></data>
   <data name="Brand.Tagline" xml:space="preserve"><value>המקום שבו אוהדים פוגשים אגדות</value></data>
   <data name="Demo.Banner" xml:space="preserve"><value>פרויקט הדגמה. אין קשר לשחקנים, למועדונים או לליגות.</value></data>
+  <data name="Demo.MemberName" xml:space="preserve"><value>חבר הדגמה</value></data>
+  <data name="Demo.AdminName" xml:space="preserve"><value>מנהל הדגמה</value></data>
+  <data name="Demo.EntryTitle" xml:space="preserve"><value>להסתכל מסביב בלי להירשם</value></data>
+  <data name="Demo.EntryText" xml:space="preserve"><value>חשבון הדגמה נפתח בלחיצה אחת ונמחק בלילה.</value></data>
+  <data name="Demo.EnterMember" xml:space="preserve"><value>כניסה כחבר</value></data>
+  <data name="Demo.EnterAdmin" xml:space="preserve"><value>כניסה כאדמין</value></data>
+  <data name="Demo.BannerLink" xml:space="preserve"><value>לנסות בלי להירשם</value></data>
+  <data name="Demo.AccountBanner" xml:space="preserve"><value>חשבון הדגמה. מבקרים אחרים יכולים לראות את מה שתכתבו כאן, והכול נמחק בלילה.</value></data>
   <data name="Nav.Main" xml:space="preserve"><value>ניווט ראשי</value></data>
   <data name="Nav.Menu" xml:space="preserve"><value>תפריט</value></data>
   <data name="Nav.Experiences" xml:space="preserve"><value>חוויות</value></data>
@@ -68,6 +76,7 @@
   <data name="Identity.PasswordUniqueChars" xml:space="preserve"><value>לפחות {0} תווים שונים</value></data>
   <data name="Register.Title" xml:space="preserve"><value>הצטרפות למועדון</value></data>
   <data name="Register.Lead" xml:space="preserve"><value>ההצטרפות חינם. נשלח לכם קישור במייל לאימות הכתובת.</value></data>
+  <data name="Register.Closed" xml:space="preserve"><value>ההרשמה סגורה כרגע בדמו הזה.</value></data>
   <data name="Register.PasswordHint" xml:space="preserve"><value>לפחות 10 תווים. משפט קצר הוא בחירה טובה.</value></data>
   <data name="Register.Submit" xml:space="preserve"><value>יצירת חשבון</value></data>
   <data name="Register.HaveAccount" xml:space="preserve"><value>כבר חברים?</value></data>

@@ -37,7 +37,7 @@ public sealed class MySqlSiteFactory : WebApplicationFactory<Program>, IAsyncLif
     public async Task<T?> ScalarAsync<T>(string sql, object? parameters = null)
     {
         // The same as the site: CHAR(36) ids are text.
-        await using var db = new MySqlConnection(_mysql.GetConnectionString() + ";GuidFormat=None");
+        await using var db = new MySqlConnection(_mysql.GetConnectionString() + ";GuidFormat=None;AllowUserVariables=true");
         return await db.ExecuteScalarAsync<T>(sql, parameters);
     }
 
