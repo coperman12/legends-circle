@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="SkipToContent" xml:space="preserve"><value>דלג לתוכן</value></data>
+  <data name="Brand.Tagline" xml:space="preserve"><value>המקום שבו אוהדים פוגשים אגדות</value></data>
+  <data name="Demo.Banner" xml:space="preserve"><value>פרויקט הדגמה. אין קשר לשחקנים, למועדונים או לליגות.</value></data>
+  <data name="Nav.Main" xml:space="preserve"><value>ניווט ראשי</value></data>
+  <data name="Nav.Menu" xml:space="preserve"><value>תפריט</value></data>
+  <data name="Nav.Experiences" xml:space="preserve"><value>חוויות</value></data>
+  <data name="Nav.Players" xml:space="preserve"><value>אגדות</value></data>
+  <data name="Nav.Journal" xml:space="preserve"><value>מגזין</value></data>
+  <data name="Nav.Partners" xml:space="preserve"><value>שותפים</value></data>
+  <data name="Nav.Donate" xml:space="preserve"><value>תרומה</value></data>
+  <data name="Nav.Login" xml:space="preserve"><value>כניסה</value></data>
+  <data name="Nav.Join" xml:space="preserve"><value>הצטרפות למועדון</value></data>
+  <data name="Lang.Label" xml:space="preserve"><value>שפה</value></data>
+  <data name="Home.Eyebrow" xml:space="preserve"><value>המעגל הפנימי של הכדורגל</value></data>
+  <data name="Home.Title" xml:space="preserve"><value>המקום שבו אוהדים פוגשים את האגדות</value></data>
+  <data name="Home.Lead" xml:space="preserve"><value>ארוחות, משחקי אגדות וסיורים באצטדיונים עם השחקנים שגדלתם עליהם. החברות חינם.</value></data>
+  <data name="Home.CtaJoin" xml:space="preserve"><value>הצטרפו בחינם</value></data>
+  <data name="Home.CtaExplore" xml:space="preserve"><value>לחוויות</value></data>
+  <data name="Home.FeaturesTitle" xml:space="preserve"><value>מה מקבלים החברים</value></data>
+  <data name="Home.Feature1.Title" xml:space="preserve"><value>חוויות</value></data>
+  <data name="Home.Feature1.Text" xml:space="preserve"><value>ערבים בקבוצות קטנות, משחקי אגדות וצפייה בגמרים ברחבי העולם.</value></data>
+  <data name="Home.Feature2.Title" xml:space="preserve"><value>האגדות</value></data>
+  <data name="Home.Feature2.Text" xml:space="preserve"><value>פרופילים של הכוכבים, מהעבר ומההווה, והחוויות שהם מארחים.</value></data>
+  <data name="Home.Feature3.Title" xml:space="preserve"><value>הקרן</value></data>
+  <data name="Home.Feature3.Text" xml:space="preserve"><value>תמיכה בכדורגל נוער. התרומות בדמו הזה במצב בדיקה בלבד.</value></data>
+  <data name="Home.QuoteText" xml:space="preserve"><value>המשחק נתן לנו הכול. כאן אנחנו מחזירים קצת.</value></data>
+  <data name="Home.QuoteSource" xml:space="preserve"><value>The Legends Circle</value></data>
+  <data name="Footer.About" xml:space="preserve"><value>דמו לתיק עבודות של מועדון חברים, בנוי ב-ASP.NET Core ו-MySQL.</value></data>
+  <data name="Footer.Privacy" xml:space="preserve"><value>פרטיות</value></data>
+  <data name="Footer.Terms" xml:space="preserve"><value>תנאי שימוש</value></data>
+  <data name="Footer.Credits" xml:space="preserve"><value>קרדיטים למדיה</value></data>
+  <data name="Footer.StyleGuide" xml:space="preserve"><value>מדריך עיצוב</value></data>
+  <data name="Error.NotFound.Title" xml:space="preserve"><value>העמוד הזה בנבדל</value></data>
+  <data name="Error.NotFound.Text" xml:space="preserve"><value>העמוד שחיפשתם לא קיים או שעבר.</value></data>
+  <data name="Error.Generic.Title" xml:space="preserve"><value>משהו השתבש</value></data>
+  <data name="Error.Generic.Text" xml:space="preserve"><value>נסו שוב בעוד רגע.</value></data>
+  <data name="Error.Back" xml:space="preserve"><value>חזרה לדף הבית</value></data>
+</root>

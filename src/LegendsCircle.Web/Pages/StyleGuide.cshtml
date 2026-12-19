@@ -1,0 +1,173 @@
+@page "/styleguide"
+@{
+    ViewData["Title"] = "Style guide";
+    var palettes = new (string Name, (string Token, string Hex, string Role)[] Swatches)[]
+    {
+        ("Pitch", [("--pitch-900", "#082119", ""), ("--pitch-800", "#0B2E22", ""), ("--pitch-700", "#0F3D2E", "Primary"), ("--pitch-600", "#1A5240", "Links"), ("--pitch-500", "#2A6B55", ""), ("--pitch-100", "#DFE9E4", "")]),
+        ("Trophy gold", [("--gold-700", "#9C7C14", ""), ("--gold-600", "#B38F1C", ""), ("--gold-500", "#C9A227", "Accent"), ("--gold-300", "#E2C867", ""), ("--gold-100", "#F6EDCC", "")]),
+        ("Chalk", [("--chalk-50", "#FCFBF8", "Surface"), ("--chalk-100", "#F7F5EF", "Background"), ("--chalk-200", "#EDE9DE", ""), ("--chalk-300", "#DDD6C4", "Borders")]),
+        ("Leather and ink", [("--leather-700", "#4D2F1B", ""), ("--leather-600", "#6B4226", "Secondary"), ("--leather-300", "#B8977C", ""), ("--ink-900", "#14201B", "Text"), ("--ink-500", "#5F6D66", "Muted")]),
+    };
+}
+
+<section class="hero hero--compact" dir="ltr" lang="en">
+    <div class="container hero__inner">
+        <p class="eyebrow eyebrow--gold">Design system</p>
+        <h1 class="display">Style guide</h1>
+        <p class="lead">Tokens and components of The Legends Circle. Everything here uses logical CSS properties, so the same markup works left-to-right and right-to-left.</p>
+    </div>
+</section>
+
+<div class="container styleguide" dir="ltr" lang="en">
+    <section class="sg-section" aria-labelledby="sg-color">
+        <h2 id="sg-color">Color</h2>
+        @foreach (var palette in palettes)
+        {
+            <h3 class="sg-subtitle">@palette.Name</h3>
+            <ul class="swatches">
+                @foreach (var s in palette.Swatches)
+                {
+                    <li class="swatch">
+                        <span class="swatch__chip" style="background: var(@s.Token)"></span>
+                        <code>@s.Token</code>
+                        <span>@s.Hex</span>
+                        @if (!string.IsNullOrEmpty(s.Role))
+                        {
+                            <span class="badge badge--muted">@s.Role</span>
+                        }
+                    </li>
+                }
+            </ul>
+        }
+        <h3 class="sg-subtitle">Signature gradient</h3>
+        <div class="sg-gradient" aria-label="Floodlit pitch gradient"></div>
+    </section>
+
+    <section class="sg-section" aria-labelledby="sg-type">
+        <h2 id="sg-type">Typography</h2>
+        <p class="eyebrow">Eyebrow · Inter 600 uppercase</p>
+        <p class="display">Display · Playfair Display</p>
+        <h1>Heading 1 · Where fans meet the legends</h1>
+        <h2>Heading 2 · An evening at the halfway line</h2>
+        <h3>Heading 3 · Members only</h3>
+        <h4>Heading 4 · Small group, twelve seats</h4>
+        <p class="lead">Lead paragraph. Dinners, legends matches and stadium tours with the players you grew up watching.</p>
+        <p>Body text in Inter. Hebrew switches to Frank Ruhl Libre for headings and Heebo for text. <a href="#sg-type">A text link</a> looks like this.</p>
+        <span class="divider" aria-hidden="true"></span>
+    </section>
+
+    <section class="sg-section" aria-labelledby="sg-buttons">
+        <h2 id="sg-buttons">Buttons</h2>
+        <div class="button-row">
+            <button class="btn btn--primary" type="button">Primary</button>
+            <button class="btn btn--gold" type="button">Gold</button>
+            <button class="btn btn--outline" type="button">Outline</button>
+            <button class="btn btn--danger" type="button">Danger</button>
+            <button class="btn btn--primary" type="button" disabled>Disabled</button>
+        </div>
+        <div class="button-row sg-dark">
+            <button class="btn btn--gold" type="button">On dark</button>
+            <button class="btn btn--outline-light" type="button">Outline light</button>
+            <button class="btn btn--ghost" type="button">Ghost</button>
+        </div>
+        <div class="button-row">
+            <button class="btn btn--primary btn--sm" type="button">Small</button>
+            <button class="btn btn--primary" type="button">Default</button>
+            <button class="btn btn--primary btn--lg" type="button">Large</button>
+        </div>
+    </section>
+
+    <section class="sg-section" aria-labelledby="sg-badges">
+        <h2 id="sg-badges">Badges</h2>
+        <div class="button-row">
+            <span class="badge">Confirmed</span>
+            <span class="badge badge--gold">Inner Circle</span>
+            <span class="badge badge--leather">Memorabilia</span>
+            <span class="badge badge--muted">Waiting list</span>
+            <span class="badge badge--dark">Coming soon</span>
+        </div>
+    </section>
+
+    <section class="sg-section" aria-labelledby="sg-alerts">
+        <h2 id="sg-alerts">Alerts</h2>
+        <div class="grid grid--2">
+            <div class="alert alert--info" role="status"><span class="alert__title">Test mode</span>Donations use Stripe test cards only.</div>
+            <div class="alert alert--success" role="status"><span class="alert__title">You're in</span>Your place at the dinner is confirmed.</div>
+            <div class="alert alert--warning" role="status"><span class="alert__title">Few seats left</span>Two places remain for this experience.</div>
+            <div class="alert alert--danger" role="alert"><span class="alert__title">Something went wrong</span>Please try again in a moment.</div>
+        </div>
+    </section>
+
+    <section class="sg-section" aria-labelledby="sg-forms">
+        <h2 id="sg-forms">Forms</h2>
+        <form class="sg-form" onsubmit="return false">
+            <div class="field">
+                <label class="field__label" for="sg-name">Full name</label>
+                <input class="input" id="sg-name" type="text" autocomplete="off" placeholder="Alex Morgan" />
+            </div>
+            <div class="field">
+                <label class="field__label" for="sg-email">Email</label>
+                <input class="input" id="sg-email" type="email" aria-invalid="true" aria-describedby="sg-email-error" value="not-an-email" />
+                <span class="field__error" id="sg-email-error">Enter a valid email address.</span>
+            </div>
+            <div class="field">
+                <label class="field__label" for="sg-club">Favourite club</label>
+                <select class="select" id="sg-club">
+                    <option>Choose a club</option>
+                </select>
+                <span class="field__hint">Clubs come from the database once players are imported.</span>
+            </div>
+            <div class="field">
+                <label class="field__label" for="sg-note">Message</label>
+                <textarea class="textarea" id="sg-note"></textarea>
+            </div>
+            <label class="check"><input type="checkbox" checked /> Email me about new experiences</label>
+        </form>
+    </section>
+
+    <section class="sg-section" aria-labelledby="sg-cards">
+        <h2 id="sg-cards">Cards</h2>
+        <div class="grid grid--3">
+            <article class="card card--feature">
+                <span class="card__number" aria-hidden="true">01</span>
+                <h3>Feature card</h3>
+                <p>Numbered card with a gold top rule, for short lists of benefits.</p>
+            </article>
+            <a class="card card--media" href="#sg-cards">
+                <div class="card__media sg-placeholder">
+                    <span class="media-credit">Photo: Author name, CC BY-SA 4.0, via Wikimedia Commons</span>
+                </div>
+                <div class="card__body">
+                    <div class="card__meta"><span>Lisbon</span><span>12 seats</span></div>
+                    <h3>Media card</h3>
+                    <p>Image, meta line and title. Every real photo carries its credit.</p>
+                </div>
+            </a>
+            <article class="card">
+                <span class="badge badge--gold">Inner Circle</span>
+                <h3 class="sg-card-title">Plain card</h3>
+                <p>Surface, border and a soft shadow.</p>
+                <button class="btn btn--outline btn--sm" type="button">Action</button>
+            </article>
+        </div>
+    </section>
+
+    <section class="sg-section" aria-labelledby="sg-rtl">
+        <h2 id="sg-rtl">Right-to-left</h2>
+        <div class="card" dir="rtl" lang="he">
+            <p class="eyebrow">המעגל הפנימי של הכדורגל</p>
+            <h3>המקום שבו אוהדים פוגשים את האגדות</h3>
+            <p>אותו רכיב, אותו CSS. הכיוון מתהפך לבד בזכות מאפיינים לוגיים.</p>
+            <div class="alert alert--info">הפס הצבעוני עובר לצד ימין.</div>
+        </div>
+    </section>
+</div>
+
+<section class="band band--pitch" dir="ltr" lang="en">
+    <div class="container">
+        <figure class="quote">
+            <blockquote>Quote band on the pitch gradient.</blockquote>
+            <figcaption>Caption</figcaption>
+        </figure>
+    </div>
+</section>

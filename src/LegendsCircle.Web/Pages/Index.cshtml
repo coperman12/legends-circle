@@ -1,0 +1,52 @@
+@page
+@{
+    ViewData["Title"] = null;
+}
+
+<section class="hero">
+    <div class="container hero__inner">
+        <p class="eyebrow eyebrow--gold">@T["Home.Eyebrow"]</p>
+        <h1 class="display">@T["Home.Title"]</h1>
+        <p class="lead">@T["Home.Lead"]</p>
+        <div class="button-row">
+            <a class="btn btn--gold btn--lg" href="/account/register">@T["Home.CtaJoin"]</a>
+            <a class="btn btn--outline-light btn--lg" href="/experiences">@T["Home.CtaExplore"]</a>
+        </div>
+    </div>
+    <div class="hero__pitch" aria-hidden="true"></div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <header class="section__header">
+            <h2>@T["Home.FeaturesTitle"]</h2>
+            <span class="divider" aria-hidden="true"></span>
+        </header>
+        <div class="grid grid--3">
+            <article class="card card--feature">
+                <span class="card__number" aria-hidden="true">01</span>
+                <h3>@T["Home.Feature1.Title"]</h3>
+                <p>@T["Home.Feature1.Text"]</p>
+            </article>
+            <article class="card card--feature">
+                <span class="card__number" aria-hidden="true">02</span>
+                <h3>@T["Home.Feature2.Title"]</h3>
+                <p>@T["Home.Feature2.Text"]</p>
+            </article>
+            <article class="card card--feature">
+                <span class="card__number" aria-hidden="true">03</span>
+                <h3>@T["Home.Feature3.Title"]</h3>
+                <p>@T["Home.Feature3.Text"]</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="band band--pitch">
+    <div class="container">
+        <figure class="quote">
+            <blockquote>@T["Home.QuoteText"]</blockquote>
+            <figcaption>@T["Home.QuoteSource"]</figcaption>
+        </figure>
+    </div>
+</section>

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LegendsCircle.Core/LegendsCircle.Core.csproj" />
+    <Project Path="src/LegendsCircle.Data/LegendsCircle.Data.csproj" />
+    <Project Path="src/LegendsCircle.Web/LegendsCircle.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LegendsCircle.Tests/LegendsCircle.Tests.csproj" />
+  </Folder>
+</Solution>

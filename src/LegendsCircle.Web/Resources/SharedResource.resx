@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="SkipToContent" xml:space="preserve"><value>Skip to content</value></data>
+  <data name="Brand.Tagline" xml:space="preserve"><value>Where fans meet legends</value></data>
+  <data name="Demo.Banner" xml:space="preserve"><value>Demo project. Not affiliated with any player, club or league.</value></data>
+  <data name="Nav.Main" xml:space="preserve"><value>Main navigation</value></data>
+  <data name="Nav.Menu" xml:space="preserve"><value>Menu</value></data>
+  <data name="Nav.Experiences" xml:space="preserve"><value>Experiences</value></data>
+  <data name="Nav.Players" xml:space="preserve"><value>Legends</value></data>
+  <data name="Nav.Journal" xml:space="preserve"><value>Journal</value></data>
+  <data name="Nav.Partners" xml:space="preserve"><value>Partners</value></data>
+  <data name="Nav.Donate" xml:space="preserve"><value>Donate</value></data>
+  <data name="Nav.Login" xml:space="preserve"><value>Sign in</value></data>
+  <data name="Nav.Join" xml:space="preserve"><value>Join the Circle</value></data>
+  <data name="Lang.Label" xml:space="preserve"><value>Language</value></data>
+  <data name="Home.Eyebrow" xml:space="preserve"><value>Football's inner circle</value></data>
+  <data name="Home.Title" xml:space="preserve"><value>Where fans meet the legends</value></data>
+  <data name="Home.Lead" xml:space="preserve"><value>Dinners, legends matches and stadium tours with the players you grew up watching. Membership is free.</value></data>
+  <data name="Home.CtaJoin" xml:space="preserve"><value>Join for free</value></data>
+  <data name="Home.CtaExplore" xml:space="preserve"><value>Explore experiences</value></data>
+  <data name="Home.FeaturesTitle" xml:space="preserve"><value>What members get</value></data>
+  <data name="Home.Feature1.Title" xml:space="preserve"><value>Experiences</value></data>
+  <data name="Home.Feature1.Text" xml:space="preserve"><value>Small-group evenings, legends matches and final screenings around the world.</value></data>
+  <data name="Home.Feature2.Title" xml:space="preserve"><value>The legends</value></data>
+  <data name="Home.Feature2.Text" xml:space="preserve"><value>Profiles of the stars, past and present, and the experiences they host.</value></data>
+  <data name="Home.Feature3.Title" xml:space="preserve"><value>The Foundation</value></data>
+  <data name="Home.Feature3.Text" xml:space="preserve"><value>Support youth football. Donations on this demo run in test mode only.</value></data>
+  <data name="Home.QuoteText" xml:space="preserve"><value>The game gave us everything. This is where we give a little back.</value></data>
+  <data name="Home.QuoteSource" xml:space="preserve"><value>The Legends Circle</value></data>
+  <data name="Footer.About" xml:space="preserve"><value>A portfolio demo of a members club, built with ASP.NET Core and MySQL.</value></data>
+  <data name="Footer.Privacy" xml:space="preserve"><value>Privacy</value></data>
+  <data name="Footer.Terms" xml:space="preserve"><value>Terms</value></data>
+  <data name="Footer.Credits" xml:space="preserve"><value>Media credits</value></data>
+  <data name="Footer.StyleGuide" xml:space="preserve"><value>Style guide</value></data>
+  <data name="Error.NotFound.Title" xml:space="preserve"><value>This page is offside</value></data>
+  <data name="Error.NotFound.Text" xml:space="preserve"><value>The page you are looking for does not exist or has moved.</value></data>
+  <data name="Error.Generic.Title" xml:space="preserve"><value>Something went wrong</value></data>
+  <data name="Error.Generic.Text" xml:space="preserve"><value>Please try again in a moment.</value></data>
+  <data name="Error.Back" xml:space="preserve"><value>Back to home</value></data>
+</root>

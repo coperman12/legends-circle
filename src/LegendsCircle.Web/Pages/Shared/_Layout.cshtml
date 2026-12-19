@@ -1,0 +1,90 @@
+@using System.Globalization
+@{
+    var culture = CultureInfo.CurrentUICulture;
+    var dir = SupportedCultures.IsRightToLeft(culture) ? "rtl" : "ltr";
+    var returnUrl = Context.Request.Path + Context.Request.QueryString;
+    var title = ViewData["Title"] as string;
+}
+<!DOCTYPE html>
+<html lang="@culture.TwoLetterISOLanguageName" dir="@dir">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>@(string.IsNullOrEmpty(title) ? "The Legends Circle" : $"{title} · The Legends Circle")</title>
+    <link rel="icon" href="~/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Heebo:wght@400;500;600&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" />
+    <link rel="stylesheet" href="~/css/tokens.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/base.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/layout.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/components.css" asp-append-version="true" />
+    @await RenderSectionAsync("Head", required: false)
+</head>
+<body>
+    <a class="skip-link" href="#main">@T["SkipToContent"]</a>
+
+    <div class="demo-banner" role="note">@T["Demo.Banner"]</div>
+
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <a class="brand" href="/">
+                <partial name="_LogoMark" />
+                <span class="brand__name">The Legends Circle</span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" data-nav-toggle>
+                <span class="nav-toggle__bar"></span>
+                <span class="visually-hidden">@T["Nav.Menu"]</span>
+            </button>
+
+            <nav id="site-nav" class="site-nav" aria-label="@T["Nav.Main"]" data-nav>
+                <ul class="site-nav__links">
+                    <li><a href="/experiences">@T["Nav.Experiences"]</a></li>
+                    <li><a href="/legends">@T["Nav.Players"]</a></li>
+                    <li><a href="/journal">@T["Nav.Journal"]</a></li>
+                    <li><a href="/partners">@T["Nav.Partners"]</a></li>
+                    <li><a href="/donate">@T["Nav.Donate"]</a></li>
+                </ul>
+                <div class="site-nav__actions">
+                    <partial name="_LanguageSwitch" model="returnUrl" />
+                    <a class="btn btn--ghost btn--sm" href="/account/login">@T["Nav.Login"]</a>
+                    <a class="btn btn--gold btn--sm" href="/account/register">@T["Nav.Join"]</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+        @RenderBody()
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <div class="site-footer__brand">
+                <a class="brand brand--footer" href="/">
+                    <partial name="_LogoMark" />
+                    <span class="brand__name">The Legends Circle</span>
+                </a>
+                <p>@T["Footer.About"]</p>
+            </div>
+            <ul class="site-footer__links">
+                <li><a href="/privacy">@T["Footer.Privacy"]</a></li>
+                <li><a href="/terms">@T["Footer.Terms"]</a></li>
+                <li><a href="/credits">@T["Footer.Credits"]</a></li>
+                <li><a href="/styleguide">@T["Footer.StyleGuide"]</a></li>
+            </ul>
+            <div class="site-footer__lang">
+                <partial name="_LanguageSwitch" model="returnUrl" />
+            </div>
+        </div>
+        <div class="container site-footer__legal">
+            <p>@T["Demo.Banner"]</p>
+        </div>
+    </footer>
+
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,15 @@
+@page "/Error/{code:int?}"
+@model LegendsCircle.Web.Pages.ErrorModel
+@{
+    var notFound = Model.Code == 404;
+    ViewData["Title"] = notFound ? T["Error.NotFound.Title"].Value : T["Error.Generic.Title"].Value;
+}
+
+<section class="section error-page">
+    <div class="container container--narrow">
+        <p class="error-page__code" aria-hidden="true">@(Model.Code ?? 500)</p>
+        <h1>@ViewData["Title"]</h1>
+        <p class="lead">@(notFound ? T["Error.NotFound.Text"] : T["Error.Generic.Text"])</p>
+        <a class="btn btn--primary" href="/">@T["Error.Back"]</a>
+    </div>
+</section>

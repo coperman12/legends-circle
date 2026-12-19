@@ -1,0 +1,16 @@
+@model string
+@using System.Globalization
+@{
+    var current = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
+}
+<div class="lang-switch" role="group" aria-label="@T["Lang.Label"]">
+    @foreach (var culture in SupportedCultures.All)
+    {
+        var isCurrent = culture == current;
+        <a class="lang-switch__item@(isCurrent ? " is-current" : "")"
+           href="/culture/@culture?returnUrl=@Uri.EscapeDataString(Model)"
+           lang="@culture"
+           hreflang="@culture"
+           aria-current="@(isCurrent ? "true" : null)">@SupportedCultures.NativeName(culture)</a>
+    }
+</div>
