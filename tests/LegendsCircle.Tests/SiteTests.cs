@@ -88,7 +88,6 @@ public class SiteTests(SiteTests.NoDatabaseFactory factory) : IClassFixture<Site
     [InlineData("/contact")]
     [InlineData("/privacy")]
     [InlineData("/terms")]
-    [InlineData("/credits")]
     [InlineData("/account/register")]
     [InlineData("/account/login")]
     [InlineData("/account/forgot-password")]

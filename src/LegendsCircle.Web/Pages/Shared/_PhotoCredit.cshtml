@@ -1,0 +1,15 @@
+@model LegendsCircle.Core.Players.PlayerCard
+@if (Model.PhotoFile is not null)
+{
+    <small class="photo-credit" dir="ltr">
+        <a href="@Model.PhotoSourceUrl" rel="noopener">@Model.PhotoAuthor</a>,
+        @if (Model.PhotoLicenseUrl is not null)
+        {
+            <a href="@Model.PhotoLicenseUrl" rel="license noopener">@Model.PhotoLicense</a>
+        }
+        else
+        {
+            @Model.PhotoLicense
+        }
+    </small>
+}

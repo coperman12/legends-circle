@@ -1,0 +1,1065 @@
+{
+  "countries": {
+    "SU": {
+      "en": "Soviet Union",
+      "he": "ברית המועצות"
+    },
+    "ENG": {
+      "en": "England",
+      "he": "אנגליה"
+    },
+    "IT": {
+      "en": "Italy",
+      "he": "איטליה"
+    },
+    "DE": {
+      "en": "Germany",
+      "he": "גרמניה"
+    },
+    "DK": {
+      "en": "Denmark",
+      "he": "דנמרק"
+    },
+    "ES": {
+      "en": "Spain",
+      "he": "ספרד"
+    },
+    "BR": {
+      "en": "Brazil",
+      "he": "ברזיל"
+    },
+    "AR": {
+      "en": "Argentina",
+      "he": "ארגנטינה"
+    },
+    "NL": {
+      "en": "Netherlands",
+      "he": "הולנד"
+    },
+    "FR": {
+      "en": "France",
+      "he": "צרפת"
+    },
+    "RO": {
+      "en": "Romania",
+      "he": "רומניה"
+    },
+    "PT": {
+      "en": "Portugal",
+      "he": "פורטוגל"
+    },
+    "CZ": {
+      "en": "Czech Republic",
+      "he": "צ'כיה"
+    },
+    "HR": {
+      "en": "Croatia",
+      "he": "קרואטיה"
+    },
+    "BE": {
+      "en": "Belgium",
+      "he": "בלגיה"
+    },
+    "HU": {
+      "en": "Hungary",
+      "he": "הונגריה"
+    },
+    "NIR": {
+      "en": "Northern Ireland",
+      "he": "צפון אירלנד"
+    },
+    "SCO": {
+      "en": "Scotland",
+      "he": "סקוטלנד"
+    },
+    "BG": {
+      "en": "Bulgaria",
+      "he": "בולגריה"
+    },
+    "LR": {
+      "en": "Liberia",
+      "he": "ליבריה"
+    },
+    "UA": {
+      "en": "Ukraine",
+      "he": "אוקראינה"
+    },
+    "CM": {
+      "en": "Cameroon",
+      "he": "קמרון"
+    },
+    "CI": {
+      "en": "Ivory Coast",
+      "he": "חוף השנהב"
+    },
+    "SE": {
+      "en": "Sweden",
+      "he": "שוודיה"
+    },
+    "UY": {
+      "en": "Uruguay",
+      "he": "אורוגוואי"
+    },
+    "PL": {
+      "en": "Poland",
+      "he": "פולין"
+    },
+    "EG": {
+      "en": "Egypt",
+      "he": "מצרים"
+    }
+  },
+  "awards": {
+    "Q166177": {
+      "en": "Ballon d'Or",
+      "he": "כדור הזהב",
+      "winners": {
+        "Alfredo Di Stéfano": [
+          1957,
+          1959
+        ],
+        "Lev Yashin": [
+          1963
+        ],
+        "Eusébio": [
+          1965
+        ],
+        "Bobby Charlton": [
+          1966
+        ],
+        "George Best": [
+          1968
+        ],
+        "Gianni Rivera": [
+          1969
+        ],
+        "Gerd Müller": [
+          1970
+        ],
+        "Johan Cruyff": [
+          1971,
+          1973,
+          1974
+        ],
+        "Franz Beckenbauer": [
+          1972,
+          1976
+        ],
+        "Karl-Heinz Rummenigge": [
+          1980,
+          1981
+        ],
+        "Paolo Rossi": [
+          1982
+        ],
+        "Michel Platini": [
+          1983,
+          1984,
+          1985
+        ],
+        "Ruud Gullit": [
+          1987
+        ],
+        "Marco van Basten": [
+          1988,
+          1989,
+          1992
+        ],
+        "Lothar Matthäus": [
+          1990
+        ],
+        "Roberto Baggio": [
+          1993
+        ],
+        "Hristo Stoichkov": [
+          1994
+        ],
+        "George Weah": [
+          1995
+        ],
+        "Ronaldo (Brazilian footballer)": [
+          1997,
+          2002
+        ],
+        "Zinedine Zidane": [
+          1998
+        ],
+        "Rivaldo": [
+          1999
+        ],
+        "Luís Figo": [
+          2000
+        ],
+        "Pavel Nedvěd": [
+          2003
+        ],
+        "Andriy Shevchenko": [
+          2004
+        ],
+        "Ronaldinho": [
+          2005
+        ],
+        "Fabio Cannavaro": [
+          2006
+        ],
+        "Kaká": [
+          2007
+        ],
+        "Cristiano Ronaldo": [
+          2008,
+          2013,
+          2014,
+          2016,
+          2017
+        ],
+        "Lionel Messi": [
+          2009,
+          2010,
+          2011,
+          2012,
+          2015,
+          2019,
+          2021,
+          2023
+        ],
+        "Luka Modrić": [
+          2018
+        ],
+        "Karim Benzema": [
+          2022
+        ],
+        "Rodri": [
+          2024
+        ],
+        "Harry Kane": [
+          2026
+        ]
+      }
+    }
+  },
+  "teams": {
+    "Q1023202": {
+      "he": "ספורטינג לורנסו מרקש",
+      "en": "Sporting de Lourenço Marques"
+    },
+    "Q1023235": {
+      "he": "וראקרוס"
+    },
+    "Q1095113": {
+      "he": "סן חוזה ארת'קווייקס"
+    },
+    "Q111516": {
+      "he": "פיניקס רייזינג"
+    },
+    "Q112840839": {
+      "he": "ז'אבאק טראסה"
+    },
+    "Q1129531": {
+      "he": "לבאלואה"
+    },
+    "Q1132418": {
+      "he": "מרטיג"
+    },
+    "Q1133701": {
+      "he": "בוסטון מיניטמן"
+    },
+    "Q1134121": {
+      "he": "קליבלנד סטוקרס"
+    },
+    "Q12313977": {
+      "he": "גלדסקסה-הרו"
+    },
+    "Q123344481": {
+      "he": "יאנג סרווייברס"
+    },
+    "Q123344580": {
+      "he": "בונג ריינג' יונייטד"
+    },
+    "Q1349814": {
+      "he": "ראוונה"
+    },
+    "Q1422177": {
+      "he": "פאוליסטה"
+    },
+    "Q1458264": {
+      "he": "פורטוגסה (ונצואלה)"
+    },
+    "Q1630850": {
+      "he": "פליטה ג'איה",
+      "en": "Pelita Jaya"
+    },
+    "Q17479": {
+      "en": "Flamengo"
+    },
+    "Q17497": {
+      "en": "Dynamo Moscow"
+    },
+    "Q18318": {
+      "he": "גרפורת' טאון"
+    },
+    "Q18524": {
+      "he": "נאניטון"
+    },
+    "Q18691": {
+      "he": "רומארש ולפייר"
+    },
+    "Q2018179": {
+      "he": "אולאריה"
+    },
+    "Q2039916": {
+      "he": "ר.צ.ה."
+    },
+    "Q2049635": {
+      "he": "הונג קונג ריינג'רס",
+      "en": "Hong Kong Rangers"
+    },
+    "Q2073915": {
+      "he": "אל-מוקאוולון"
+    },
+    "Q2164267": {
+      "he": "סי בי"
+    },
+    "Q2254157": {
+      "he": "קורק סלטיק"
+    },
+    "Q2340450": {
+      "he": "הברוס"
+    },
+    "Q2341011": {
+      "he": "פורטוגזה סנטיסטה"
+    },
+    "Q2419887": {
+      "he": "מוז'י מירים"
+    },
+    "Q2466360": {
+      "he": "מריצה פלובדיב"
+    },
+    "Q2574668": {
+      "he": "מייטי בארול"
+    },
+    "Q2760357": {
+      "he": "9 דה אוקטוברה"
+    },
+    "Q2835820": {
+      "he": "הלניק"
+    },
+    "Q2927344": {
+      "he": "אינווינסיבל אילבן"
+    },
+    "Q309400": {
+      "he": "בולון"
+    },
+    "Q3526066": {
+      "he": "סן אנטוניו ת'אנדר"
+    },
+    "Q394466": {
+      "he": "ווטרפורד יונייטד"
+    },
+    "Q3997037": {
+      "he": "טוברמור יונייטד"
+    },
+    "Q4160534": {
+      "he": "ג'ואיש גילד"
+    },
+    "Q4245563": {
+      "he": "קווינסלנד ליונס"
+    },
+    "Q424943": {
+      "en": "Al-Ahli Dubai"
+    },
+    "Q427491": {
+      "he": "סנקט פלטן"
+    },
+    "Q431679": {
+      "he": "פרננדס ויאל"
+    },
+    "Q4475719": {
+      "he": "אוניאו דה טומאר"
+    },
+    "Q478766": {
+      "he": "ד.ו.ס. אמסטרדם"
+    },
+    "Q5136478": {
+      "he": "לנסואנסה"
+    },
+    "Q530463": {
+      "he": "צוג 94"
+    },
+    "Q5315710": {
+      "he": "דנסטבל טאון"
+    },
+    "Q5471479": {
+      "he": "פורט לודרדייל סאן"
+    },
+    "Q6364704": {
+      "he": "קנזס סיטי קומטס"
+    },
+    "Q6492623": {
+      "he": "לאס וגאס קוויקסילברס"
+    },
+    "Q6502565": {
+      "he": "פורט לודרדייל סטרייקרס"
+    },
+    "Q690272": {
+      "he": "קרמסר"
+    },
+    "Q693297": {
+      "he": "קבוסקורפ"
+    },
+    "Q7009120": {
+      "he": "ניו ג'רזי אמריקנס"
+    },
+    "Q723644": {
+      "he": "אינטר זפרשיץ'"
+    },
+    "Q828338": {
+      "he": "נרדלינגן"
+    },
+    "Q842134": {
+      "he": "ספורטול סטודנצסק"
+    },
+    "Q844931": {
+      "he": "קשיווה רייסול"
+    },
+    "Q8682": {
+      "en": "Real Madrid"
+    },
+    "Q956200": {
+      "he": "סיאטל סאונדרס"
+    },
+    "Q972741": {
+      "he": "פורט לודרדייל סטרייקרס"
+    }
+  },
+  "names": {
+    "Didi (footballer, born 1928)": {
+      "he": "דידי"
+    },
+    "Xavi (footballer, born 1980)": {
+      "en": "Xavi"
+    },
+    "Luis Suárez (Uruguayan footballer)": {
+      "he": "לואיס סוארס"
+    }
+  },
+  "photos": {
+    "Michel Platini": {
+      "file": "Michel Platini 2008.jpg"
+    },
+    "Lilian Thuram": {
+      "author": "Matthieu Riegler"
+    },
+    "Sepp Maier": {
+      "author": "Nationaal Archief / Anefo, derivative work: Danyele"
+    },
+    "Gianluigi Buffon": {
+      "author": "Doha Stadium Plus Qatar, derivative work: Alza08"
+    },
+    "George Weah": {
+      "author": "U.S. Embassy in Monrovia, derivative work: Boros.i"
+    },
+    "Dino Zoff": {
+      "author": "Unknown author, derivative work: Heiko Gerber"
+    },
+    "Francesco Totti": {
+      "author": "Roberto Vicario, derivative work: Clarus The Dogcow"
+    },
+    "Paolo Rossi": {
+      "author": "Snake90 (uploader)"
+    }
+  },
+  "corrections": {
+    "Marcel Desailly": [
+      {
+        "team": "Q192071",
+        "from": 1986,
+        "to": 1992
+      }
+    ],
+    "Roberto Carlos": [
+      {
+        "team": "Q19353",
+        "from": 2011,
+        "to": 2012
+      }
+    ],
+    "Paolo Maldini": [
+      {
+        "team": "Q676899",
+        "from": 1988,
+        "to": 2002
+      }
+    ],
+    "Kaká": [
+      {
+        "team": "Q17479",
+        "from": null,
+        "to": null
+      },
+      {
+        "team": "Q38568",
+        "from": 2001,
+        "to": 2003
+      },
+      {
+        "team": "Q38568",
+        "from": 2014,
+        "to": 2014
+      }
+    ],
+    "Paolo Rossi": [
+      {
+        "team": "Q56542463",
+        "from": null,
+        "to": null
+      }
+    ],
+    "Pavel Nedvěd": [
+      {
+        "team": "Q1199965",
+        "from": null,
+        "to": null
+      },
+      {
+        "team": "Q206838",
+        "from": null,
+        "to": null
+      }
+    ],
+    "Bobby Moore": [
+      {
+        "team": "Q632511",
+        "from": null,
+        "to": null
+      },
+      {
+        "team": "Q618520",
+        "from": null,
+        "to": null
+      }
+    ],
+    "Carlos Alberto Torres": [
+      {
+        "team": "Q1942096",
+        "from": null,
+        "to": null
+      }
+    ],
+    "Eusébio": [
+      {
+        "team": "Q1023202",
+        "from": 1957,
+        "to": 1960
+      }
+    ],
+    "Bobby Charlton": [
+      {
+        "team": "Q316789",
+        "from": null,
+        "to": null
+      }
+    ]
+  },
+  "players": [
+    {
+      "article": "Lev Yashin",
+      "position": "GK",
+      "country": "SU"
+    },
+    {
+      "article": "Gordon Banks",
+      "position": "GK",
+      "country": "ENG"
+    },
+    {
+      "article": "Dino Zoff",
+      "position": "GK",
+      "country": "IT"
+    },
+    {
+      "article": "Sepp Maier",
+      "position": "GK",
+      "country": "DE"
+    },
+    {
+      "article": "Peter Schmeichel",
+      "position": "GK",
+      "country": "DK"
+    },
+    {
+      "article": "Oliver Kahn",
+      "position": "GK",
+      "country": "DE"
+    },
+    {
+      "article": "Gianluigi Buffon",
+      "position": "GK",
+      "country": "IT"
+    },
+    {
+      "article": "Iker Casillas",
+      "position": "GK",
+      "country": "ES"
+    },
+    {
+      "article": "Manuel Neuer",
+      "position": "GK",
+      "country": "DE"
+    },
+    {
+      "article": "Franz Beckenbauer",
+      "position": "DF",
+      "country": "DE"
+    },
+    {
+      "article": "Bobby Moore",
+      "position": "DF",
+      "country": "ENG"
+    },
+    {
+      "article": "Carlos Alberto Torres",
+      "position": "DF",
+      "country": "BR"
+    },
+    {
+      "article": "Giacinto Facchetti",
+      "position": "DF",
+      "country": "IT"
+    },
+    {
+      "article": "Daniel Passarella",
+      "position": "DF",
+      "country": "AR"
+    },
+    {
+      "article": "Franco Baresi",
+      "position": "DF",
+      "country": "IT"
+    },
+    {
+      "article": "Paolo Maldini",
+      "position": "DF",
+      "country": "IT"
+    },
+    {
+      "article": "Gaetano Scirea",
+      "position": "DF",
+      "country": "IT"
+    },
+    {
+      "article": "Ronald Koeman",
+      "position": "DF",
+      "country": "NL"
+    },
+    {
+      "article": "Cafu",
+      "position": "DF",
+      "country": "BR"
+    },
+    {
+      "article": "Roberto Carlos",
+      "position": "DF",
+      "country": "BR"
+    },
+    {
+      "article": "Fabio Cannavaro",
+      "position": "DF",
+      "country": "IT"
+    },
+    {
+      "article": "Alessandro Nesta",
+      "position": "DF",
+      "country": "IT"
+    },
+    {
+      "article": "Lilian Thuram",
+      "position": "DF",
+      "country": "FR"
+    },
+    {
+      "article": "Marcel Desailly",
+      "position": "DF",
+      "country": "FR"
+    },
+    {
+      "article": "Javier Zanetti",
+      "position": "DF",
+      "country": "AR"
+    },
+    {
+      "article": "Carles Puyol",
+      "position": "DF",
+      "country": "ES"
+    },
+    {
+      "article": "Philipp Lahm",
+      "position": "DF",
+      "country": "DE"
+    },
+    {
+      "article": "Sergio Ramos",
+      "position": "DF",
+      "country": "ES"
+    },
+    {
+      "article": "Virgil van Dijk",
+      "position": "DF",
+      "country": "NL"
+    },
+    {
+      "article": "Bobby Charlton",
+      "position": "MF",
+      "country": "ENG"
+    },
+    {
+      "article": "Didi (footballer, born 1928)",
+      "position": "MF",
+      "country": "BR"
+    },
+    {
+      "article": "Gianni Rivera",
+      "position": "MF",
+      "country": "IT"
+    },
+    {
+      "article": "Johan Neeskens",
+      "position": "MF",
+      "country": "NL"
+    },
+    {
+      "article": "Sócrates",
+      "position": "MF",
+      "country": "BR"
+    },
+    {
+      "article": "Zico (footballer)",
+      "position": "MF",
+      "country": "BR"
+    },
+    {
+      "article": "Michel Platini",
+      "position": "MF",
+      "country": "FR"
+    },
+    {
+      "article": "Lothar Matthäus",
+      "position": "MF",
+      "country": "DE"
+    },
+    {
+      "article": "Frank Rijkaard",
+      "position": "MF",
+      "country": "NL"
+    },
+    {
+      "article": "Michael Laudrup",
+      "position": "MF",
+      "country": "DK"
+    },
+    {
+      "article": "Gheorghe Hagi",
+      "position": "MF",
+      "country": "RO"
+    },
+    {
+      "article": "Zinedine Zidane",
+      "position": "MF",
+      "country": "FR"
+    },
+    {
+      "article": "Luís Figo",
+      "position": "MF",
+      "country": "PT"
+    },
+    {
+      "article": "Pavel Nedvěd",
+      "position": "MF",
+      "country": "CZ"
+    },
+    {
+      "article": "Rivaldo",
+      "position": "MF",
+      "country": "BR"
+    },
+    {
+      "article": "Ronaldinho",
+      "position": "MF",
+      "country": "BR"
+    },
+    {
+      "article": "Kaká",
+      "position": "MF",
+      "country": "BR"
+    },
+    {
+      "article": "Andrea Pirlo",
+      "position": "MF",
+      "country": "IT"
+    },
+    {
+      "article": "Xavi (footballer, born 1980)",
+      "position": "MF",
+      "country": "ES"
+    },
+    {
+      "article": "Andrés Iniesta",
+      "position": "MF",
+      "country": "ES"
+    },
+    {
+      "article": "Steven Gerrard",
+      "position": "MF",
+      "country": "ENG"
+    },
+    {
+      "article": "Frank Lampard",
+      "position": "MF",
+      "country": "ENG"
+    },
+    {
+      "article": "Patrick Vieira",
+      "position": "MF",
+      "country": "FR"
+    },
+    {
+      "article": "Clarence Seedorf",
+      "position": "MF",
+      "country": "NL"
+    },
+    {
+      "article": "Luka Modrić",
+      "position": "MF",
+      "country": "HR"
+    },
+    {
+      "article": "Toni Kroos",
+      "position": "MF",
+      "country": "DE"
+    },
+    {
+      "article": "Sergio Busquets",
+      "position": "MF",
+      "country": "ES"
+    },
+    {
+      "article": "Kevin De Bruyne",
+      "position": "MF",
+      "country": "BE"
+    },
+    {
+      "article": "N'Golo Kanté",
+      "position": "MF",
+      "country": "FR"
+    },
+    {
+      "article": "Rodri",
+      "position": "MF",
+      "country": "ES"
+    },
+    {
+      "article": "Pelé",
+      "position": "FW",
+      "country": "BR"
+    },
+    {
+      "article": "Garrincha",
+      "position": "FW",
+      "country": "BR"
+    },
+    {
+      "article": "Alfredo Di Stéfano",
+      "position": "FW",
+      "country": "AR"
+    },
+    {
+      "article": "Ferenc Puskás",
+      "position": "FW",
+      "country": "HU"
+    },
+    {
+      "article": "Eusébio",
+      "position": "FW",
+      "country": "PT"
+    },
+    {
+      "article": "George Best",
+      "position": "FW",
+      "country": "NIR"
+    },
+    {
+      "article": "Gerd Müller",
+      "position": "FW",
+      "country": "DE"
+    },
+    {
+      "article": "Johan Cruyff",
+      "position": "FW",
+      "country": "NL"
+    },
+    {
+      "article": "Jairzinho",
+      "position": "FW",
+      "country": "BR"
+    },
+    {
+      "article": "Kenny Dalglish",
+      "position": "FW",
+      "country": "SCO"
+    },
+    {
+      "article": "Karl-Heinz Rummenigge",
+      "position": "FW",
+      "country": "DE"
+    },
+    {
+      "article": "Mario Kempes",
+      "position": "FW",
+      "country": "AR"
+    },
+    {
+      "article": "Diego Maradona",
+      "position": "FW",
+      "country": "AR"
+    },
+    {
+      "article": "Paolo Rossi",
+      "position": "FW",
+      "country": "IT"
+    },
+    {
+      "article": "Marco van Basten",
+      "position": "FW",
+      "country": "NL"
+    },
+    {
+      "article": "Ruud Gullit",
+      "position": "FW",
+      "country": "NL"
+    },
+    {
+      "article": "Hristo Stoichkov",
+      "position": "FW",
+      "country": "BG"
+    },
+    {
+      "article": "Roberto Baggio",
+      "position": "FW",
+      "country": "IT"
+    },
+    {
+      "article": "Romário",
+      "position": "FW",
+      "country": "BR"
+    },
+    {
+      "article": "George Weah",
+      "position": "FW",
+      "country": "LR"
+    },
+    {
+      "article": "Eric Cantona",
+      "position": "FW",
+      "country": "FR"
+    },
+    {
+      "article": "Ronaldo (Brazilian footballer)",
+      "position": "FW",
+      "country": "BR"
+    },
+    {
+      "article": "Dennis Bergkamp",
+      "position": "FW",
+      "country": "NL"
+    },
+    {
+      "article": "Gabriel Batistuta",
+      "position": "FW",
+      "country": "AR"
+    },
+    {
+      "article": "Raúl González",
+      "position": "FW",
+      "country": "ES"
+    },
+    {
+      "article": "Alessandro Del Piero",
+      "position": "FW",
+      "country": "IT"
+    },
+    {
+      "article": "Francesco Totti",
+      "position": "FW",
+      "country": "IT"
+    },
+    {
+      "article": "Thierry Henry",
+      "position": "FW",
+      "country": "FR"
+    },
+    {
+      "article": "Andriy Shevchenko",
+      "position": "FW",
+      "country": "UA"
+    },
+    {
+      "article": "Samuel Eto'o",
+      "position": "FW",
+      "country": "CM"
+    },
+    {
+      "article": "Didier Drogba",
+      "position": "FW",
+      "country": "CI"
+    },
+    {
+      "article": "Zlatan Ibrahimović",
+      "position": "FW",
+      "country": "SE"
+    },
+    {
+      "article": "Harry Kane",
+      "position": "FW",
+      "country": "ENG"
+    },
+    {
+      "article": "Lionel Messi",
+      "position": "FW",
+      "country": "AR"
+    },
+    {
+      "article": "Cristiano Ronaldo",
+      "position": "FW",
+      "country": "PT"
+    },
+    {
+      "article": "Neymar",
+      "position": "FW",
+      "country": "BR"
+    },
+    {
+      "article": "Luis Suárez (Uruguayan footballer)",
+      "position": "FW",
+      "country": "UY"
+    },
+    {
+      "article": "Robert Lewandowski",
+      "position": "FW",
+      "country": "PL"
+    },
+    {
+      "article": "Karim Benzema",
+      "position": "FW",
+      "country": "FR"
+    },
+    {
+      "article": "Mohamed Salah",
+      "position": "FW",
+      "country": "EG"
+    },
+    {
+      "article": "Kylian Mbappé",
+      "position": "FW",
+      "country": "FR"
+    }
+  ]
+}

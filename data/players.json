@@ -1,0 +1,7246 @@
+{
+  "countries": {
+    "SU": {
+      "en": "Soviet Union",
+      "he": "ברית המועצות"
+    },
+    "ENG": {
+      "en": "England",
+      "he": "אנגליה"
+    },
+    "IT": {
+      "en": "Italy",
+      "he": "איטליה"
+    },
+    "DE": {
+      "en": "Germany",
+      "he": "גרמניה"
+    },
+    "DK": {
+      "en": "Denmark",
+      "he": "דנמרק"
+    },
+    "ES": {
+      "en": "Spain",
+      "he": "ספרד"
+    },
+    "BR": {
+      "en": "Brazil",
+      "he": "ברזיל"
+    },
+    "AR": {
+      "en": "Argentina",
+      "he": "ארגנטינה"
+    },
+    "NL": {
+      "en": "Netherlands",
+      "he": "הולנד"
+    },
+    "FR": {
+      "en": "France",
+      "he": "צרפת"
+    },
+    "RO": {
+      "en": "Romania",
+      "he": "רומניה"
+    },
+    "PT": {
+      "en": "Portugal",
+      "he": "פורטוגל"
+    },
+    "CZ": {
+      "en": "Czech Republic",
+      "he": "צ'כיה"
+    },
+    "HR": {
+      "en": "Croatia",
+      "he": "קרואטיה"
+    },
+    "BE": {
+      "en": "Belgium",
+      "he": "בלגיה"
+    },
+    "HU": {
+      "en": "Hungary",
+      "he": "הונגריה"
+    },
+    "NIR": {
+      "en": "Northern Ireland",
+      "he": "צפון אירלנד"
+    },
+    "SCO": {
+      "en": "Scotland",
+      "he": "סקוטלנד"
+    },
+    "BG": {
+      "en": "Bulgaria",
+      "he": "בולגריה"
+    },
+    "LR": {
+      "en": "Liberia",
+      "he": "ליבריה"
+    },
+    "UA": {
+      "en": "Ukraine",
+      "he": "אוקראינה"
+    },
+    "CM": {
+      "en": "Cameroon",
+      "he": "קמרון"
+    },
+    "CI": {
+      "en": "Ivory Coast",
+      "he": "חוף השנהב"
+    },
+    "SE": {
+      "en": "Sweden",
+      "he": "שוודיה"
+    },
+    "UY": {
+      "en": "Uruguay",
+      "he": "אורוגוואי"
+    },
+    "PL": {
+      "en": "Poland",
+      "he": "פולין"
+    },
+    "EG": {
+      "en": "Egypt",
+      "he": "מצרים"
+    }
+  },
+  "teams": {
+    "Q101859": {
+      "en": "VfL Wolfsburg",
+      "he": "וולפסבורג",
+      "national": false
+    },
+    "Q101959": {
+      "en": "Borussia Mönchengladbach",
+      "he": "בורוסיה מנשנגלדבך",
+      "national": false
+    },
+    "Q1022941": {
+      "en": "Club Atlético Talleres de Remedios de Escalada",
+      "he": "טאז'רס (רמדיוס אסקלדה)",
+      "national": false
+    },
+    "Q1023202": {
+      "en": "Sporting de Lourenço Marques",
+      "he": "ספורטינג לורנסו מרקש",
+      "national": false
+    },
+    "Q1023235": {
+      "en": "Tiburones Rojos de Veracruz",
+      "he": "וראקרוס",
+      "national": false
+    },
+    "Q10308": {
+      "en": "Real Zaragoza",
+      "he": "ריאל סרגוסה",
+      "national": false
+    },
+    "Q10329": {
+      "en": "Sevilla FC",
+      "he": "סביליה",
+      "national": false
+    },
+    "Q10333": {
+      "en": "Valencia CF",
+      "he": "ולנסיה",
+      "national": false
+    },
+    "Q104761": {
+      "en": "Bayer 04 Leverkusen",
+      "he": "באייר לברקוזן",
+      "national": false
+    },
+    "Q1051203": {
+      "en": "Qatar SC",
+      "he": "מועדון ספורט קטר",
+      "national": false
+    },
+    "Q105853": {
+      "en": "Karlsruher SC",
+      "he": "קרלסרוהה",
+      "national": false
+    },
+    "Q1095113": {
+      "en": "San Jose Earthquakes",
+      "he": "סן חוזה ארת'קווייקס",
+      "national": false
+    },
+    "Q111516": {
+      "en": "Phoenix Rising FC",
+      "he": "פיניקס רייזינג",
+      "national": false
+    },
+    "Q1120838": {
+      "en": "Como 1907",
+      "he": "קומו",
+      "national": false
+    },
+    "Q1128631": {
+      "en": "Leeds United F.C.",
+      "he": "לידס יונייטד",
+      "national": false
+    },
+    "Q1130849": {
+      "en": "Liverpool F.C.",
+      "he": "ליברפול",
+      "national": false
+    },
+    "Q1132418": {
+      "en": "FC Martigues",
+      "he": "מרטיג",
+      "national": false
+    },
+    "Q1133701": {
+      "en": "Boston Minutemen",
+      "he": "בוסטון מיניטמן",
+      "national": false
+    },
+    "Q1134121": {
+      "en": "Cleveland Stokers",
+      "he": "קליבלנד סטוקרס",
+      "national": false
+    },
+    "Q1156317": {
+      "en": "Los Angeles Aztecs",
+      "he": "לוס אנג'לס אצטקס",
+      "national": false
+    },
+    "Q1190526": {
+      "en": "Washington Diplomats",
+      "he": "וושינגטון דיפלומטס",
+      "national": false
+    },
+    "Q1191998": {
+      "en": "Emirates Club",
+      "he": "אמירטס",
+      "national": false
+    },
+    "Q11938": {
+      "en": "PSV Eindhoven",
+      "he": "פ.ס.וו. איינדהובן",
+      "national": false
+    },
+    "Q11963": {
+      "en": "Hércules CF",
+      "he": "הרקולס אליקנטה",
+      "national": false
+    },
+    "Q12297": {
+      "en": "Villarreal CF",
+      "he": "ויאריאל",
+      "national": false
+    },
+    "Q12313977": {
+      "en": "Gladsaxe-Hero",
+      "he": "גלדסקסה-הרו",
+      "national": false
+    },
+    "Q123344580": {
+      "en": "Bong Range United",
+      "he": "בונג ריינג' יונייטד",
+      "national": false
+    },
+    "Q127921": {
+      "en": "C.D. Jorge Wilstermann",
+      "he": "חורחה וילסטרמן",
+      "national": false
+    },
+    "Q128446": {
+      "en": "FC Porto",
+      "he": "פורטו",
+      "national": false
+    },
+    "Q131499": {
+      "en": "S.L. Benfica",
+      "he": "בנפיקה ליסבון",
+      "national": false
+    },
+    "Q131785": {
+      "en": "Denmark",
+      "he": "נבחרת דנמרק",
+      "national": true
+    },
+    "Q1324370": {
+      "en": "Tonnerre Yaoundé",
+      "he": "טונר יאונדה",
+      "national": false
+    },
+    "Q132885": {
+      "en": "Olympique de Marseille",
+      "he": "אולימפיק מרסיי",
+      "national": false
+    },
+    "Q13361030": {
+      "en": "New York City FC",
+      "he": "ניו יורק סיטי",
+      "national": false
+    },
+    "Q13404889": {
+      "en": "Toronto Blizzard",
+      "he": "טורונטו בליזארד",
+      "national": false
+    },
+    "Q134241": {
+      "en": "Feyenoord Rotterdam",
+      "he": "פיינורד",
+      "national": false
+    },
+    "Q134479": {
+      "en": "Croatia",
+      "he": "נבחרת קרואטיה",
+      "national": true
+    },
+    "Q134916": {
+      "en": "Uruguay",
+      "he": "נבחרת אורוגוואי",
+      "national": true
+    },
+    "Q1349814": {
+      "en": "S.C. Ravenna Sport",
+      "he": "ראוונה",
+      "national": false
+    },
+    "Q1359341": {
+      "en": "Kjøbenhavns Boldklub",
+      "he": "קופנהגן בולקלוב",
+      "national": false
+    },
+    "Q136433": {
+      "en": "PFC CSKA Sofia",
+      "he": "צסק\"א סופיה",
+      "national": false
+    },
+    "Q1421829": {
+      "en": "Instituto Atlético Central Córdoba",
+      "he": "אינסטיטוטו דה קורדובה",
+      "national": false
+    },
+    "Q1422": {
+      "en": "Juventus FC",
+      "he": "יובנטוס",
+      "national": false
+    },
+    "Q1422177": {
+      "en": "Paulista Futebol Clube",
+      "he": "פאוליסטה",
+      "national": false
+    },
+    "Q1457": {
+      "en": "U.C. Sampdoria",
+      "he": "סמפדוריה",
+      "national": false
+    },
+    "Q1458264": {
+      "en": "Portuguesa FC",
+      "he": "פורטוגסה (ונצואלה)",
+      "national": false
+    },
+    "Q15214308": {
+      "en": "Orlando City SC",
+      "he": "אורלנדו סיטי",
+      "national": false
+    },
+    "Q1543": {
+      "en": "AC Milan",
+      "he": "מילאן",
+      "national": false
+    },
+    "Q15789": {
+      "en": "FC Bayern Munich",
+      "he": "באיירן מינכן",
+      "national": false
+    },
+    "Q1581586": {
+      "en": "Madureira Esporte Clube",
+      "he": "מועדון ספורט מדוריירה",
+      "national": false
+    },
+    "Q160826": {
+      "en": "Sweden",
+      "he": "נבחרת שוודיה",
+      "national": true
+    },
+    "Q1630850": {
+      "en": "Pelita Jaya",
+      "he": "פליטה ג'איה",
+      "national": false
+    },
+    "Q16344": {
+      "en": "A.C. Perugia Calcio",
+      "he": "פרוג'ה",
+      "national": false
+    },
+    "Q16348": {
+      "en": "US Alessandria Calcio 1912",
+      "he": "אלסנדריה",
+      "national": false
+    },
+    "Q166196": {
+      "en": "Poland",
+      "he": "נבחרת פולין",
+      "national": true
+    },
+    "Q166776": {
+      "en": "Belgium",
+      "he": "נבחרת בלגיה",
+      "national": true
+    },
+    "Q167615": {
+      "en": "CF Montréal",
+      "he": "מונטריאול",
+      "national": false
+    },
+    "Q16838244": {
+      "en": "Odisha FC",
+      "he": "אודישה",
+      "national": false
+    },
+    "Q168397": {
+      "en": "Romania",
+      "he": "נבחרת רומניה",
+      "national": true
+    },
+    "Q16844931": {
+      "en": "Inter Miami CF",
+      "he": "אינטר מיאמי",
+      "national": false
+    },
+    "Q16932": {
+      "en": "Kashima Antlers",
+      "he": "קאשימה אנטלרס",
+      "national": false
+    },
+    "Q170403": {
+      "en": "Ukraine",
+      "he": "נבחרת אוקראינה",
+      "national": true
+    },
+    "Q170561": {
+      "en": "Hungary",
+      "he": "נבחרת הונגריה",
+      "national": true
+    },
+    "Q170703": {
+      "en": "Boca Juniors",
+      "he": "בוקה ג'וניורס",
+      "national": false
+    },
+    "Q17228": {
+      "en": "Catalonia",
+      "he": "נבחרת קטלוניה",
+      "national": true
+    },
+    "Q172476": {
+      "en": "FC Girondins de Bordeaux",
+      "he": "ז'ירונדן דה בורדו",
+      "national": false
+    },
+    "Q172803": {
+      "en": "GNK Dinamo Zagreb",
+      "he": "דינמו זאגרב",
+      "national": false
+    },
+    "Q17479": {
+      "en": "Flamengo",
+      "he": "פלמנגו",
+      "national": false
+    },
+    "Q17497": {
+      "en": "Dynamo Moscow",
+      "he": "דינמו מוסקבה",
+      "national": false
+    },
+    "Q175145": {
+      "en": "Ivory Coast",
+      "he": "נבחרת חוף השנהב",
+      "national": true
+    },
+    "Q175309": {
+      "en": "Cameroon",
+      "he": "נבחרת קמרון",
+      "national": true
+    },
+    "Q17594408": {
+      "en": "Chennaiyin FC",
+      "he": "צ'נאיין",
+      "national": false
+    },
+    "Q176383": {
+      "en": "California Surf",
+      "he": "קליפורניה סרף",
+      "national": false
+    },
+    "Q179075": {
+      "en": "FC Dynamo Kyiv",
+      "he": "דינמו קייב",
+      "national": false
+    },
+    "Q179658": {
+      "en": "FCSB",
+      "he": "סטיאווה בוקרשט",
+      "national": false
+    },
+    "Q180305": {
+      "en": "AS Monaco FC",
+      "he": "מונקו",
+      "national": false
+    },
+    "Q180845": {
+      "en": "Bulgaria",
+      "he": "נבחרת בולגריה",
+      "national": true
+    },
+    "Q182876": {
+      "en": "AJ Auxerre",
+      "he": "אוסר",
+      "national": false
+    },
+    "Q18318": {
+      "en": "Garforth Town A.F.C.",
+      "he": "גרפורת' טאון",
+      "national": false
+    },
+    "Q18524": {
+      "en": "Nuneaton Town F.C.",
+      "he": "נאניטון",
+      "national": false
+    },
+    "Q18526": {
+      "en": "Stockport County F.C.",
+      "he": "סטוקפורט קאונטי",
+      "national": false
+    },
+    "Q18656": {
+      "en": "Manchester United F.C.",
+      "he": "מנצ'סטר יונייטד",
+      "national": false
+    },
+    "Q18659": {
+      "en": "Swansea City A.F.C.",
+      "he": "סוונסי סיטי",
+      "national": false
+    },
+    "Q18691": {
+      "en": "Rawmarsh Welfare F.C.",
+      "he": "רומארש ולפייר",
+      "national": false
+    },
+    "Q18708": {
+      "en": "Fulham F.C.",
+      "he": "פולהאם",
+      "national": false
+    },
+    "Q18711": {
+      "en": "Aston Villa F.C.",
+      "he": "אסטון וילה",
+      "national": false
+    },
+    "Q18721": {
+      "en": "Norwich City F.C.",
+      "he": "נוריץ' סיטי",
+      "national": false
+    },
+    "Q18732": {
+      "en": "Southampton F.C.",
+      "he": "סאות'המפטון",
+      "national": false
+    },
+    "Q18736": {
+      "en": "Stoke City F.C.",
+      "he": "סטוק סיטי",
+      "national": false
+    },
+    "Q18741": {
+      "en": "Tottenham Hotspur F.C.",
+      "he": "טוטנהאם הוטספר",
+      "national": false
+    },
+    "Q18747": {
+      "en": "West Ham United F.C.",
+      "he": "וסטהאם יונייטד",
+      "national": false
+    },
+    "Q188277": {
+      "en": "Cruzeiro E.C.",
+      "he": "קרוזיירו",
+      "national": false
+    },
+    "Q1886": {
+      "en": "Atalanta BC",
+      "he": "אטלנטה",
+      "national": false
+    },
+    "Q189275": {
+      "en": "Soviet Union",
+      "he": "נבחרת ברית המועצות",
+      "national": true
+    },
+    "Q1893": {
+      "en": "Bologna F.C. 1909",
+      "he": "בולוניה 1909",
+      "national": false
+    },
+    "Q189671": {
+      "en": "FC Basel",
+      "he": "פ.צ. בזל",
+      "national": false
+    },
+    "Q190978": {
+      "en": "Northern Ireland",
+      "he": "נבחרת צפון אירלנד",
+      "national": true
+    },
+    "Q192071": {
+      "en": "FC Nantes",
+      "he": "נאנט",
+      "national": false
+    },
+    "Q192597": {
+      "en": "Hibernian F.C.",
+      "he": "היברניאן",
+      "national": false
+    },
+    "Q192641": {
+      "en": "Trabzonspor",
+      "he": "טרבזונספור",
+      "national": false
+    },
+    "Q193377": {
+      "en": "Stade Malherbe Caen",
+      "he": "קן",
+      "national": false
+    },
+    "Q193481": {
+      "en": "AC Sparta Prague",
+      "he": "ספרטה פראג",
+      "national": false
+    },
+    "Q19353": {
+      "en": "FC Anzhi Makhachkala",
+      "he": "אנז'י מחצ'קלה",
+      "national": false
+    },
+    "Q19481": {
+      "en": "Leicester City F.C.",
+      "he": "לסטר סיטי",
+      "national": false
+    },
+    "Q19487": {
+      "en": "Millwall F.C.",
+      "he": "מילוול",
+      "national": false
+    },
+    "Q19513": {
+      "en": "Montpellier Hérault Sport Club",
+      "he": "מונפלייה",
+      "national": false
+    },
+    "Q19521": {
+      "en": "AS Saint-Étienne",
+      "he": "סנט אטיין",
+      "national": false
+    },
+    "Q19523": {
+      "en": "A.S. Nancy-Lorraine",
+      "he": "נאנסי",
+      "national": false
+    },
+    "Q19568": {
+      "en": "AFC Bournemouth",
+      "he": "בורנמות'",
+      "national": false
+    },
+    "Q19593": {
+      "en": "Celtic F.C.",
+      "he": "סלטיק",
+      "national": false
+    },
+    "Q19595": {
+      "en": "Leyton Orient F.C.",
+      "he": "לייטון אוריינט",
+      "national": false
+    },
+    "Q19612": {
+      "en": "Preston North End F.C.",
+      "he": "פרסטון נורת' אנד",
+      "national": false
+    },
+    "Q19628": {
+      "en": "Olympiacos F.C.",
+      "he": "אולימפיאקוס",
+      "national": false
+    },
+    "Q201584": {
+      "en": "AEK Athens F.C.",
+      "he": "א.א.ק. אתונה",
+      "national": false
+    },
+    "Q2018179": {
+      "en": "Olaria Atlético Clube",
+      "he": "אולאריה",
+      "national": false
+    },
+    "Q2039916": {
+      "en": "RCH",
+      "he": "ר.צ.ה.",
+      "national": false
+    },
+    "Q204220": {
+      "en": "Red Bull New York",
+      "he": "ניו יורק רד בולס",
+      "national": false
+    },
+    "Q204357": {
+      "en": "LA Galaxy",
+      "he": "לוס אנג'לס גלאקסי",
+      "national": false
+    },
+    "Q204675": {
+      "en": "Associação Portuguesa de Desportos",
+      "he": "פורטוגזה דה דספורטוס",
+      "national": false
+    },
+    "Q204881": {
+      "en": "Malmö FF",
+      "he": "מאלמה",
+      "national": false
+    },
+    "Q2049635": {
+      "en": "Hong Kong Rangers",
+      "he": "הונג קונג ריינג'רס",
+      "national": false
+    },
+    "Q2052": {
+      "en": "ACF Fiorentina",
+      "he": "פיורנטינה",
+      "national": false
+    },
+    "Q2073915": {
+      "en": "Al Mokawloon Al Arab SC",
+      "he": "אל-מוקאוולון",
+      "national": false
+    },
+    "Q210864": {
+      "en": "Le Mans F.C.",
+      "he": "לה מאן",
+      "national": false
+    },
+    "Q211906": {
+      "en": "Brøndby IF",
+      "he": "ברונדבי",
+      "national": false
+    },
+    "Q212564": {
+      "en": "Colombia",
+      "he": "נבחרת קולומביה",
+      "national": true
+    },
+    "Q216032": {
+      "en": "K.R.C. Genk",
+      "he": "ראסינג גנק",
+      "national": false
+    },
+    "Q2164267": {
+      "en": "Sea Bee",
+      "he": "סי בי",
+      "national": false
+    },
+    "Q217977": {
+      "en": "Znicz Pruszków",
+      "he": "זניץ' פרושקוב",
+      "national": false
+    },
+    "Q219235": {
+      "en": "Servette FC",
+      "he": "סרבט ז'נבה",
+      "national": false
+    },
+    "Q220621": {
+      "en": "Argentinos Juniors",
+      "he": "ארחנטינוס ג'וניורס",
+      "national": false
+    },
+    "Q221695": {
+      "en": "Grêmio FBPA",
+      "he": "גרמיו",
+      "national": false
+    },
+    "Q221882": {
+      "en": "Newell's Old Boys",
+      "he": "ניואל'ס אולד בויס",
+      "national": false
+    },
+    "Q2254157": {
+      "en": "Cork Celtic F.C.",
+      "he": "קורק סלטיק",
+      "national": false
+    },
+    "Q2329137": {
+      "en": "União São João E.C.",
+      "he": "אוניאו סאו ז'ואו",
+      "national": false
+    },
+    "Q2332493": {
+      "en": "Botafogo Futebol Clube",
+      "he": "בוטפוגו (סאו פאולו)",
+      "national": false
+    },
+    "Q2340450": {
+      "en": "FC Hebros",
+      "he": "הברוס",
+      "national": false
+    },
+    "Q2341011": {
+      "en": "Associação Atlética Portuguesa",
+      "he": "פורטוגזה סנטיסטה",
+      "national": false
+    },
+    "Q238593": {
+      "en": "D.C. United",
+      "he": "די. סי. יונייטד",
+      "national": false
+    },
+    "Q2387441": {
+      "en": "Americano Futebol Clube",
+      "he": "אמריקנו",
+      "national": false
+    },
+    "Q2419887": {
+      "en": "Mogi Mirim Esporte Clube",
+      "he": "מוז'י מירים",
+      "national": false
+    },
+    "Q24711": {
+      "en": "FC Groningen",
+      "he": "חרונינגן",
+      "national": false
+    },
+    "Q247731": {
+      "en": "Kaizer Chiefs F.C.",
+      "he": "קייזר צ'יפס",
+      "national": false
+    },
+    "Q2574668": {
+      "en": "Mighty Barrolle",
+      "he": "מייטי בארול",
+      "national": false
+    },
+    "Q2609": {
+      "en": "SS Lazio",
+      "he": "לאציו",
+      "national": false
+    },
+    "Q2627402": {
+      "en": "Esporte Clube Noroeste",
+      "he": "נורואסטה",
+      "national": false
+    },
+    "Q2641": {
+      "en": "SSC Napoli",
+      "he": "נאפולי",
+      "national": false
+    },
+    "Q267245": {
+      "en": "Portugal",
+      "he": "נבחרת פורטוגל",
+      "national": true
+    },
+    "Q2693": {
+      "en": "Parma Calcio 1913",
+      "he": "פארמה",
+      "national": false
+    },
+    "Q270995": {
+      "en": "Clube Atlético Mineiro",
+      "he": "אתלטיקו מיניירו",
+      "national": false
+    },
+    "Q2739": {
+      "en": "AS Roma",
+      "he": "רומא",
+      "national": false
+    },
+    "Q275612": {
+      "en": "Kispest-Honvéd FC",
+      "he": "בודפשט הונבד",
+      "national": false
+    },
+    "Q2757426": {
+      "en": "FK Dukla Prague",
+      "he": "דוקלה פראג",
+      "national": false
+    },
+    "Q2760357": {
+      "en": "Club 9 de Octubre",
+      "he": "9 דה אוקטוברה",
+      "national": false
+    },
+    "Q2798": {
+      "en": "Udinese Calcio",
+      "he": "אודינזה",
+      "national": false
+    },
+    "Q28089": {
+      "en": "Egypt",
+      "he": "נבחרת מצרים",
+      "national": true
+    },
+    "Q283545": {
+      "en": "Al Sadd Sports Club",
+      "he": "אל-סד ספורט קלאב",
+      "national": false
+    },
+    "Q2835820": {
+      "en": "Hellenic F.C.",
+      "he": "הלניק",
+      "national": false
+    },
+    "Q283760": {
+      "en": "Al-Arabi SC",
+      "he": "אל-ערבי",
+      "national": false
+    },
+    "Q290940": {
+      "en": "Associação Desportiva São Caetano",
+      "he": "סאו קייטנו",
+      "national": false
+    },
+    "Q2927344": {
+      "en": "Invincible Eleven",
+      "he": "אינווינסיבל אילבן",
+      "national": false
+    },
+    "Q298267": {
+      "en": "AS Cannes",
+      "he": "קאן",
+      "national": false
+    },
+    "Q308683": {
+      "en": "Chicago Fire FC",
+      "he": "שיקגו פייר",
+      "national": false
+    },
+    "Q309400": {
+      "en": "US Boulogne",
+      "he": "בולון",
+      "national": false
+    },
+    "Q309480": {
+      "en": "Al Ittihad FC",
+      "he": "אל-איתיחאד",
+      "national": false
+    },
+    "Q318307": {
+      "en": "Club Atlético Rosario Central",
+      "he": "רוסאריו סנטראל",
+      "national": false
+    },
+    "Q32494": {
+      "en": "Schalke 04",
+      "he": "שאלקה 04",
+      "national": false
+    },
+    "Q327172": {
+      "en": "Club Atlético Huracán",
+      "he": "הוראקן",
+      "national": false
+    },
+    "Q330143": {
+      "en": "Sydney FC",
+      "he": "סידני",
+      "national": false
+    },
+    "Q332524": {
+      "en": "Junior de Barranquilla",
+      "he": "ג'וניור ברנקייה",
+      "national": false
+    },
+    "Q3334769": {
+      "en": "Nacional Fast Clube",
+      "he": "פאסט קלוב",
+      "national": false
+    },
+    "Q34044": {
+      "en": "Scotland",
+      "he": "נבחרת סקוטלנד",
+      "national": true
+    },
+    "Q3526066": {
+      "en": "San Antonio Thunder",
+      "he": "סן אנטוניו ת'אנדר",
+      "national": false
+    },
+    "Q354059": {
+      "en": "Adelaide United Football Club",
+      "he": "מועדון הכדורגל של אדלייד",
+      "national": false
+    },
+    "Q35933": {
+      "en": "S.C. Corinthians Paulista",
+      "he": "קורינתיאנס",
+      "national": false
+    },
+    "Q368104": {
+      "en": "SSC Farul Constanța",
+      "he": "פארול קונסטנצה",
+      "national": false
+    },
+    "Q38568": {
+      "en": "São Paulo FC",
+      "he": "סאו פאולו",
+      "national": false
+    },
+    "Q387301": {
+      "en": "Liberia",
+      "he": "נבחרת ליבריה",
+      "national": true
+    },
+    "Q391984": {
+      "en": "Millonarios",
+      "he": "מיונאריוס",
+      "national": false
+    },
+    "Q394452": {
+      "en": "St Patrick's Athletic F.C.",
+      "he": "סנט פטריק אתלטיק",
+      "national": false
+    },
+    "Q394466": {
+      "en": "Waterford United F.C.",
+      "he": "ווטרפורד יונייטד",
+      "national": false
+    },
+    "Q399282": {
+      "en": "HŠK Zrinjski Mostar",
+      "he": "זרינסקי מוסטאר",
+      "national": false
+    },
+    "Q3997037": {
+      "en": "Tobermore United F.C.",
+      "he": "טוברמור יונייטד",
+      "national": false
+    },
+    "Q41420": {
+      "en": "Borussia Dortmund",
+      "he": "בורוסיה דורטמונד",
+      "national": false
+    },
+    "Q4160534": {
+      "en": "Jewish Guild",
+      "he": "ג'ואיש גילד",
+      "national": false
+    },
+    "Q42267": {
+      "en": "Spain",
+      "he": "נבחרת ספרד",
+      "national": true
+    },
+    "Q4245563": {
+      "en": "Queensland Lions FC",
+      "he": "קווינסלנד ליונס",
+      "national": false
+    },
+    "Q424943": {
+      "en": "Al-Ahli Dubai",
+      "he": "שבאב אל אהלי",
+      "national": false
+    },
+    "Q427491": {
+      "en": "SKN St. Pölten",
+      "he": "סנקט פלטן",
+      "national": false
+    },
+    "Q428211": {
+      "en": "Al-Gharafa SC",
+      "he": "אל-גארפה",
+      "national": false
+    },
+    "Q429630": {
+      "en": "Al Jazira Club",
+      "he": "אל ג'זירה קלאב",
+      "national": false
+    },
+    "Q430993": {
+      "en": "Mantova 1911",
+      "he": "מנטובה",
+      "national": false
+    },
+    "Q431679": {
+      "en": "C.C.D. Arturo Fernández Vial",
+      "he": "פרננדס ויאל",
+      "national": false
+    },
+    "Q43310": {
+      "en": "Germany",
+      "he": "נבחרת גרמניה",
+      "national": true
+    },
+    "Q43710": {
+      "en": "Antalyaspor",
+      "he": "אנטליהספור",
+      "national": false
+    },
+    "Q4475719": {
+      "en": "U.F.C.I. Tomar",
+      "he": "אוניאו דה טומאר",
+      "national": false
+    },
+    "Q4512": {
+      "en": "VfB Stuttgart",
+      "he": "שטוטגרט",
+      "national": false
+    },
+    "Q459148": {
+      "en": "En Avant de Guingamp",
+      "he": "גנגאן",
+      "national": false
+    },
+    "Q463147": {
+      "en": "America Football Club",
+      "he": "אמריקה",
+      "national": false
+    },
+    "Q47050": {
+      "en": "Netherlands",
+      "he": "נבחרת הולנד",
+      "national": true
+    },
+    "Q47762": {
+      "en": "England",
+      "he": "נבחרת אנגליה",
+      "national": true
+    },
+    "Q47774": {
+      "en": "France",
+      "he": "נבחרת צרפת",
+      "national": true
+    },
+    "Q482764": {
+      "en": "Al-Nassr",
+      "he": "א-נאסר",
+      "national": false
+    },
+    "Q483020": {
+      "en": "Paris Saint-Germain FC",
+      "he": "פריז סן-ז'רמן",
+      "national": false
+    },
+    "Q483868": {
+      "en": "Czechia",
+      "he": "נבחרת צ'כיה",
+      "national": true
+    },
+    "Q48935": {
+      "en": "Chesterfield F.C.",
+      "he": "צ'סטרפילד",
+      "national": false
+    },
+    "Q495299": {
+      "en": "Galatasaray S.K.",
+      "he": "גלאטסראיי",
+      "national": false
+    },
+    "Q499616": {
+      "en": "Club Nacional de Football",
+      "he": "נסיונל",
+      "national": false
+    },
+    "Q5014111": {
+      "en": "CR Vasco da Gama",
+      "he": "ואסקו דה גאמה",
+      "national": false
+    },
+    "Q50602": {
+      "en": "Manchester City F.C.",
+      "he": "מנצ'סטר סיטי",
+      "national": false
+    },
+    "Q508440": {
+      "en": "Santa Cruz Futebol Clube",
+      "he": "סנטה קרוז",
+      "national": false
+    },
+    "Q5136478": {
+      "en": "Clube Atlético Lençoense/Bariri",
+      "he": "לנסואנסה",
+      "national": false
+    },
+    "Q513840": {
+      "en": "Konyaspor",
+      "he": "קוניאספור",
+      "national": false
+    },
+    "Q51974": {
+      "en": "Hamburger SV",
+      "he": "המבורג",
+      "national": false
+    },
+    "Q51976": {
+      "en": "SV Werder Bremen",
+      "he": "ורדר ברמן",
+      "national": false
+    },
+    "Q519966": {
+      "en": "Club Atlético Sarmiento",
+      "he": "סרמיינטו",
+      "national": false
+    },
+    "Q52942": {
+      "en": "Lech Poznań",
+      "he": "לך פוזנן",
+      "national": false
+    },
+    "Q530463": {
+      "en": "Zug 94",
+      "he": "צוג 94",
+      "national": false
+    },
+    "Q5315710": {
+      "en": "Dunstable Town F.C.",
+      "he": "דנסטבל טאון",
+      "national": false
+    },
+    "Q5471479": {
+      "en": "Fort Lauderdale Sun",
+      "he": "פורט לודרדייל סאן",
+      "national": false
+    },
+    "Q5794": {
+      "en": "Everton F.C.",
+      "he": "אברטון",
+      "national": false
+    },
+    "Q604581": {
+      "en": "Club Sporting Cristal",
+      "he": "ספורטינג קריסטל",
+      "national": false
+    },
+    "Q606210": {
+      "en": "Querétaro F.C.",
+      "he": "מועדון הכדורגל קרטרו",
+      "national": false
+    },
+    "Q628763": {
+      "en": "F.C. Bunyodkor",
+      "he": "בוניודקור",
+      "national": false
+    },
+    "Q631": {
+      "en": "Inter Milan",
+      "he": "אינטר מילאנו",
+      "national": false
+    },
+    "Q6364704": {
+      "en": "Kansas City Comets",
+      "he": "קנזס סיטי קומטס",
+      "national": false
+    },
+    "Q646135": {
+      "en": "New York Cosmos",
+      "he": "ניו יורק קוסמוס",
+      "national": false
+    },
+    "Q6492623": {
+      "en": "Las Vegas Quicksilvers",
+      "he": "לאס וגאס קוויקסילברס",
+      "national": false
+    },
+    "Q6502565": {
+      "en": "Fort Lauderdale Strikers",
+      "he": "פורט לודרדייל סטרייקרס",
+      "national": false
+    },
+    "Q6601875": {
+      "en": "Fenerbahçe Istanbul",
+      "he": "פנרבחצ'ה",
+      "national": false
+    },
+    "Q6651": {
+      "en": "Brescia Calcio",
+      "he": "ברשה",
+      "national": false
+    },
+    "Q676899": {
+      "en": "Italy",
+      "he": "נבחרת איטליה",
+      "national": true
+    },
+    "Q686826": {
+      "en": "First Vienna FC",
+      "he": "פירסט וינה",
+      "national": false
+    },
+    "Q688300": {
+      "en": "S.C. Beira-Mar",
+      "he": "ביירה מאר",
+      "national": false
+    },
+    "Q690272": {
+      "en": "Kremser SC",
+      "he": "קרמסר",
+      "national": false
+    },
+    "Q692646": {
+      "en": "Club Atlético Banfield",
+      "he": "באנפילד",
+      "national": false
+    },
+    "Q693297": {
+      "en": "Kabuscorp S.C.",
+      "he": "קבוסקורפ",
+      "national": false
+    },
+    "Q7009120": {
+      "en": "New Jersey Americans",
+      "he": "ניו ג'רזי אמריקנס",
+      "national": false
+    },
+    "Q704": {
+      "en": "Olympique Lyonnais",
+      "he": "אולימפיק ליון",
+      "national": false
+    },
+    "Q7156": {
+      "en": "FC Barcelona",
+      "he": "ברצלונה",
+      "national": false
+    },
+    "Q723644": {
+      "en": "NK Inter Zaprešić",
+      "he": "אינטר זפרשיץ'",
+      "national": false
+    },
+    "Q725367": {
+      "en": "Shanghai Shenhua F.C.",
+      "he": "שאנגחאי שנחווה",
+      "national": false
+    },
+    "Q730809": {
+      "en": "Nîmes Olympique",
+      "he": "נים",
+      "national": false
+    },
+    "Q73965": {
+      "en": "Al Hilal SFC",
+      "he": "אל-הילאל",
+      "national": false
+    },
+    "Q75729": {
+      "en": "Sporting CP",
+      "he": "ספורטינג ליסבון",
+      "national": false
+    },
+    "Q768253": {
+      "en": "Club de Fútbol Monterrey",
+      "he": "מונטריי",
+      "national": false
+    },
+    "Q79800": {
+      "en": "Argentina",
+      "he": "נבחרת ארגנטינה",
+      "national": true
+    },
+    "Q80955": {
+      "en": "Santos F.C.",
+      "he": "סנטוס",
+      "national": false
+    },
+    "Q80958": {
+      "en": "Botafogo F.R.",
+      "he": "בוטפוגו",
+      "national": false
+    },
+    "Q80964": {
+      "en": "Sociedade Esportiva Palmeiras",
+      "he": "פלמיירס",
+      "national": false
+    },
+    "Q80987": {
+      "en": "Fluminense F.C.",
+      "he": "פלומיננסה",
+      "national": false
+    },
+    "Q81888": {
+      "en": "AFC Ajax",
+      "he": "אייאקס",
+      "national": false
+    },
+    "Q828338": {
+      "en": "TSV 1861 Nördlingen",
+      "he": "נרדלינגן",
+      "national": false
+    },
+    "Q83459": {
+      "en": "Brazil",
+      "he": "נבחרת ברזיל",
+      "national": true
+    },
+    "Q842134": {
+      "en": "FC Sportul Studențesc București",
+      "he": "ספורטול סטודנצסק",
+      "national": false
+    },
+    "Q8428": {
+      "en": "Calcio Padova",
+      "he": "פדובה",
+      "national": false
+    },
+    "Q843097": {
+      "en": "Hvidovre IF",
+      "he": "ווידוברה אידרטספוינין",
+      "national": false
+    },
+    "Q844271": {
+      "en": "Vissel Kobe",
+      "he": "ויסל קובה",
+      "national": false
+    },
+    "Q844931": {
+      "en": "Kashiwa Reysol",
+      "he": "קשיווה רייסול",
+      "national": false
+    },
+    "Q8476": {
+      "en": "AS Reggina 1914",
+      "he": "רג'ינה קלצ'ו",
+      "national": false
+    },
+    "Q854141": {
+      "en": "HFC Haarlem",
+      "he": "הארלם",
+      "national": false
+    },
+    "Q856119": {
+      "en": "CD Leganés",
+      "he": "לגנס",
+      "national": false
+    },
+    "Q8639": {
+      "en": "Hellas Verona FC",
+      "he": "הלאס ורונה",
+      "national": false
+    },
+    "Q8643": {
+      "en": "Vicenza Calcio",
+      "he": "ויצ'נצה",
+      "national": false
+    },
+    "Q8682": {
+      "en": "Real Madrid",
+      "he": "ריאל מדריד",
+      "national": false
+    },
+    "Q8701": {
+      "en": "Atlético Madrid",
+      "he": "אתלטיקו מדריד",
+      "national": false
+    },
+    "Q8760": {
+      "en": "Deportivo de A Coruña",
+      "he": "דפורטיבו לה קורוניה",
+      "national": false
+    },
+    "Q8780": {
+      "en": "RCD Espanyol de Barcelona",
+      "he": "אספניול",
+      "national": false
+    },
+    "Q8823": {
+      "en": "Levante UD",
+      "he": "לבאנטה",
+      "national": false
+    },
+    "Q8835": {
+      "en": "RCD Mallorca",
+      "he": "מיורקה",
+      "national": false
+    },
+    "Q910453": {
+      "en": "Esporte Clube Juventude",
+      "he": "ז'ובנטודה",
+      "national": false
+    },
+    "Q956200": {
+      "en": "Seattle Sounders",
+      "he": "סיאטל סאונדרס",
+      "national": false
+    },
+    "Q9616": {
+      "en": "Chelsea F.C.",
+      "he": "צ'לסי",
+      "national": false
+    },
+    "Q9617": {
+      "en": "Arsenal F.C.",
+      "he": "ארסנל",
+      "national": false
+    },
+    "Q980573": {
+      "en": "Club Atlético River Plate",
+      "he": "ריבר פלייט",
+      "national": false
+    }
+  },
+  "awards": {
+    "Q166177": {
+      "en": "Ballon d'Or",
+      "he": "כדור הזהב"
+    }
+  },
+  "players": [
+    {
+      "wikidataId": "Q167828",
+      "slug": "lev-yashin",
+      "nameEn": "Lev Yashin",
+      "nameHe": "לב יאשין",
+      "position": "GK",
+      "country": "SU",
+      "born": "1929-10-22",
+      "died": "1990-03-20",
+      "articleEn": "https://en.wikipedia.org/wiki/Lev_Yashin",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%9C%D7%91_%D7%99%D7%90%D7%A9%D7%99%D7%9F",
+      "photo": {
+        "file": "lev-yashin.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lev_Yashin_1966.jpg",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q17497",
+          "from": 1950,
+          "to": 1970
+        },
+        {
+          "team": "Q189275",
+          "from": 1954,
+          "to": 1970
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1963
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q213879",
+      "slug": "gordon-banks",
+      "nameEn": "Gordon Banks",
+      "nameHe": "גורדון בנקס",
+      "position": "GK",
+      "country": "ENG",
+      "born": "1937-12-30",
+      "died": "2019-02-12",
+      "articleEn": "https://en.wikipedia.org/wiki/Gordon_Banks",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%92%D7%95%D7%A8%D7%93%D7%95%D7%9F_%D7%91%D7%A0%D7%A7%D7%A1",
+      "photo": {
+        "file": "gordon-banks.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gordon_banks_figurita.jpg",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q18691",
+          "from": 1953,
+          "to": 1953
+        },
+        {
+          "team": "Q48935",
+          "from": 1953,
+          "to": 1959
+        },
+        {
+          "team": "Q19481",
+          "from": 1959,
+          "to": 1967
+        },
+        {
+          "team": "Q47762",
+          "from": 1963,
+          "to": 1972
+        },
+        {
+          "team": "Q1134121",
+          "from": 1967,
+          "to": 1967
+        },
+        {
+          "team": "Q18736",
+          "from": 1967,
+          "to": 1972
+        },
+        {
+          "team": "Q2835820",
+          "from": 1971,
+          "to": 1971
+        },
+        {
+          "team": "Q394452",
+          "from": 1977,
+          "to": 1977
+        },
+        {
+          "team": "Q6502565",
+          "from": 1977,
+          "to": 1978
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q180661",
+      "slug": "dino-zoff",
+      "nameEn": "Dino Zoff",
+      "nameHe": "דינו זוף",
+      "position": "GK",
+      "country": "IT",
+      "born": "1942-02-28",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Dino_Zoff",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%93%D7%99%D7%A0%D7%95_%D7%96%D7%95%D7%A3",
+      "photo": {
+        "file": "dino-zoff.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dino_Zoff_-_1972_-_Juventus_FC_(cropped).jpg",
+        "author": "Unknown author, derivative work: Heiko Gerber",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q2798",
+          "from": 1961,
+          "to": 1963
+        },
+        {
+          "team": "Q430993",
+          "from": 1963,
+          "to": 1967
+        },
+        {
+          "team": "Q2641",
+          "from": 1967,
+          "to": 1972
+        },
+        {
+          "team": "Q676899",
+          "from": 1968,
+          "to": 1983
+        },
+        {
+          "team": "Q1422",
+          "from": 1972,
+          "to": 1983
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q44194",
+      "slug": "sepp-maier",
+      "nameEn": "Sepp Maier",
+      "nameHe": "ספ מאייר",
+      "position": "GK",
+      "country": "DE",
+      "born": "1944-02-28",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Sepp_Maier",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A1%D7%A4_%D7%9E%D7%90%D7%99%D7%99%D7%A8",
+      "photo": {
+        "file": "sepp-maier.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sepp_Maier,_1978.jpg",
+        "author": "Nationaal Archief / Anefo, derivative work: Danyele",
+        "license": "CC BY-SA 3.0 nl",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en"
+      },
+      "career": [
+        {
+          "team": "Q15789",
+          "from": 1962,
+          "to": 1980
+        },
+        {
+          "team": "Q43310",
+          "from": 1966,
+          "to": 1979
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q182314",
+      "slug": "peter-schmeichel",
+      "nameEn": "Peter Schmeichel",
+      "nameHe": "פיטר שמייכל",
+      "position": "GK",
+      "country": "DK",
+      "born": "1963-11-18",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Peter_Schmeichel",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A4%D7%98%D7%A8_%D7%A9%D7%9E%D7%99%D7%99%D7%9B%D7%9C",
+      "photo": {
+        "file": "peter-schmeichel.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peter_Schmeichel_2012-01-25_001.jpg",
+        "author": "Carlsberg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "career": [
+        {
+          "team": "Q12313977",
+          "from": 1981,
+          "to": 1984
+        },
+        {
+          "team": "Q843097",
+          "from": 1984,
+          "to": 1987
+        },
+        {
+          "team": "Q211906",
+          "from": 1987,
+          "to": 1991
+        },
+        {
+          "team": "Q131785",
+          "from": 1987,
+          "to": 2001
+        },
+        {
+          "team": "Q18656",
+          "from": 1991,
+          "to": 1999
+        },
+        {
+          "team": "Q75729",
+          "from": 1999,
+          "to": 2001
+        },
+        {
+          "team": "Q18711",
+          "from": 2001,
+          "to": 2002
+        },
+        {
+          "team": "Q50602",
+          "from": 2002,
+          "to": 2003
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q131261",
+      "slug": "oliver-kahn",
+      "nameEn": "Oliver Kahn",
+      "nameHe": "אוליבר קאן",
+      "position": "GK",
+      "country": "DE",
+      "born": "1969-06-15",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Oliver_Kahn",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%90%D7%95%D7%9C%D7%99%D7%91%D7%A8_%D7%A7%D7%90%D7%9F",
+      "photo": {
+        "file": "oliver-kahn.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3179_by_Stepro.jpg",
+        "author": "Steffen Prößdorf",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q105853",
+          "from": 1987,
+          "to": 1994
+        },
+        {
+          "team": "Q15789",
+          "from": 1994,
+          "to": 2008
+        },
+        {
+          "team": "Q43310",
+          "from": 1995,
+          "to": 2006
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q68060",
+      "slug": "gianluigi-buffon",
+      "nameEn": "Gianluigi Buffon",
+      "nameHe": "ג'אנלואיג'י בופון",
+      "position": "GK",
+      "country": "IT",
+      "born": "1978-01-28",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Gianluigi_Buffon",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%92%27%D7%90%D7%A0%D7%9C%D7%95%D7%90%D7%99%D7%92%27%D7%99_%D7%91%D7%95%D7%A4%D7%95%D7%9F",
+      "photo": {
+        "file": "gianluigi-buffon.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gianluigi_Buffon_(31784615942)_(cropped).jpg",
+        "author": "Doha Stadium Plus Qatar, derivative work: Alza08",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "career": [
+        {
+          "team": "Q2693",
+          "from": 1995,
+          "to": 2001
+        },
+        {
+          "team": "Q676899",
+          "from": 1997,
+          "to": 2018
+        },
+        {
+          "team": "Q1422",
+          "from": 2001,
+          "to": 2018
+        },
+        {
+          "team": "Q483020",
+          "from": 2018,
+          "to": 2019
+        },
+        {
+          "team": "Q1422",
+          "from": 2019,
+          "to": 2021
+        },
+        {
+          "team": "Q2693",
+          "from": 2021,
+          "to": 2023
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q11584",
+      "slug": "iker-casillas",
+      "nameEn": "Iker Casillas",
+      "nameHe": "איקר קסיאס",
+      "position": "GK",
+      "country": "ES",
+      "born": "1981-05-20",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Iker_Casillas",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%90%D7%99%D7%A7%D7%A8_%D7%A7%D7%A1%D7%99%D7%90%D7%A1",
+      "photo": {
+        "file": "iker-casillas.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iker_Casillas_2.jpg",
+        "author": "Зайцев Антон",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "career": [
+        {
+          "team": "Q8682",
+          "from": 1999,
+          "to": 2015
+        },
+        {
+          "team": "Q42267",
+          "from": 2000,
+          "to": 2016
+        },
+        {
+          "team": "Q128446",
+          "from": 2015,
+          "to": 2020
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q107365",
+      "slug": "manuel-neuer",
+      "nameEn": "Manuel Neuer",
+      "nameHe": "מנואל נוייר",
+      "position": "GK",
+      "country": "DE",
+      "born": "1986-03-27",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Manuel_Neuer",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%9E%D7%A0%D7%95%D7%90%D7%9C_%D7%A0%D7%95%D7%99%D7%99%D7%A8",
+      "photo": {
+        "file": "manuel-neuer.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q32494",
+          "from": 2006,
+          "to": 2011
+        },
+        {
+          "team": "Q43310",
+          "from": 2009,
+          "to": 2026
+        },
+        {
+          "team": "Q15789",
+          "from": 2011,
+          "to": null
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q4457",
+      "slug": "franz-beckenbauer",
+      "nameEn": "Franz Beckenbauer",
+      "nameHe": "פרנץ בקנבאואר",
+      "position": "DF",
+      "country": "DE",
+      "born": "1945-09-11",
+      "died": "2024-01-07",
+      "articleEn": "https://en.wikipedia.org/wiki/Franz_Beckenbauer",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A4%D7%A8%D7%A0%D7%A5_%D7%91%D7%A7%D7%A0%D7%91%D7%90%D7%95%D7%90%D7%A8",
+      "photo": {
+        "file": "franz-beckenbauer.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Franz_Beckenbauer_(1975).jpg",
+        "author": "Panini Group",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q15789",
+          "from": 1965,
+          "to": 1977
+        },
+        {
+          "team": "Q43310",
+          "from": 1965,
+          "to": 1977
+        },
+        {
+          "team": "Q646135",
+          "from": 1977,
+          "to": 1980
+        },
+        {
+          "team": "Q51974",
+          "from": 1980,
+          "to": 1982
+        },
+        {
+          "team": "Q646135",
+          "from": 1983,
+          "to": 1983
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1972
+        },
+        {
+          "award": "Q166177",
+          "year": 1976
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q191492",
+      "slug": "bobby-moore",
+      "nameEn": "Bobby Moore",
+      "nameHe": "בובי מור",
+      "position": "DF",
+      "country": "ENG",
+      "born": "1941-04-12",
+      "died": "1993-02-24",
+      "articleEn": "https://en.wikipedia.org/wiki/Bobby_Moore",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%91%D7%95%D7%91%D7%99_%D7%9E%D7%95%D7%A8",
+      "photo": {
+        "file": "bobby-moore.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bobby_moore_elgrafico_1970.jpg",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q18747",
+          "from": 1958,
+          "to": 1974
+        },
+        {
+          "team": "Q47762",
+          "from": 1962,
+          "to": 1973
+        },
+        {
+          "team": "Q18708",
+          "from": 1974,
+          "to": 1977
+        },
+        {
+          "team": "Q3526066",
+          "from": 1976,
+          "to": 1976
+        },
+        {
+          "team": "Q956200",
+          "from": 1978,
+          "to": 1978
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q295262",
+      "slug": "carlos-alberto-torres",
+      "nameEn": "Carlos Alberto Torres",
+      "nameHe": "קרלוס אלברטו",
+      "position": "DF",
+      "country": "BR",
+      "born": "1944-07-17",
+      "died": "2016-10-25",
+      "articleEn": "https://en.wikipedia.org/wiki/Carlos_Alberto_Torres",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A7%D7%A8%D7%9C%D7%95%D7%A1_%D7%90%D7%9C%D7%91%D7%A8%D7%98%D7%95",
+      "photo": {
+        "file": "carlos-alberto-torres.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carlos_alberto_cosmos.jpg",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q80987",
+          "from": 1963,
+          "to": 1966
+        },
+        {
+          "team": "Q83459",
+          "from": 1964,
+          "to": 1977
+        },
+        {
+          "team": "Q80955",
+          "from": 1966,
+          "to": 1974
+        },
+        {
+          "team": "Q80958",
+          "from": 1971,
+          "to": 1971
+        },
+        {
+          "team": "Q80987",
+          "from": 1974,
+          "to": 1977
+        },
+        {
+          "team": "Q17479",
+          "from": 1977,
+          "to": 1977
+        },
+        {
+          "team": "Q646135",
+          "from": 1977,
+          "to": 1980
+        },
+        {
+          "team": "Q176383",
+          "from": 1981,
+          "to": 1981
+        },
+        {
+          "team": "Q646135",
+          "from": 1982,
+          "to": 1982
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q219390",
+      "slug": "giacinto-facchetti",
+      "nameEn": "Giacinto Facchetti",
+      "nameHe": "ג'אצ'ינטו פאקטי",
+      "position": "DF",
+      "country": "IT",
+      "born": "1942-07-18",
+      "died": "2006-09-04",
+      "articleEn": "https://en.wikipedia.org/wiki/Giacinto_Facchetti",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%92%27%D7%90%D7%A6%27%D7%99%D7%A0%D7%98%D7%95_%D7%A4%D7%90%D7%A7%D7%98%D7%99",
+      "photo": {
+        "file": "giacinto-facchetti.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966%E2%80%9367_Inter_Milan_-_Giacinto_Facchetti.jpg",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q631",
+          "from": 1960,
+          "to": 1978
+        },
+        {
+          "team": "Q676899",
+          "from": 1963,
+          "to": 1977
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q15802",
+      "slug": "daniel-passarella",
+      "nameEn": "Daniel Passarella",
+      "nameHe": "דניאל פסארלה",
+      "position": "DF",
+      "country": "AR",
+      "born": "1953-05-25",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Daniel_Passarella",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%93%D7%A0%D7%99%D7%90%D7%9C_%D7%A4%D7%A1%D7%90%D7%A8%D7%9C%D7%94",
+      "photo": {
+        "file": "daniel-passarella.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daniel_passarella_en_1985.jpg",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q519966",
+          "from": 1971,
+          "to": 1973
+        },
+        {
+          "team": "Q980573",
+          "from": 1974,
+          "to": 1982
+        },
+        {
+          "team": "Q79800",
+          "from": 1974,
+          "to": 1986
+        },
+        {
+          "team": "Q2052",
+          "from": 1982,
+          "to": 1986
+        },
+        {
+          "team": "Q631",
+          "from": 1986,
+          "to": 1988
+        },
+        {
+          "team": "Q980573",
+          "from": 1988,
+          "to": 1989
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q189984",
+      "slug": "franco-baresi",
+      "nameEn": "Franco Baresi",
+      "nameHe": "פרנקו בארזי",
+      "position": "DF",
+      "country": "IT",
+      "born": "1960-05-08",
+      "died": "2026-07-31",
+      "articleEn": "https://en.wikipedia.org/wiki/Franco_Baresi",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A4%D7%A8%D7%A0%D7%A7%D7%95_%D7%91%D7%90%D7%A8%D7%96%D7%99",
+      "photo": {
+        "file": "franco-baresi.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Franco_baresi_panini_card_1979.jpg",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q1543",
+          "from": 1977,
+          "to": 1997
+        },
+        {
+          "team": "Q676899",
+          "from": 1982,
+          "to": 1994
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q483027",
+      "slug": "paolo-maldini",
+      "nameEn": "Paolo Maldini",
+      "nameHe": "פאולו מלדיני",
+      "position": "DF",
+      "country": "IT",
+      "born": "1968-06-26",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Paolo_Maldini",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A4%D7%90%D7%95%D7%9C%D7%95_%D7%9E%D7%9C%D7%93%D7%99%D7%A0%D7%99",
+      "photo": {
+        "file": "paolo-maldini.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paolo_Maldini_press_conference_in_Tehran_(cropped).jpg",
+        "author": "Foad Ashtari",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "career": [
+        {
+          "team": "Q1543",
+          "from": 1985,
+          "to": 2009
+        },
+        {
+          "team": "Q676899",
+          "from": 1988,
+          "to": 2002
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q299608",
+      "slug": "gaetano-scirea",
+      "nameEn": "Gaetano Scirea",
+      "nameHe": "גאטאנו שיראה",
+      "position": "DF",
+      "country": "IT",
+      "born": "1953-05-25",
+      "died": "1989-09-03",
+      "articleEn": "https://en.wikipedia.org/wiki/Gaetano_Scirea",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%92%D7%90%D7%98%D7%90%D7%A0%D7%95_%D7%A9%D7%99%D7%A8%D7%90%D7%94",
+      "photo": {
+        "file": "gaetano-scirea.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1975%E2%80%9376_Juventus_FC_-_Gaetano_Scirea.jpg",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q1886",
+          "from": 1972,
+          "to": 1974
+        },
+        {
+          "team": "Q1422",
+          "from": 1974,
+          "to": 1988
+        },
+        {
+          "team": "Q676899",
+          "from": 1975,
+          "to": 1986
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q192635",
+      "slug": "ronald-koeman",
+      "nameEn": "Ronald Koeman",
+      "nameHe": "רונאלד קומאן",
+      "position": "DF",
+      "country": "NL",
+      "born": "1963-03-21",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Ronald_Koeman",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A8%D7%95%D7%A0%D7%90%D7%9C%D7%93_%D7%A7%D7%95%D7%9E%D7%90%D7%9F",
+      "photo": {
+        "file": "ronald-koeman.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ronald_Koeman_(2014)_(cropped).jpg",
+        "author": "Richard Mulder",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "career": [
+        {
+          "team": "Q24711",
+          "from": 1980,
+          "to": 1983
+        },
+        {
+          "team": "Q47050",
+          "from": 1982,
+          "to": 1994
+        },
+        {
+          "team": "Q81888",
+          "from": 1983,
+          "to": 1986
+        },
+        {
+          "team": "Q11938",
+          "from": 1986,
+          "to": 1989
+        },
+        {
+          "team": "Q7156",
+          "from": 1989,
+          "to": 1995
+        },
+        {
+          "team": "Q134241",
+          "from": 1995,
+          "to": 1997
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q178683",
+      "slug": "cafu",
+      "nameEn": "Cafu",
+      "nameHe": "קאפו",
+      "position": "DF",
+      "country": "BR",
+      "born": "1970-06-07",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Cafu",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A7%D7%90%D7%A4%D7%95_%28%D7%9B%D7%93%D7%95%D7%A8%D7%92%D7%9C%D7%9F%29",
+      "photo": {
+        "file": "cafu.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cafu_-_26.02.2026_-_Cerim%C3%B4nia_de_apresenta%C3%A7%C3%A3o_das_ta%C3%A7as_da_Copa_do_Mundo_de_2026.jpg",
+        "author": "Lula Oficial",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q38568",
+          "from": 1988,
+          "to": 1994
+        },
+        {
+          "team": "Q83459",
+          "from": 1990,
+          "to": 2006
+        },
+        {
+          "team": "Q10308",
+          "from": 1995,
+          "to": 1995
+        },
+        {
+          "team": "Q910453",
+          "from": 1995,
+          "to": 1995
+        },
+        {
+          "team": "Q80964",
+          "from": 1995,
+          "to": 1997
+        },
+        {
+          "team": "Q2739",
+          "from": 1997,
+          "to": 2003
+        },
+        {
+          "team": "Q1543",
+          "from": 2003,
+          "to": 2008
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q429039",
+      "slug": "roberto-carlos",
+      "nameEn": "Roberto Carlos",
+      "nameHe": "רוברטו קרלוס",
+      "position": "DF",
+      "country": "BR",
+      "born": "1973-04-10",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Roberto_Carlos",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A8%D7%95%D7%91%D7%A8%D7%98%D7%95_%D7%A7%D7%A8%D7%9C%D7%95%D7%A1",
+      "photo": {
+        "file": "roberto-carlos.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:LS3_1288_(53332367864)_(cropped).jpg",
+        "author": "Web Summit",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "career": [
+        {
+          "team": "Q2329137",
+          "from": 1991,
+          "to": 1993
+        },
+        {
+          "team": "Q270995",
+          "from": 1992,
+          "to": 1992
+        },
+        {
+          "team": "Q83459",
+          "from": 1992,
+          "to": 2006
+        },
+        {
+          "team": "Q80964",
+          "from": 1993,
+          "to": 1995
+        },
+        {
+          "team": "Q631",
+          "from": 1995,
+          "to": 1996
+        },
+        {
+          "team": "Q8682",
+          "from": 1996,
+          "to": 2007
+        },
+        {
+          "team": "Q6601875",
+          "from": 2007,
+          "to": 2009
+        },
+        {
+          "team": "Q35933",
+          "from": 2010,
+          "to": 2011
+        },
+        {
+          "team": "Q19353",
+          "from": 2011,
+          "to": 2012
+        },
+        {
+          "team": "Q16838244",
+          "from": 2015,
+          "to": 2016
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q102027",
+      "slug": "fabio-cannavaro",
+      "nameEn": "Fabio Cannavaro",
+      "nameHe": "פאביו קנבארו",
+      "position": "DF",
+      "country": "IT",
+      "born": "1973-09-13",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Fabio_Cannavaro",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A4%D7%90%D7%91%D7%99%D7%95_%D7%A7%D7%A0%D7%91%D7%90%D7%A8%D7%95",
+      "photo": {
+        "file": "fabio-cannavaro.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fabio_Cannavaro_-_2024_(cropped).jpg",
+        "author": "Original: Mech867 / Derivative work: Danyele",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "career": [
+        {
+          "team": "Q2641",
+          "from": 1992,
+          "to": 1995
+        },
+        {
+          "team": "Q2693",
+          "from": 1995,
+          "to": 2002
+        },
+        {
+          "team": "Q676899",
+          "from": 1997,
+          "to": 2010
+        },
+        {
+          "team": "Q631",
+          "from": 2002,
+          "to": 2004
+        },
+        {
+          "team": "Q1422",
+          "from": 2004,
+          "to": 2006
+        },
+        {
+          "team": "Q8682",
+          "from": 2006,
+          "to": 2009
+        },
+        {
+          "team": "Q1422",
+          "from": 2009,
+          "to": 2010
+        },
+        {
+          "team": "Q424943",
+          "from": 2010,
+          "to": 2011
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 2006
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q227892",
+      "slug": "alessandro-nesta",
+      "nameEn": "Alessandro Nesta",
+      "nameHe": "אלסנדרו נסטה",
+      "position": "DF",
+      "country": "IT",
+      "born": "1976-03-19",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Alessandro_Nesta",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%A1%D7%A0%D7%93%D7%A8%D7%95_%D7%A0%D7%A1%D7%98%D7%94",
+      "photo": {
+        "file": "alessandro-nesta.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alessandro_Nesta_as_Miami_FC_Manager.jpg",
+        "author": "Joerudi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q2609",
+          "from": 1993,
+          "to": 2002
+        },
+        {
+          "team": "Q676899",
+          "from": 1996,
+          "to": 2006
+        },
+        {
+          "team": "Q1543",
+          "from": 2002,
+          "to": 2012
+        },
+        {
+          "team": "Q167615",
+          "from": 2012,
+          "to": 2013
+        },
+        {
+          "team": "Q17594408",
+          "from": 2014,
+          "to": 2014
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q180326",
+      "slug": "lilian-thuram",
+      "nameEn": "Lilian Thuram",
+      "nameHe": "ליליאן תוראם",
+      "position": "DF",
+      "country": "FR",
+      "born": "1972-01-01",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Lilian_Thuram",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%9C%D7%99%D7%9C%D7%99%D7%90%D7%9F_%D7%AA%D7%95%D7%A8%D7%90%D7%9D",
+      "photo": {
+        "file": "lilian-thuram.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lilian_Thuram_-_F%C3%A9vrier_2013.jpg",
+        "author": "Matthieu Riegler",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "career": [
+        {
+          "team": "Q180305",
+          "from": 1991,
+          "to": 1996
+        },
+        {
+          "team": "Q47774",
+          "from": 1994,
+          "to": 2008
+        },
+        {
+          "team": "Q2693",
+          "from": 1996,
+          "to": 2001
+        },
+        {
+          "team": "Q1422",
+          "from": 2001,
+          "to": 2006
+        },
+        {
+          "team": "Q7156",
+          "from": 2006,
+          "to": 2008
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q193625",
+      "slug": "marcel-desailly",
+      "nameEn": "Marcel Desailly",
+      "nameHe": "מרסל דסאי",
+      "position": "DF",
+      "country": "FR",
+      "born": "1968-09-07",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Marcel_Desailly",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%9E%D7%A8%D7%A1%D7%9C_%D7%93%D7%A1%D7%90%D7%99",
+      "photo": {
+        "file": "marcel-desailly.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Marcel_Desailly_-_240422_192752-3_(cropped).jpg",
+        "author": "Barcex",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q192071",
+          "from": 1986,
+          "to": 1992
+        },
+        {
+          "team": "Q132885",
+          "from": 1992,
+          "to": 1993
+        },
+        {
+          "team": "Q1543",
+          "from": 1993,
+          "to": 1998
+        },
+        {
+          "team": "Q47774",
+          "from": 1993,
+          "to": 2004
+        },
+        {
+          "team": "Q9616",
+          "from": 1998,
+          "to": 2004
+        },
+        {
+          "team": "Q428211",
+          "from": 2004,
+          "to": 2005
+        },
+        {
+          "team": "Q1051203",
+          "from": 2005,
+          "to": 2006
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q52876",
+      "slug": "javier-zanetti",
+      "nameEn": "Javier Zanetti",
+      "nameHe": "חבייר זאנטי",
+      "position": "DF",
+      "country": "AR",
+      "born": "1973-08-10",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Javier_Zanetti",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%97%D7%91%D7%99%D7%99%D7%A8_%D7%96%D7%90%D7%A0%D7%98%D7%99",
+      "photo": {
+        "file": "javier-zanetti.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metalist-Inter_(2).jpg",
+        "author": "Илья Хохлов",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "career": [
+        {
+          "team": "Q1022941",
+          "from": 1992,
+          "to": 1993
+        },
+        {
+          "team": "Q692646",
+          "from": 1993,
+          "to": 1995
+        },
+        {
+          "team": "Q79800",
+          "from": 1994,
+          "to": 2011
+        },
+        {
+          "team": "Q631",
+          "from": 1995,
+          "to": 2014
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q17158",
+      "slug": "carles-puyol",
+      "nameEn": "Carles Puyol",
+      "nameHe": "קרלס פויול",
+      "position": "DF",
+      "country": "ES",
+      "born": "1978-04-13",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Carles_Puyol",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A7%D7%A8%D7%9C%D7%A1_%D7%A4%D7%95%D7%99%D7%95%D7%9C",
+      "photo": {
+        "file": "carles-puyol.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Premios_Goya_2020_-_Carles_Pujol.jpg",
+        "author": "Pedro J Pacheco",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q7156",
+          "from": 1999,
+          "to": 2014
+        },
+        {
+          "team": "Q42267",
+          "from": 2000,
+          "to": 2013
+        },
+        {
+          "team": "Q17228",
+          "from": 2001,
+          "to": 2013
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q43682",
+      "slug": "philipp-lahm",
+      "nameEn": "Philipp Lahm",
+      "nameHe": "פיליפ לאם",
+      "position": "DF",
+      "country": "DE",
+      "born": "1983-11-11",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Philipp_Lahm",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A4%D7%99%D7%9C%D7%99%D7%A4_%D7%9C%D7%90%D7%9D",
+      "photo": {
+        "file": "philipp-lahm.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philipp_Lahm_auf_der_Berlinale_2024,_Ausschnitt.jpg",
+        "author": "Elena Ternovaja",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "career": [
+        {
+          "team": "Q15789",
+          "from": 2002,
+          "to": 2017
+        },
+        {
+          "team": "Q4512",
+          "from": 2003,
+          "to": 2005
+        },
+        {
+          "team": "Q43310",
+          "from": 2004,
+          "to": 2014
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q483309",
+      "slug": "sergio-ramos",
+      "nameEn": "Sergio Ramos",
+      "nameHe": "סרחיו ראמוס",
+      "position": "DF",
+      "country": "ES",
+      "born": "1986-03-30",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Sergio_Ramos",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A1%D7%A8%D7%97%D7%99%D7%95_%D7%A8%D7%90%D7%9E%D7%95%D7%A1",
+      "photo": {
+        "file": "sergio-ramos.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sergio_Ramos_Interview_2021_(cropped).jpg",
+        "author": "Real Madrid",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "career": [
+        {
+          "team": "Q10329",
+          "from": 2004,
+          "to": 2005
+        },
+        {
+          "team": "Q8682",
+          "from": 2005,
+          "to": 2021
+        },
+        {
+          "team": "Q42267",
+          "from": 2005,
+          "to": 2021
+        },
+        {
+          "team": "Q483020",
+          "from": 2021,
+          "to": 2023
+        },
+        {
+          "team": "Q10329",
+          "from": 2023,
+          "to": 2024
+        },
+        {
+          "team": "Q768253",
+          "from": 2025,
+          "to": 2025
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q133903",
+      "slug": "virgil-van-dijk",
+      "nameEn": "Virgil van Dijk",
+      "nameHe": "וירגל ואן דיק",
+      "position": "DF",
+      "country": "NL",
+      "born": "1991-07-08",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Virgil_van_Dijk",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%95%D7%99%D7%A8%D7%92%27%D7%99%D7%9C_%D7%95%D7%90%D7%9F_%D7%93%D7%99%D7%99%D7%A7",
+      "photo": {
+        "file": "virgil-van-dijk.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160604_AUT_NED_8876_(cropped).jpg",
+        "author": "Ailura",
+        "license": "CC BY-SA 3.0 at",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en"
+      },
+      "career": [
+        {
+          "team": "Q24711",
+          "from": 2011,
+          "to": 2013
+        },
+        {
+          "team": "Q19593",
+          "from": 2013,
+          "to": 2015
+        },
+        {
+          "team": "Q18732",
+          "from": 2015,
+          "to": 2018
+        },
+        {
+          "team": "Q47050",
+          "from": 2015,
+          "to": null
+        },
+        {
+          "team": "Q1130849",
+          "from": 2018,
+          "to": null
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q171583",
+      "slug": "bobby-charlton",
+      "nameEn": "Bobby Charlton",
+      "nameHe": "בובי צ'רלטון",
+      "position": "MF",
+      "country": "ENG",
+      "born": "1937-10-11",
+      "died": "2023-10-21",
+      "articleEn": "https://en.wikipedia.org/wiki/Bobby_Charlton",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%91%D7%95%D7%91%D7%99_%D7%A6%27%D7%A8%D7%9C%D7%98%D7%95%D7%9F",
+      "photo": {
+        "file": "bobby-charlton.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bobby_Charlton_en_1966_160.jpg",
+        "author": "Panini",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q18656",
+          "from": 1953,
+          "to": 1973
+        },
+        {
+          "team": "Q47762",
+          "from": 1958,
+          "to": 1970
+        },
+        {
+          "team": "Q19612",
+          "from": 1974,
+          "to": 1975
+        },
+        {
+          "team": "Q394466",
+          "from": 1976,
+          "to": 1976
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1966
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q312486",
+      "slug": "didi",
+      "nameEn": "Didi",
+      "nameHe": "דידי",
+      "position": "MF",
+      "country": "BR",
+      "born": "1928-10-08",
+      "died": "2001-05-12",
+      "articleEn": "https://en.wikipedia.org/wiki/Didi_%28footballer%2C_born_1928%29",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%95%D7%90%D7%9C%D7%93%D7%99%D7%A8_%D7%A4%D7%A8%D7%99%D7%99%D7%A8%D7%94",
+      "photo": {
+        "file": "didi.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waldir_Pereira_1958.jpg",
+        "author": "Emilio Ronchini (Mondadori Publishers)",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q2387441",
+          "from": 1946,
+          "to": 1946
+        },
+        {
+          "team": "Q5136478",
+          "from": 1946,
+          "to": 1948
+        },
+        {
+          "team": "Q1581586",
+          "from": 1948,
+          "to": 1949
+        },
+        {
+          "team": "Q80987",
+          "from": 1949,
+          "to": 1956
+        },
+        {
+          "team": "Q83459",
+          "from": 1952,
+          "to": 1962
+        },
+        {
+          "team": "Q80958",
+          "from": 1957,
+          "to": 1959
+        },
+        {
+          "team": "Q8682",
+          "from": 1959,
+          "to": 1960
+        },
+        {
+          "team": "Q80958",
+          "from": 1960,
+          "to": 1962
+        },
+        {
+          "team": "Q604581",
+          "from": 1963,
+          "to": 1963
+        },
+        {
+          "team": "Q80958",
+          "from": 1964,
+          "to": 1965
+        },
+        {
+          "team": "Q1023235",
+          "from": 1965,
+          "to": 1966
+        },
+        {
+          "team": "Q38568",
+          "from": 1966,
+          "to": 1966
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q230046",
+      "slug": "gianni-rivera",
+      "nameEn": "Gianni Rivera",
+      "nameHe": "ג'אני ריברה",
+      "position": "MF",
+      "country": "IT",
+      "born": "1943-08-18",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Gianni_Rivera",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%92%27%D7%90%D7%A0%D7%99_%D7%A8%D7%99%D7%91%D7%A8%D7%94",
+      "photo": {
+        "file": "gianni-rivera.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gianni_Rivera_-_AC_Milan_(San_Siro,_January_1971).jpg",
+        "author": "Rolls Press / Popperfoto / Getty Images",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q16348",
+          "from": 1959,
+          "to": 1960
+        },
+        {
+          "team": "Q1543",
+          "from": 1960,
+          "to": 1979
+        },
+        {
+          "team": "Q676899",
+          "from": 1962,
+          "to": 1975
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1969
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q233819",
+      "slug": "johan-neeskens",
+      "nameEn": "Johan Neeskens",
+      "nameHe": "יוהאן ניסקנס",
+      "position": "MF",
+      "country": "NL",
+      "born": "1951-09-15",
+      "died": "2024-10-06",
+      "articleEn": "https://en.wikipedia.org/wiki/Johan_Neeskens",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%94%D7%90%D7%9F_%D7%A0%D7%99%D7%A1%D7%A7%D7%A0%D7%A1",
+      "photo": {
+        "file": "johan-neeskens.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johan_Neeskens_1974.jpg",
+        "author": "Mieremet, Rob / Anefo",
+        "license": "CC BY-SA 3.0 nl",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en"
+      },
+      "career": [
+        {
+          "team": "Q2039916",
+          "from": 1968,
+          "to": 1970
+        },
+        {
+          "team": "Q81888",
+          "from": 1970,
+          "to": 1974
+        },
+        {
+          "team": "Q47050",
+          "from": 1970,
+          "to": 1981
+        },
+        {
+          "team": "Q7156",
+          "from": 1974,
+          "to": 1979
+        },
+        {
+          "team": "Q646135",
+          "from": 1979,
+          "to": 1984
+        },
+        {
+          "team": "Q24711",
+          "from": 1984,
+          "to": 1985
+        },
+        {
+          "team": "Q5471479",
+          "from": 1985,
+          "to": 1985
+        },
+        {
+          "team": "Q6364704",
+          "from": 1985,
+          "to": 1986
+        },
+        {
+          "team": "Q6502565",
+          "from": 1986,
+          "to": 1987
+        },
+        {
+          "team": "Q530463",
+          "from": 1990,
+          "to": 1991
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q102331",
+      "slug": "socrates",
+      "nameEn": "Sócrates",
+      "nameHe": "סוקרטס",
+      "position": "MF",
+      "country": "BR",
+      "born": "1954-02-19",
+      "died": "2011-12-04",
+      "articleEn": "https://en.wikipedia.org/wiki/S%C3%B3crates",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A1%D7%95%D7%A7%D7%A8%D7%98%D7%A1_%28%D7%9B%D7%93%D7%95%D7%A8%D7%92%D7%9C%D7%9F%29",
+      "photo": {
+        "file": "socrates.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Socrates87660.jpg",
+        "author": "Foto U. Dettmar/ABr.",
+        "license": "CC BY 3.0 br",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en"
+      },
+      "career": [
+        {
+          "team": "Q2332493",
+          "from": 1974,
+          "to": 1978
+        },
+        {
+          "team": "Q35933",
+          "from": 1978,
+          "to": 1984
+        },
+        {
+          "team": "Q83459",
+          "from": 1979,
+          "to": 1986
+        },
+        {
+          "team": "Q2052",
+          "from": 1984,
+          "to": 1985
+        },
+        {
+          "team": "Q17479",
+          "from": 1986,
+          "to": 1987
+        },
+        {
+          "team": "Q80955",
+          "from": 1988,
+          "to": 1989
+        },
+        {
+          "team": "Q2332493",
+          "from": 1989,
+          "to": 1989
+        },
+        {
+          "team": "Q18318",
+          "from": 2004,
+          "to": 2004
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q47526",
+      "slug": "zico",
+      "nameEn": "Zico",
+      "nameHe": "זיקו",
+      "position": "MF",
+      "country": "BR",
+      "born": "1953-03-03",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Zico_%28footballer%29",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%96%D7%99%D7%A7%D7%95",
+      "photo": {
+        "file": "zico.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zico_2012.jpg",
+        "author": "Doha Stadium Plus",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "career": [
+        {
+          "team": "Q17479",
+          "from": 1971,
+          "to": 1983
+        },
+        {
+          "team": "Q83459",
+          "from": 1976,
+          "to": 1986
+        },
+        {
+          "team": "Q2798",
+          "from": 1983,
+          "to": 1985
+        },
+        {
+          "team": "Q17479",
+          "from": 1985,
+          "to": 1989
+        },
+        {
+          "team": "Q16932",
+          "from": 1991,
+          "to": 1994
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q4261",
+      "slug": "michel-platini",
+      "nameEn": "Michel Platini",
+      "nameHe": "מישל פלאטיני",
+      "position": "MF",
+      "country": "FR",
+      "born": "1955-06-21",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Michel_Platini",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%A9%D7%9C_%D7%A4%D7%9C%D7%90%D7%98%D7%99%D7%A0%D7%99",
+      "photo": {
+        "file": "michel-platini.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michel_Platini_2008.jpg",
+        "author": "Anders Vindegg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "career": [
+        {
+          "team": "Q19523",
+          "from": 1972,
+          "to": 1979
+        },
+        {
+          "team": "Q47774",
+          "from": 1976,
+          "to": 1987
+        },
+        {
+          "team": "Q19521",
+          "from": 1979,
+          "to": 1982
+        },
+        {
+          "team": "Q1422",
+          "from": 1982,
+          "to": 1987
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1983
+        },
+        {
+          "award": "Q166177",
+          "year": 1984
+        },
+        {
+          "award": "Q166177",
+          "year": 1985
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q36386",
+      "slug": "lothar-matthaus",
+      "nameEn": "Lothar Matthäus",
+      "nameHe": "לותר מתאוס",
+      "position": "MF",
+      "country": "DE",
+      "born": "1961-03-21",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Lothar_Matth%C3%A4us",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%9C%D7%95%D7%AA%D7%A8_%D7%9E%D7%AA%D7%90%D7%95%D7%A1",
+      "photo": {
+        "file": "lothar-matthaus.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Lothar_Matth%C3%A4us.jpg",
+        "author": "Steffen Prößdorf",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q101959",
+          "from": 1979,
+          "to": 1984
+        },
+        {
+          "team": "Q43310",
+          "from": 1980,
+          "to": 2000
+        },
+        {
+          "team": "Q15789",
+          "from": 1984,
+          "to": 1988
+        },
+        {
+          "team": "Q631",
+          "from": 1988,
+          "to": 1992
+        },
+        {
+          "team": "Q15789",
+          "from": 1992,
+          "to": 2000
+        },
+        {
+          "team": "Q204220",
+          "from": 2000,
+          "to": 2000
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1990
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q169098",
+      "slug": "frank-rijkaard",
+      "nameEn": "Frank Rijkaard",
+      "nameHe": "פרנק רייקארד",
+      "position": "MF",
+      "country": "NL",
+      "born": "1962-09-30",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Frank_Rijkaard",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A4%D7%A8%D7%A0%D7%A7_%D7%A8%D7%99%D7%99%D7%A7%D7%90%D7%A8%D7%93",
+      "photo": {
+        "file": "frank-rijkaard.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ajax_selectie_seizoen_1981_1982_nr._140a_E._Ophof_speler,_nr._15a_F._Rijka,_Bestanddeelnr_253-8568.jpg",
+        "author": "Marcel Antonisse / Anefo",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "career": [
+        {
+          "team": "Q81888",
+          "from": 1980,
+          "to": 1987
+        },
+        {
+          "team": "Q47050",
+          "from": 1981,
+          "to": 1994
+        },
+        {
+          "team": "Q10308",
+          "from": 1987,
+          "to": 1988
+        },
+        {
+          "team": "Q75729",
+          "from": 1987,
+          "to": 1988
+        },
+        {
+          "team": "Q1543",
+          "from": 1988,
+          "to": 1993
+        },
+        {
+          "team": "Q81888",
+          "from": 1993,
+          "to": 1995
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q188720",
+      "slug": "michael-laudrup",
+      "nameEn": "Michael Laudrup",
+      "nameHe": "מיכאל לאודרופ",
+      "position": "MF",
+      "country": "DK",
+      "born": "1964-06-15",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Michael_Laudrup",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%9B%D7%90%D7%9C_%D7%9C%D7%90%D7%95%D7%93%D7%A8%D7%95%D7%A4",
+      "photo": {
+        "file": "michael-laudrup.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michael-Laudrup-Nov2008_(cropped).jpg",
+        "author": "Alexe Politov",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "career": [
+        {
+          "team": "Q1359341",
+          "from": 1981,
+          "to": 1982
+        },
+        {
+          "team": "Q211906",
+          "from": 1982,
+          "to": 1983
+        },
+        {
+          "team": "Q131785",
+          "from": 1982,
+          "to": 1998
+        },
+        {
+          "team": "Q1422",
+          "from": 1983,
+          "to": 1983
+        },
+        {
+          "team": "Q2609",
+          "from": 1983,
+          "to": 1985
+        },
+        {
+          "team": "Q1422",
+          "from": 1985,
+          "to": 1989
+        },
+        {
+          "team": "Q7156",
+          "from": 1989,
+          "to": 1994
+        },
+        {
+          "team": "Q8682",
+          "from": 1994,
+          "to": 1996
+        },
+        {
+          "team": "Q844271",
+          "from": 1996,
+          "to": 1997
+        },
+        {
+          "team": "Q81888",
+          "from": 1997,
+          "to": 1998
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q189892",
+      "slug": "gheorghe-hagi",
+      "nameEn": "Gheorghe Hagi",
+      "nameHe": "גאורגה חאג'י",
+      "position": "MF",
+      "country": "RO",
+      "born": "1965-02-05",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Gheorghe_Hagi",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%92%D7%90%D7%95%D7%A8%D7%92%D7%94_%D7%97%D7%90%D7%92%27%D7%99",
+      "photo": {
+        "file": "gheorghe-hagi.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lansarea_candidaturii_Gabrielei_Szabo_pentru_Camera_Deputatilor,_Voluntari_-_04.05_(48)_(14270956179)_(cropped).jpg",
+        "author": "Partidul Social Democrat from Romania",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "career": [
+        {
+          "team": "Q368104",
+          "from": 1982,
+          "to": 1983
+        },
+        {
+          "team": "Q842134",
+          "from": 1983,
+          "to": 1987
+        },
+        {
+          "team": "Q168397",
+          "from": 1983,
+          "to": 2000
+        },
+        {
+          "team": "Q179658",
+          "from": 1987,
+          "to": 1990
+        },
+        {
+          "team": "Q8682",
+          "from": 1990,
+          "to": 1992
+        },
+        {
+          "team": "Q6651",
+          "from": 1992,
+          "to": 1994
+        },
+        {
+          "team": "Q7156",
+          "from": 1994,
+          "to": 1996
+        },
+        {
+          "team": "Q495299",
+          "from": 1996,
+          "to": 2001
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q1835",
+      "slug": "zinedine-zidane",
+      "nameEn": "Zinedine Zidane",
+      "nameHe": "זינאדין זידאן",
+      "position": "MF",
+      "country": "FR",
+      "born": "1972-06-23",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%96%D7%99%D7%A0%D7%93%D7%99%D7%9F_%D7%96%D7%99%D7%93%D7%90%D7%9F",
+      "photo": {
+        "file": "zinedine-zidane.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg",
+        "author": "Hadi Abyar",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "career": [
+        {
+          "team": "Q298267",
+          "from": 1989,
+          "to": 1992
+        },
+        {
+          "team": "Q172476",
+          "from": 1992,
+          "to": 1996
+        },
+        {
+          "team": "Q47774",
+          "from": 1994,
+          "to": 2006
+        },
+        {
+          "team": "Q1422",
+          "from": 1996,
+          "to": 2001
+        },
+        {
+          "team": "Q8682",
+          "from": 2001,
+          "to": 2006
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1998
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q483145",
+      "slug": "luis-figo",
+      "nameEn": "Luís Figo",
+      "nameHe": "לואיש פיגו",
+      "position": "MF",
+      "country": "PT",
+      "born": "1972-11-04",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Lu%C3%ADs_Figo",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%9C%D7%95%D7%90%D7%99%D7%A9_%D7%A4%D7%99%D7%92%D7%95",
+      "photo": {
+        "file": "luis-figo.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:L._Figo_2017_(cropped).jpg",
+        "author": "Biser Todorov",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "career": [
+        {
+          "team": "Q75729",
+          "from": 1989,
+          "to": 1995
+        },
+        {
+          "team": "Q267245",
+          "from": 1991,
+          "to": 2006
+        },
+        {
+          "team": "Q7156",
+          "from": 1995,
+          "to": 2000
+        },
+        {
+          "team": "Q8682",
+          "from": 2000,
+          "to": 2005
+        },
+        {
+          "team": "Q631",
+          "from": 2005,
+          "to": 2009
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 2000
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q171295",
+      "slug": "pavel-nedved",
+      "nameEn": "Pavel Nedvěd",
+      "nameHe": "פאבל נדבד",
+      "position": "MF",
+      "country": "CZ",
+      "born": "1972-08-30",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Pavel_Nedv%C4%9Bd",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A4%D7%90%D7%91%D7%9C_%D7%A0%D7%93%D7%91%D7%93",
+      "photo": {
+        "file": "pavel-nedved.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pavel_Nedv%C4%9Bd.jpg",
+        "author": "Pavel Lebeda",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "career": [
+        {
+          "team": "Q2757426",
+          "from": 1991,
+          "to": 1992
+        },
+        {
+          "team": "Q193481",
+          "from": 1992,
+          "to": 1995
+        },
+        {
+          "team": "Q483868",
+          "from": 1994,
+          "to": 2006
+        },
+        {
+          "team": "Q2609",
+          "from": 1995,
+          "to": 1999
+        },
+        {
+          "team": "Q1422",
+          "from": 1999,
+          "to": 2009
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 2003
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q483577",
+      "slug": "rivaldo",
+      "nameEn": "Rivaldo",
+      "nameHe": "ריבאלדו",
+      "position": "MF",
+      "country": "BR",
+      "born": "1972-04-19",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Rivaldo",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A8%D7%99%D7%91%D7%90%D7%9C%D7%93%D7%95",
+      "photo": {
+        "file": "rivaldo.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rivaldo_bunyodkor_2010.jpg",
+        "author": "w:User:Nursultan12",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q1422177",
+          "from": 1989,
+          "to": 1990
+        },
+        {
+          "team": "Q508440",
+          "from": 1991,
+          "to": 1992
+        },
+        {
+          "team": "Q2419887",
+          "from": 1992,
+          "to": 1994
+        },
+        {
+          "team": "Q35933",
+          "from": 1993,
+          "to": 1994
+        },
+        {
+          "team": "Q83459",
+          "from": 1993,
+          "to": 2003
+        },
+        {
+          "team": "Q80964",
+          "from": 1994,
+          "to": 1996
+        },
+        {
+          "team": "Q8760",
+          "from": 1996,
+          "to": 1997
+        },
+        {
+          "team": "Q7156",
+          "from": 1997,
+          "to": 2002
+        },
+        {
+          "team": "Q1543",
+          "from": 2002,
+          "to": 2003
+        },
+        {
+          "team": "Q188277",
+          "from": 2004,
+          "to": 2004
+        },
+        {
+          "team": "Q19628",
+          "from": 2004,
+          "to": 2007
+        },
+        {
+          "team": "Q201584",
+          "from": 2007,
+          "to": 2008
+        },
+        {
+          "team": "Q628763",
+          "from": 2008,
+          "to": 2010
+        },
+        {
+          "team": "Q38568",
+          "from": 2011,
+          "to": 2011
+        },
+        {
+          "team": "Q693297",
+          "from": 2012,
+          "to": 2012
+        },
+        {
+          "team": "Q290940",
+          "from": 2013,
+          "to": 2013
+        },
+        {
+          "team": "Q2419887",
+          "from": 2014,
+          "to": 2015
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1999
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q39444",
+      "slug": "ronaldinho",
+      "nameEn": "Ronaldinho",
+      "nameHe": "רונאלדיניו",
+      "position": "MF",
+      "country": "BR",
+      "born": "1980-03-21",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Ronaldinho",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A8%D7%95%D7%A0%D7%90%D7%9C%D7%93%D7%99%D7%A0%D7%99%D7%95",
+      "photo": {
+        "file": "ronaldinho.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sports_Festival_2025_-_4_(cropped).jpg",
+        "author": "Nuță Lucian",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "career": [
+        {
+          "team": "Q221695",
+          "from": 1998,
+          "to": 2001
+        },
+        {
+          "team": "Q83459",
+          "from": 1999,
+          "to": 2013
+        },
+        {
+          "team": "Q483020",
+          "from": 2001,
+          "to": 2003
+        },
+        {
+          "team": "Q7156",
+          "from": 2003,
+          "to": 2008
+        },
+        {
+          "team": "Q1543",
+          "from": 2008,
+          "to": 2010
+        },
+        {
+          "team": "Q17479",
+          "from": 2011,
+          "to": 2012
+        },
+        {
+          "team": "Q270995",
+          "from": 2012,
+          "to": 2014
+        },
+        {
+          "team": "Q606210",
+          "from": 2014,
+          "to": 2015
+        },
+        {
+          "team": "Q80987",
+          "from": 2015,
+          "to": 2015
+        },
+        {
+          "team": "Q1349814",
+          "from": 2026,
+          "to": null
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 2005
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q531814",
+      "slug": "kaka",
+      "nameEn": "Kaká",
+      "nameHe": "קאקה",
+      "position": "MF",
+      "country": "BR",
+      "born": "1982-04-23",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A7%D7%90%D7%A7%D7%94",
+      "photo": {
+        "file": "kaka.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ricardo_Izecson_dos_Santos_Leite_(Kak%C3%A1)_01.jpg",
+        "author": "José Cruz/ABr (cropped by tales.ebner )",
+        "license": "CC BY 3.0 br",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en"
+      },
+      "career": [
+        {
+          "team": "Q38568",
+          "from": 2001,
+          "to": 2003
+        },
+        {
+          "team": "Q83459",
+          "from": 2002,
+          "to": 2016
+        },
+        {
+          "team": "Q1543",
+          "from": 2003,
+          "to": 2009
+        },
+        {
+          "team": "Q8682",
+          "from": 2009,
+          "to": 2013
+        },
+        {
+          "team": "Q1543",
+          "from": 2013,
+          "to": 2014
+        },
+        {
+          "team": "Q38568",
+          "from": 2014,
+          "to": 2014
+        },
+        {
+          "team": "Q15214308",
+          "from": 2014,
+          "to": 2017
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 2007
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q43926",
+      "slug": "andrea-pirlo",
+      "nameEn": "Andrea Pirlo",
+      "nameHe": "אנדראה פירלו",
+      "position": "MF",
+      "country": "IT",
+      "born": "1979-05-19",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Andrea_Pirlo",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%90%D7%A0%D7%93%D7%A8%D7%90%D7%94_%D7%A4%D7%99%D7%A8%D7%9C%D7%95",
+      "photo": {
+        "file": "andrea-pirlo.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Andrea_Pirlo_(cropped).jpg",
+        "author": "Clément Bucco-Lechat",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "career": [
+        {
+          "team": "Q6651",
+          "from": 1995,
+          "to": 1998
+        },
+        {
+          "team": "Q631",
+          "from": 1998,
+          "to": 2001
+        },
+        {
+          "team": "Q8476",
+          "from": 1999,
+          "to": 2000
+        },
+        {
+          "team": "Q6651",
+          "from": 2001,
+          "to": 2001
+        },
+        {
+          "team": "Q1543",
+          "from": 2001,
+          "to": 2011
+        },
+        {
+          "team": "Q676899",
+          "from": 2002,
+          "to": 2015
+        },
+        {
+          "team": "Q1422",
+          "from": 2011,
+          "to": 2015
+        },
+        {
+          "team": "Q13361030",
+          "from": 2015,
+          "to": 2017
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q17500",
+      "slug": "xavi",
+      "nameEn": "Xavi",
+      "nameHe": "צ'אבי",
+      "position": "MF",
+      "country": "ES",
+      "born": "1980-01-25",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Xavi_%28footballer%2C_born_1980%29",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A6%27%D7%90%D7%91%D7%99",
+      "photo": {
+        "file": "xavi.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xavi_13981129001173637176666027076571.jpg",
+        "author": "Mehdi Zare",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "career": [
+        {
+          "team": "Q17228",
+          "from": 1998,
+          "to": 2014
+        },
+        {
+          "team": "Q7156",
+          "from": 1998,
+          "to": 2015
+        },
+        {
+          "team": "Q42267",
+          "from": 2000,
+          "to": 2014
+        },
+        {
+          "team": "Q283545",
+          "from": 2015,
+          "to": 2019
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q43729",
+      "slug": "andres-iniesta",
+      "nameEn": "Andrés Iniesta",
+      "nameHe": "אנדרס אינייסטה",
+      "position": "MF",
+      "country": "ES",
+      "born": "1984-05-11",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%90%D7%A0%D7%93%D7%A8%D7%A1_%D7%90%D7%99%D7%A0%D7%99%D7%99%D7%A1%D7%98%D7%94",
+      "photo": {
+        "file": "andres-iniesta.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034_(cropped).jpg",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q7156",
+          "from": 2002,
+          "to": 2018
+        },
+        {
+          "team": "Q17228",
+          "from": 2004,
+          "to": 2004
+        },
+        {
+          "team": "Q42267",
+          "from": 2006,
+          "to": 2018
+        },
+        {
+          "team": "Q844271",
+          "from": 2018,
+          "to": 2023
+        },
+        {
+          "team": "Q1191998",
+          "from": 2023,
+          "to": 2024
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q459830",
+      "slug": "steven-gerrard",
+      "nameEn": "Steven Gerrard",
+      "nameHe": "סטיבן ג'רארד",
+      "position": "MF",
+      "country": "ENG",
+      "born": "1980-05-30",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Steven_Gerrard",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A1%D7%98%D7%99%D7%91%D7%9F_%D7%92%27%D7%A8%D7%90%D7%A8%D7%93",
+      "photo": {
+        "file": "steven-gerrard.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steven_Gerrard_2018.jpg",
+        "author": "Эдгар Брещанов",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "career": [
+        {
+          "team": "Q1130849",
+          "from": 1998,
+          "to": 2015
+        },
+        {
+          "team": "Q47762",
+          "from": 2000,
+          "to": 2014
+        },
+        {
+          "team": "Q204357",
+          "from": 2015,
+          "to": 2016
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q41533",
+      "slug": "frank-lampard",
+      "nameEn": "Frank Lampard",
+      "nameHe": "פרנק למפארד",
+      "position": "MF",
+      "country": "ENG",
+      "born": "1978-06-20",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Frank_Lampard",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A4%D7%A8%D7%A0%D7%A7_%D7%9C%D7%9E%D7%A4%D7%90%D7%A8%D7%93",
+      "photo": {
+        "file": "frank-lampard.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frank_Lampard_2019.jpg",
+        "author": "Mehdi Bolourian",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "career": [
+        {
+          "team": "Q18659",
+          "from": 1995,
+          "to": 1996
+        },
+        {
+          "team": "Q18747",
+          "from": 1995,
+          "to": 2001
+        },
+        {
+          "team": "Q47762",
+          "from": 1999,
+          "to": 2014
+        },
+        {
+          "team": "Q9616",
+          "from": 2001,
+          "to": 2014
+        },
+        {
+          "team": "Q50602",
+          "from": 2014,
+          "to": 2015
+        },
+        {
+          "team": "Q13361030",
+          "from": 2015,
+          "to": 2016
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q46347",
+      "slug": "patrick-vieira",
+      "nameEn": "Patrick Vieira",
+      "nameHe": "פטריק ויירה",
+      "position": "MF",
+      "country": "FR",
+      "born": "1976-06-23",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Patrick_Vieira",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A4%D7%98%D7%A8%D7%99%D7%A7_%D7%95%D7%99%D7%99%D7%A8%D7%94",
+      "photo": {
+        "file": "patrick-vieira.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patrick_Vieira_NYCFC.JPG",
+        "author": "Simon Heseltine",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q298267",
+          "from": 1993,
+          "to": 1995
+        },
+        {
+          "team": "Q1543",
+          "from": 1995,
+          "to": 1996
+        },
+        {
+          "team": "Q9617",
+          "from": 1996,
+          "to": 2005
+        },
+        {
+          "team": "Q47774",
+          "from": 1997,
+          "to": 2009
+        },
+        {
+          "team": "Q1422",
+          "from": 2005,
+          "to": 2006
+        },
+        {
+          "team": "Q631",
+          "from": 2006,
+          "to": 2010
+        },
+        {
+          "team": "Q50602",
+          "from": 2010,
+          "to": 2011
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q484909",
+      "slug": "clarence-seedorf",
+      "nameEn": "Clarence Seedorf",
+      "nameHe": "קלרנס סידורף",
+      "position": "MF",
+      "country": "NL",
+      "born": "1976-04-01",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Clarence_Seedorf",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A7%D7%9C%D7%A8%D7%A0%D7%A1_%D7%A1%D7%99%D7%93%D7%95%D7%A8%D7%A3",
+      "photo": {
+        "file": "clarence-seedorf.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clarence_Seedorf_2021.jpg",
+        "author": "Кирилл Венедиктов",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "career": [
+        {
+          "team": "Q81888",
+          "from": 1992,
+          "to": 1995
+        },
+        {
+          "team": "Q47050",
+          "from": 1994,
+          "to": 2008
+        },
+        {
+          "team": "Q1457",
+          "from": 1995,
+          "to": 1996
+        },
+        {
+          "team": "Q8682",
+          "from": 1996,
+          "to": 1999
+        },
+        {
+          "team": "Q631",
+          "from": 2000,
+          "to": 2003
+        },
+        {
+          "team": "Q1543",
+          "from": 2002,
+          "to": 2011
+        },
+        {
+          "team": "Q80958",
+          "from": 2012,
+          "to": 2014
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q483837",
+      "slug": "luka-modric",
+      "nameEn": "Luka Modrić",
+      "nameHe": "לוקה מודריץ'",
+      "position": "MF",
+      "country": "HR",
+      "born": "1985-09-09",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%9C%D7%95%D7%A7%D7%94_%D7%9E%D7%95%D7%93%D7%A8%D7%99%D7%A5%27",
+      "photo": {
+        "file": "luka-modric.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q399282",
+          "from": 2003,
+          "to": 2004
+        },
+        {
+          "team": "Q172803",
+          "from": 2003,
+          "to": 2008
+        },
+        {
+          "team": "Q723644",
+          "from": 2004,
+          "to": 2005
+        },
+        {
+          "team": "Q134479",
+          "from": 2006,
+          "to": null
+        },
+        {
+          "team": "Q18741",
+          "from": 2008,
+          "to": 2012
+        },
+        {
+          "team": "Q8682",
+          "from": 2012,
+          "to": 2025
+        },
+        {
+          "team": "Q1543",
+          "from": 2025,
+          "to": null
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 2018
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q131234",
+      "slug": "toni-kroos",
+      "nameEn": "Toni Kroos",
+      "nameHe": "טוני קרוס",
+      "position": "MF",
+      "country": "DE",
+      "born": "1990-01-04",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Toni_Kroos",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%98%D7%95%D7%A0%D7%99_%D7%A7%D7%A8%D7%95%D7%A1",
+      "photo": {
+        "file": "toni-kroos.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toni_Kroos_Real_Madrid_2021.jpg",
+        "author": "https://www.youtube.com/@realmadrid",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "career": [
+        {
+          "team": "Q15789",
+          "from": 2007,
+          "to": 2014
+        },
+        {
+          "team": "Q104761",
+          "from": 2009,
+          "to": 2010
+        },
+        {
+          "team": "Q43310",
+          "from": 2010,
+          "to": 2024
+        },
+        {
+          "team": "Q8682",
+          "from": 2014,
+          "to": 2024
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q49704",
+      "slug": "sergio-busquets",
+      "nameEn": "Sergio Busquets",
+      "nameHe": "סרחיו בוסקטס",
+      "position": "MF",
+      "country": "ES",
+      "born": "1988-07-16",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Sergio_Busquets",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A1%D7%A8%D7%97%D7%99%D7%95_%D7%91%D7%95%D7%A1%D7%A7%D7%98%D7%A1",
+      "photo": {
+        "file": "sergio-busquets.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sergio_Busquets_NYCFC_Miami_24_Sep_2025-020_(cropped).jpg",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q17228",
+          "from": 2008,
+          "to": 2016
+        },
+        {
+          "team": "Q7156",
+          "from": 2008,
+          "to": 2023
+        },
+        {
+          "team": "Q42267",
+          "from": 2009,
+          "to": 2022
+        },
+        {
+          "team": "Q16844931",
+          "from": 2023,
+          "to": 2025
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q357984",
+      "slug": "kevin-de-bruyne",
+      "nameEn": "Kevin De Bruyne",
+      "nameHe": "קווין דה בראונה",
+      "position": "MF",
+      "country": "BE",
+      "born": "1991-06-28",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Kevin_De_Bruyne",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A7%D7%95%D7%95%D7%99%D7%9F_%D7%93%D7%94_%D7%91%D7%A8%D7%90%D7%95%D7%A0%D7%94",
+      "photo": {
+        "file": "kevin-de-bruyne.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q216032",
+          "from": 2008,
+          "to": 2012
+        },
+        {
+          "team": "Q166776",
+          "from": 2010,
+          "to": null
+        },
+        {
+          "team": "Q51976",
+          "from": 2012,
+          "to": 2013
+        },
+        {
+          "team": "Q9616",
+          "from": 2012,
+          "to": 2014
+        },
+        {
+          "team": "Q101859",
+          "from": 2014,
+          "to": 2015
+        },
+        {
+          "team": "Q50602",
+          "from": 2015,
+          "to": 2025
+        },
+        {
+          "team": "Q2641",
+          "from": 2025,
+          "to": null
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q16665941",
+      "slug": "ngolo-kante",
+      "nameEn": "N'Golo Kanté",
+      "nameHe": "אנגולו קאנטה",
+      "position": "MF",
+      "country": "FR",
+      "born": "1991-03-29",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/N%27Golo_Kant%C3%A9",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%90%D7%A0%D7%92%D7%95%D7%9C%D7%95_%D7%A7%D7%90%D7%A0%D7%98%D7%94",
+      "photo": {
+        "file": "ngolo-kante.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:N%27Golo_Kante_France_v_Senegal_16_June_2026-397.jpg",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q309400",
+          "from": 2011,
+          "to": 2013
+        },
+        {
+          "team": "Q193377",
+          "from": 2013,
+          "to": 2015
+        },
+        {
+          "team": "Q19481",
+          "from": 2015,
+          "to": 2016
+        },
+        {
+          "team": "Q9616",
+          "from": 2016,
+          "to": 2023
+        },
+        {
+          "team": "Q47774",
+          "from": 2016,
+          "to": null
+        },
+        {
+          "team": "Q309480",
+          "from": 2023,
+          "to": 2026
+        },
+        {
+          "team": "Q6601875",
+          "from": 2026,
+          "to": null
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q20994118",
+      "slug": "rodri",
+      "nameEn": "Rodri",
+      "nameHe": "רודרי",
+      "position": "MF",
+      "country": "ES",
+      "born": "1996-06-22",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Rodri",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A8%D7%95%D7%93%D7%A8%D7%99",
+      "photo": {
+        "file": "rodri.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rodri_France_v_Spain_7.24.26-096.jpg",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q12297",
+          "from": 2015,
+          "to": 2018
+        },
+        {
+          "team": "Q8701",
+          "from": 2018,
+          "to": 2019
+        },
+        {
+          "team": "Q42267",
+          "from": 2018,
+          "to": null
+        },
+        {
+          "team": "Q50602",
+          "from": 2019,
+          "to": 2026
+        },
+        {
+          "team": "Q7156",
+          "from": 2026,
+          "to": null
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q12897",
+      "slug": "pele",
+      "nameEn": "Pelé",
+      "nameHe": "פלה",
+      "position": "FW",
+      "country": "BR",
+      "born": "1940-10-23",
+      "died": "2022-12-29",
+      "articleEn": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A4%D7%9C%D7%94",
+      "photo": {
+        "file": "pele.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pele_con_brasil_(cropped).jpg",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q80955",
+          "from": 1956,
+          "to": 1974
+        },
+        {
+          "team": "Q83459",
+          "from": 1957,
+          "to": 1971
+        },
+        {
+          "team": "Q646135",
+          "from": 1975,
+          "to": 1977
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q180642",
+      "slug": "garrincha",
+      "nameEn": "Garrincha",
+      "nameHe": "גארינצ'ה",
+      "position": "FW",
+      "country": "BR",
+      "born": "1933-10-28",
+      "died": "1983-01-20",
+      "articleEn": "https://en.wikipedia.org/wiki/Garrincha",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%92%D7%90%D7%A8%D7%99%D7%A0%D7%A6%27%D7%94",
+      "photo": {
+        "file": "garrincha.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manoel_Francisco_dos_Santos-Garrincha.jpg",
+        "author": "El Gráfico, n° 2233",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q80958",
+          "from": 1953,
+          "to": 1965
+        },
+        {
+          "team": "Q83459",
+          "from": 1955,
+          "to": 1966
+        },
+        {
+          "team": "Q35933",
+          "from": 1966,
+          "to": 1966
+        },
+        {
+          "team": "Q2341011",
+          "from": 1967,
+          "to": 1967
+        },
+        {
+          "team": "Q5014111",
+          "from": 1967,
+          "to": 1967
+        },
+        {
+          "team": "Q332524",
+          "from": 1968,
+          "to": 1968
+        },
+        {
+          "team": "Q17479",
+          "from": 1968,
+          "to": 1969
+        },
+        {
+          "team": "Q2018179",
+          "from": 1972,
+          "to": 1972
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q164546",
+      "slug": "alfredo-di-stefano",
+      "nameEn": "Alfredo Di Stéfano",
+      "nameHe": "אלפרדו די סטפנו",
+      "position": "FW",
+      "country": "AR",
+      "born": "1926-07-04",
+      "died": "2014-07-07",
+      "articleEn": "https://en.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%A4%D7%A8%D7%93%D7%95_%D7%93%D7%99_%D7%A1%D7%98%D7%A4%D7%A0%D7%95",
+      "photo": {
+        "file": "alfredo-di-stefano.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Di_stefano_argentina_(cropped).jpg",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q980573",
+          "from": 1945,
+          "to": 1949
+        },
+        {
+          "team": "Q327172",
+          "from": 1946,
+          "to": 1946
+        },
+        {
+          "team": "Q79800",
+          "from": 1947,
+          "to": 1947
+        },
+        {
+          "team": "Q212564",
+          "from": 1949,
+          "to": 1952
+        },
+        {
+          "team": "Q391984",
+          "from": 1949,
+          "to": 1953
+        },
+        {
+          "team": "Q8682",
+          "from": 1953,
+          "to": 1964
+        },
+        {
+          "team": "Q42267",
+          "from": 1957,
+          "to": 1961
+        },
+        {
+          "team": "Q8780",
+          "from": 1964,
+          "to": 1966
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1957
+        },
+        {
+          "award": "Q166177",
+          "year": 1959
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q482931",
+      "slug": "ferenc-puskas",
+      "nameEn": "Ferenc Puskás",
+      "nameHe": "פרנץ פושקש",
+      "position": "FW",
+      "country": "HU",
+      "born": "1927-04-01",
+      "died": "2006-11-17",
+      "articleEn": "https://en.wikipedia.org/wiki/Ferenc_Pusk%C3%A1s",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A4%D7%A8%D7%A0%D7%A5_%D7%A4%D7%95%D7%A9%D7%A7%D7%A9",
+      "photo": {
+        "file": "ferenc-puskas.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puskas_(1971).tif",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q275612",
+          "from": 1943,
+          "to": 1956
+        },
+        {
+          "team": "Q170561",
+          "from": 1945,
+          "to": 1956
+        },
+        {
+          "team": "Q8682",
+          "from": 1958,
+          "to": 1966
+        },
+        {
+          "team": "Q42267",
+          "from": 1961,
+          "to": 1962
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q162043",
+      "slug": "eusebio",
+      "nameEn": "Eusébio",
+      "nameHe": "אאוזביו",
+      "position": "FW",
+      "country": "PT",
+      "born": "1942-01-25",
+      "died": "2014-01-05",
+      "articleEn": "https://en.wikipedia.org/wiki/Eus%C3%A9bio",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%90%D7%90%D7%95%D7%96%D7%91%D7%99%D7%95",
+      "photo": {
+        "file": "eusebio.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eusebio_en_1973.jpg",
+        "author": "Panini",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q1023202",
+          "from": 1957,
+          "to": 1960
+        },
+        {
+          "team": "Q131499",
+          "from": 1960,
+          "to": 1975
+        },
+        {
+          "team": "Q267245",
+          "from": 1961,
+          "to": 1973
+        },
+        {
+          "team": "Q1133701",
+          "from": 1975,
+          "to": 1975
+        },
+        {
+          "team": "Q768253",
+          "from": 1975,
+          "to": 1975
+        },
+        {
+          "team": "Q13404889",
+          "from": 1975,
+          "to": 1976
+        },
+        {
+          "team": "Q688300",
+          "from": 1976,
+          "to": 1976
+        },
+        {
+          "team": "Q6492623",
+          "from": 1976,
+          "to": 1977
+        },
+        {
+          "team": "Q4475719",
+          "from": 1977,
+          "to": 1978
+        },
+        {
+          "team": "Q7009120",
+          "from": 1978,
+          "to": 1979
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1965
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q164521",
+      "slug": "george-best",
+      "nameEn": "George Best",
+      "nameHe": "ג'ורג' בסט",
+      "position": "FW",
+      "country": "NIR",
+      "born": "1946-05-22",
+      "died": "2005-11-25",
+      "articleEn": "https://en.wikipedia.org/wiki/George_Best",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%92%27%D7%95%D7%A8%D7%92%27_%D7%91%D7%A1%D7%98",
+      "photo": {
+        "file": "george-best.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:George_Best_(1976).jpg",
+        "author": "Hans Peters for Anefo",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      "career": [
+        {
+          "team": "Q18656",
+          "from": 1963,
+          "to": 1974
+        },
+        {
+          "team": "Q190978",
+          "from": 1964,
+          "to": 1977
+        },
+        {
+          "team": "Q5315710",
+          "from": 1974,
+          "to": 1974
+        },
+        {
+          "team": "Q4160534",
+          "from": 1974,
+          "to": 1974
+        },
+        {
+          "team": "Q18526",
+          "from": 1975,
+          "to": 1975
+        },
+        {
+          "team": "Q2254157",
+          "from": 1975,
+          "to": 1976
+        },
+        {
+          "team": "Q1156317",
+          "from": 1976,
+          "to": 1976
+        },
+        {
+          "team": "Q18708",
+          "from": 1976,
+          "to": 1977
+        },
+        {
+          "team": "Q1156317",
+          "from": 1977,
+          "to": 1978
+        },
+        {
+          "team": "Q6502565",
+          "from": 1978,
+          "to": 1979
+        },
+        {
+          "team": "Q192597",
+          "from": 1979,
+          "to": 1980
+        },
+        {
+          "team": "Q1095113",
+          "from": 1979,
+          "to": 1982
+        },
+        {
+          "team": "Q2049635",
+          "from": 1982,
+          "to": 1982
+        },
+        {
+          "team": "Q2164267",
+          "from": 1982,
+          "to": 1982
+        },
+        {
+          "team": "Q18524",
+          "from": 1983,
+          "to": 1983
+        },
+        {
+          "team": "Q19568",
+          "from": 1983,
+          "to": 1983
+        },
+        {
+          "team": "Q4245563",
+          "from": 1983,
+          "to": 1983
+        },
+        {
+          "team": "Q3997037",
+          "from": 1984,
+          "to": 1984
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1968
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q43744",
+      "slug": "gerd-muller",
+      "nameEn": "Gerd Müller",
+      "nameHe": "גרד מילר",
+      "position": "FW",
+      "country": "DE",
+      "born": "1945-11-03",
+      "died": "2021-08-15",
+      "articleEn": "https://en.wikipedia.org/wiki/Gerd_M%C3%BCller",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%92%D7%A8%D7%93_%D7%9E%D7%99%D7%9C%D7%A8",
+      "photo": {
+        "file": "gerd-muller.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gerd_M%C3%BCller_c1973_(cropped).jpg",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q828338",
+          "from": 1963,
+          "to": 1964
+        },
+        {
+          "team": "Q15789",
+          "from": 1964,
+          "to": 1979
+        },
+        {
+          "team": "Q43310",
+          "from": 1966,
+          "to": 1974
+        },
+        {
+          "team": "Q6502565",
+          "from": 1979,
+          "to": 1981
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1970
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q17163",
+      "slug": "johan-cruyff",
+      "nameEn": "Johan Cruyff",
+      "nameHe": "יוהאן קרויף",
+      "position": "FW",
+      "country": "NL",
+      "born": "1947-04-25",
+      "died": "2016-03-24",
+      "articleEn": "https://en.wikipedia.org/wiki/Johan_Cruyff",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%94%D7%90%D7%9F_%D7%A7%D7%A8%D7%95%D7%99%D7%A3",
+      "photo": {
+        "file": "johan-cruyff.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johan_Cruyff_in_trainingspak_Nederlands_Elftal_,_kop.jpg",
+        "author": "Nationaal Archief",
+        "license": "CC BY-SA 3.0 nl",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en"
+      },
+      "career": [
+        {
+          "team": "Q81888",
+          "from": 1964,
+          "to": 1973
+        },
+        {
+          "team": "Q47050",
+          "from": 1966,
+          "to": 1977
+        },
+        {
+          "team": "Q17228",
+          "from": 1973,
+          "to": 1976
+        },
+        {
+          "team": "Q7156",
+          "from": 1973,
+          "to": 1978
+        },
+        {
+          "team": "Q1156317",
+          "from": 1979,
+          "to": 1979
+        },
+        {
+          "team": "Q1190526",
+          "from": 1980,
+          "to": 1981
+        },
+        {
+          "team": "Q8823",
+          "from": 1981,
+          "to": 1981
+        },
+        {
+          "team": "Q81888",
+          "from": 1981,
+          "to": 1983
+        },
+        {
+          "team": "Q134241",
+          "from": 1983,
+          "to": 1984
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1971
+        },
+        {
+          "award": "Q166177",
+          "year": 1973
+        },
+        {
+          "award": "Q166177",
+          "year": 1974
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q210102",
+      "slug": "jairzinho",
+      "nameEn": "Jairzinho",
+      "nameHe": "ז'אירזיניו",
+      "position": "FW",
+      "country": "BR",
+      "born": "1944-12-25",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Jairzinho",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%96%27%D7%90%D7%99%D7%A8%D7%96%D7%99%D7%A0%D7%99%D7%95",
+      "photo": {
+        "file": "jairzinho.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jairzinho_1970s.jpg",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q80958",
+          "from": 1962,
+          "to": 1974
+        },
+        {
+          "team": "Q83459",
+          "from": 1963,
+          "to": 1982
+        },
+        {
+          "team": "Q132885",
+          "from": 1974,
+          "to": 1975
+        },
+        {
+          "team": "Q247731",
+          "from": 1975,
+          "to": 1975
+        },
+        {
+          "team": "Q188277",
+          "from": 1975,
+          "to": 1977
+        },
+        {
+          "team": "Q1458264",
+          "from": 1977,
+          "to": 1978
+        },
+        {
+          "team": "Q204675",
+          "from": 1977,
+          "to": 1977
+        },
+        {
+          "team": "Q2627402",
+          "from": 1978,
+          "to": 1979
+        },
+        {
+          "team": "Q3334769",
+          "from": 1979,
+          "to": 1980
+        },
+        {
+          "team": "Q127921",
+          "from": 1980,
+          "to": 1981
+        },
+        {
+          "team": "Q80958",
+          "from": 1981,
+          "to": 1982
+        },
+        {
+          "team": "Q2760357",
+          "from": 1982,
+          "to": 1983
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q187198",
+      "slug": "kenny-dalglish",
+      "nameEn": "Kenny Dalglish",
+      "nameHe": "קני דלגליש",
+      "position": "FW",
+      "country": "SCO",
+      "born": "1951-03-04",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Kenny_Dalglish",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A7%D7%A0%D7%99_%D7%93%D7%9C%D7%92%D7%9C%D7%99%D7%A9",
+      "photo": {
+        "file": "kenny-dalglish.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kenny_Dalglish_2009_Singapore.jpg",
+        "author": "Saw from Singapore",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "career": [
+        {
+          "team": "Q19593",
+          "from": 1969,
+          "to": 1977
+        },
+        {
+          "team": "Q34044",
+          "from": 1971,
+          "to": 1986
+        },
+        {
+          "team": "Q1130849",
+          "from": 1977,
+          "to": 1990
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q152871",
+      "slug": "karl-heinz-rummenigge",
+      "nameEn": "Karl-Heinz Rummenigge",
+      "nameHe": "קרל היינץ רומניגה",
+      "position": "FW",
+      "country": "DE",
+      "born": "1955-09-25",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Karl-Heinz_Rummenigge",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A7%D7%A8%D7%9C_%D7%94%D7%99%D7%99%D7%A0%D7%A5_%D7%A8%D7%95%D7%9E%D7%A0%D7%99%D7%92%D7%94",
+      "photo": {
+        "file": "karl-heinz-rummenigge.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-02-06_Rummenigge_0400.JPG",
+        "author": "Michael Lucan",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+      },
+      "career": [
+        {
+          "team": "Q15789",
+          "from": 1974,
+          "to": 1984
+        },
+        {
+          "team": "Q43310",
+          "from": 1976,
+          "to": 1986
+        },
+        {
+          "team": "Q631",
+          "from": 1984,
+          "to": 1987
+        },
+        {
+          "team": "Q219235",
+          "from": 1987,
+          "to": 1989
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1980
+        },
+        {
+          "award": "Q166177",
+          "year": 1981
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q180649",
+      "slug": "mario-kempes",
+      "nameEn": "Mario Kempes",
+      "nameHe": "מריו קמפס",
+      "position": "FW",
+      "country": "AR",
+      "born": "1954-07-15",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Mario_Kempes",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%9E%D7%A8%D7%99%D7%95_%D7%A7%D7%9E%D7%A4%D7%A1",
+      "photo": {
+        "file": "mario-kempes.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mario_Kempes_Argentina_v_Spain_19_July_2026-036_(cropped).jpg",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q1421829",
+          "from": 1970,
+          "to": 1973
+        },
+        {
+          "team": "Q79800",
+          "from": 1973,
+          "to": 1982
+        },
+        {
+          "team": "Q318307",
+          "from": 1974,
+          "to": 1976
+        },
+        {
+          "team": "Q10333",
+          "from": 1976,
+          "to": 1981
+        },
+        {
+          "team": "Q980573",
+          "from": 1981,
+          "to": 1982
+        },
+        {
+          "team": "Q10333",
+          "from": 1982,
+          "to": 1984
+        },
+        {
+          "team": "Q11963",
+          "from": 1984,
+          "to": 1986
+        },
+        {
+          "team": "Q686826",
+          "from": 1986,
+          "to": 1987
+        },
+        {
+          "team": "Q427491",
+          "from": 1987,
+          "to": 1990
+        },
+        {
+          "team": "Q690272",
+          "from": 1990,
+          "to": 1992
+        },
+        {
+          "team": "Q1630850",
+          "from": 1993,
+          "to": 1994
+        },
+        {
+          "team": "Q431679",
+          "from": 1995,
+          "to": 1995
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q17515",
+      "slug": "diego-maradona",
+      "nameEn": "Diego Maradona",
+      "nameHe": "דייגו מראדונה",
+      "position": "FW",
+      "country": "AR",
+      "born": "1960-10-30",
+      "died": "2020-11-25",
+      "articleEn": "https://en.wikipedia.org/wiki/Diego_Maradona",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%93%D7%99%D7%99%D7%92%D7%95_%D7%9E%D7%A8%D7%90%D7%93%D7%95%D7%A0%D7%94",
+      "photo": {
+        "file": "diego-maradona.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argentina_celebrando_copa_(cropped).jpg",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q220621",
+          "from": 1976,
+          "to": 1981
+        },
+        {
+          "team": "Q79800",
+          "from": 1977,
+          "to": 1994
+        },
+        {
+          "team": "Q170703",
+          "from": 1981,
+          "to": 1982
+        },
+        {
+          "team": "Q7156",
+          "from": 1982,
+          "to": 1984
+        },
+        {
+          "team": "Q2641",
+          "from": 1984,
+          "to": 1991
+        },
+        {
+          "team": "Q10329",
+          "from": 1992,
+          "to": 1993
+        },
+        {
+          "team": "Q221882",
+          "from": 1993,
+          "to": 1994
+        },
+        {
+          "team": "Q170703",
+          "from": 1995,
+          "to": 1997
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q178628",
+      "slug": "paolo-rossi",
+      "nameEn": "Paolo Rossi",
+      "nameHe": "פאולו רוסי",
+      "position": "FW",
+      "country": "IT",
+      "born": "1956-09-23",
+      "died": "2020-12-09",
+      "articleEn": "https://en.wikipedia.org/wiki/Paolo_Rossi",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A4%D7%90%D7%95%D7%9C%D7%95_%D7%A8%D7%95%D7%A1%D7%99",
+      "photo": {
+        "file": "paolo-rossi.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paolo_Rossi_Vicenza_(cropped).jpg",
+        "author": "Snake90 (uploader)",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q1422",
+          "from": 1973,
+          "to": 1975
+        },
+        {
+          "team": "Q1120838",
+          "from": 1975,
+          "to": 1976
+        },
+        {
+          "team": "Q8643",
+          "from": 1976,
+          "to": 1980
+        },
+        {
+          "team": "Q676899",
+          "from": 1977,
+          "to": 1986
+        },
+        {
+          "team": "Q16344",
+          "from": 1979,
+          "to": 1980
+        },
+        {
+          "team": "Q1422",
+          "from": 1981,
+          "to": 1985
+        },
+        {
+          "team": "Q1543",
+          "from": 1985,
+          "to": 1986
+        },
+        {
+          "team": "Q8639",
+          "from": 1986,
+          "to": 1987
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1982
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q483629",
+      "slug": "marco-van-basten",
+      "nameEn": "Marco van Basten",
+      "nameHe": "מרקו ואן באסטן",
+      "position": "FW",
+      "country": "NL",
+      "born": "1964-10-31",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Marco_van_Basten",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%9E%D7%A8%D7%A7%D7%95_%D7%95%D7%90%D7%9F_%D7%91%D7%90%D7%A1%D7%98%D7%9F",
+      "photo": {
+        "file": "marco-van-basten.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marco_van_Basten_(ca_2006).jpg",
+        "author": "Paul Blank - Postproduktie.nl",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+      },
+      "career": [
+        {
+          "team": "Q81888",
+          "from": 1981,
+          "to": 1987
+        },
+        {
+          "team": "Q47050",
+          "from": 1983,
+          "to": 1992
+        },
+        {
+          "team": "Q1543",
+          "from": 1987,
+          "to": 1995
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1988
+        },
+        {
+          "award": "Q166177",
+          "year": 1989
+        },
+        {
+          "award": "Q166177",
+          "year": 1992
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q173972",
+      "slug": "ruud-gullit",
+      "nameEn": "Ruud Gullit",
+      "nameHe": "רוד חוליט",
+      "position": "FW",
+      "country": "NL",
+      "born": "1962-09-01",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Ruud_Gullit",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A8%D7%95%D7%93_%D7%97%D7%95%D7%9C%D7%99%D7%98",
+      "photo": {
+        "file": "ruud-gullit.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Ruud_Gullit_-_240422_131911_(cropped).jpg",
+        "author": "Barcex",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q854141",
+          "from": 1979,
+          "to": 1982
+        },
+        {
+          "team": "Q47050",
+          "from": 1981,
+          "to": 1994
+        },
+        {
+          "team": "Q134241",
+          "from": 1982,
+          "to": 1985
+        },
+        {
+          "team": "Q11938",
+          "from": 1985,
+          "to": 1987
+        },
+        {
+          "team": "Q1543",
+          "from": 1987,
+          "to": 1993
+        },
+        {
+          "team": "Q1457",
+          "from": 1993,
+          "to": 1995
+        },
+        {
+          "team": "Q1543",
+          "from": 1994,
+          "to": 1994
+        },
+        {
+          "team": "Q9616",
+          "from": 1995,
+          "to": 1998
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1987
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q187125",
+      "slug": "hristo-stoichkov",
+      "nameEn": "Hristo Stoichkov",
+      "nameHe": "חריסטו סטויצ'קוב",
+      "position": "FW",
+      "country": "BG",
+      "born": "1966-02-08",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Hristo_Stoichkov",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%97%D7%A8%D7%99%D7%A1%D7%98%D7%95_%D7%A1%D7%98%D7%95%D7%99%D7%A6%27%D7%A7%D7%95%D7%91",
+      "photo": {
+        "file": "hristo-stoichkov.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stoichkov_in_2016.jpg",
+        "author": "Biser Todorov",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q2340450",
+          "from": 1982,
+          "to": 1984
+        },
+        {
+          "team": "Q136433",
+          "from": 1984,
+          "to": 1990
+        },
+        {
+          "team": "Q180845",
+          "from": 1986,
+          "to": 1999
+        },
+        {
+          "team": "Q17228",
+          "from": 1990,
+          "to": 1990
+        },
+        {
+          "team": "Q7156",
+          "from": 1990,
+          "to": 1995
+        },
+        {
+          "team": "Q2693",
+          "from": 1995,
+          "to": 1996
+        },
+        {
+          "team": "Q7156",
+          "from": 1996,
+          "to": 1998
+        },
+        {
+          "team": "Q136433",
+          "from": 1998,
+          "to": 1998
+        },
+        {
+          "team": "Q482764",
+          "from": 1998,
+          "to": 1998
+        },
+        {
+          "team": "Q844931",
+          "from": 1998,
+          "to": 1999
+        },
+        {
+          "team": "Q308683",
+          "from": 2000,
+          "to": 2002
+        },
+        {
+          "team": "Q238593",
+          "from": 2003,
+          "to": 2003
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1994
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q67964",
+      "slug": "roberto-baggio",
+      "nameEn": "Roberto Baggio",
+      "nameHe": "רוברטו באג'ו",
+      "position": "FW",
+      "country": "IT",
+      "born": "1967-02-18",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Roberto_Baggio",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A8%D7%95%D7%91%D7%A8%D7%98%D7%95_%D7%91%D7%90%D7%92%27%D7%95",
+      "photo": {
+        "file": "roberto-baggio.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%B1%D9%88%D8%A8%D8%B1%D8%AA%D9%88_%D8%A8%D8%A7%D8%AC%D9%88_(cropped).jpg",
+        "author": "AbolfaZl0990",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q2052",
+          "from": 1985,
+          "to": 1990
+        },
+        {
+          "team": "Q676899",
+          "from": 1988,
+          "to": 2004
+        },
+        {
+          "team": "Q1422",
+          "from": 1990,
+          "to": 1995
+        },
+        {
+          "team": "Q1543",
+          "from": 1995,
+          "to": 1997
+        },
+        {
+          "team": "Q1893",
+          "from": 1997,
+          "to": 1998
+        },
+        {
+          "team": "Q631",
+          "from": 1998,
+          "to": 2000
+        },
+        {
+          "team": "Q6651",
+          "from": 2000,
+          "to": 2004
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1993
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q178649",
+      "slug": "romario",
+      "nameEn": "Romário",
+      "nameHe": "רומאריו",
+      "position": "FW",
+      "country": "BR",
+      "born": "1966-01-29",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Rom%C3%A1rio",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A8%D7%95%D7%9E%D7%90%D7%A8%D7%99%D7%95",
+      "photo": {
+        "file": "romario.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senadores_da_57%C2%AA_Legislatura_(52689451805).jpg",
+        "author": "Agência Senado from Brasilia, Brazil",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "career": [
+        {
+          "team": "Q5014111",
+          "from": 1985,
+          "to": 1988
+        },
+        {
+          "team": "Q83459",
+          "from": 1987,
+          "to": 2005
+        },
+        {
+          "team": "Q11938",
+          "from": 1988,
+          "to": 1993
+        },
+        {
+          "team": "Q7156",
+          "from": 1993,
+          "to": 1995
+        },
+        {
+          "team": "Q17479",
+          "from": 1995,
+          "to": 1996
+        },
+        {
+          "team": "Q10333",
+          "from": 1996,
+          "to": 1997
+        },
+        {
+          "team": "Q17479",
+          "from": 1997,
+          "to": 1997
+        },
+        {
+          "team": "Q17479",
+          "from": 1998,
+          "to": 1999
+        },
+        {
+          "team": "Q5014111",
+          "from": 2000,
+          "to": 2002
+        },
+        {
+          "team": "Q80987",
+          "from": 2002,
+          "to": 2004
+        },
+        {
+          "team": "Q283545",
+          "from": 2003,
+          "to": 2003
+        },
+        {
+          "team": "Q5014111",
+          "from": 2005,
+          "to": 2006
+        },
+        {
+          "team": "Q6502565",
+          "from": 2006,
+          "to": 2006
+        },
+        {
+          "team": "Q354059",
+          "from": 2006,
+          "to": 2006
+        },
+        {
+          "team": "Q5014111",
+          "from": 2007,
+          "to": 2007
+        },
+        {
+          "team": "Q463147",
+          "from": 2009,
+          "to": 2009
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q173139",
+      "slug": "george-weah",
+      "nameEn": "George Weah",
+      "nameHe": "ג'ורג' ואה",
+      "position": "FW",
+      "country": "LR",
+      "born": "1966-10-01",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/George_Weah",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%92%27%D7%95%D7%A8%D7%92%27_%D7%95%D7%90%D7%94",
+      "photo": {
+        "file": "george-weah.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:George_Weah_in_2019_(cropped)_mod-2.jpg",
+        "author": "U.S. Embassy in Monrovia, derivative work: Boros.i",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q123344580",
+          "from": 1984,
+          "to": 1985
+        },
+        {
+          "team": "Q2574668",
+          "from": 1985,
+          "to": 1986
+        },
+        {
+          "team": "Q2927344",
+          "from": 1986,
+          "to": 1987
+        },
+        {
+          "team": "Q387301",
+          "from": 1986,
+          "to": 2003
+        },
+        {
+          "team": "Q1324370",
+          "from": 1987,
+          "to": 1988
+        },
+        {
+          "team": "Q180305",
+          "from": 1988,
+          "to": 1992
+        },
+        {
+          "team": "Q483020",
+          "from": 1992,
+          "to": 1995
+        },
+        {
+          "team": "Q1543",
+          "from": 1995,
+          "to": 2000
+        },
+        {
+          "team": "Q9616",
+          "from": 2000,
+          "to": 2000
+        },
+        {
+          "team": "Q50602",
+          "from": 2000,
+          "to": 2000
+        },
+        {
+          "team": "Q132885",
+          "from": 2000,
+          "to": 2001
+        },
+        {
+          "team": "Q429630",
+          "from": 2001,
+          "to": 2003
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1995
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q170328",
+      "slug": "eric-cantona",
+      "nameEn": "Eric Cantona",
+      "nameHe": "אריק קאנטונה",
+      "position": "FW",
+      "country": "FR",
+      "born": "1966-05-24",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Eric_Cantona",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%99%D7%A7_%D7%A7%D7%90%D7%A0%D7%98%D7%95%D7%A0%D7%94",
+      "photo": {
+        "file": "eric-cantona.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eric_Cantona_Cannes_2009.jpg",
+        "author": "Georges Biard",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "career": [
+        {
+          "team": "Q182876",
+          "from": 1983,
+          "to": 1988
+        },
+        {
+          "team": "Q1132418",
+          "from": 1985,
+          "to": 1986
+        },
+        {
+          "team": "Q47774",
+          "from": 1987,
+          "to": 1995
+        },
+        {
+          "team": "Q132885",
+          "from": 1988,
+          "to": 1989
+        },
+        {
+          "team": "Q172476",
+          "from": 1989,
+          "to": 1989
+        },
+        {
+          "team": "Q19513",
+          "from": 1989,
+          "to": 1990
+        },
+        {
+          "team": "Q132885",
+          "from": 1990,
+          "to": 1991
+        },
+        {
+          "team": "Q730809",
+          "from": 1991,
+          "to": 1991
+        },
+        {
+          "team": "Q1128631",
+          "from": 1992,
+          "to": 1992
+        },
+        {
+          "team": "Q18656",
+          "from": 1992,
+          "to": 1997
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q529207",
+      "slug": "ronaldo",
+      "nameEn": "Ronaldo",
+      "nameHe": "רונאלדו",
+      "position": "FW",
+      "country": "BR",
+      "born": "1976-09-18",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Ronaldo_%28Brazilian_footballer%29",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A8%D7%95%D7%A0%D7%90%D7%9C%D7%93%D7%95",
+      "photo": {
+        "file": "ronaldo.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:051119SMcC0014.jpg",
+        "author": "Web Summit",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "career": [
+        {
+          "team": "Q188277",
+          "from": 1993,
+          "to": 1994
+        },
+        {
+          "team": "Q11938",
+          "from": 1994,
+          "to": 1996
+        },
+        {
+          "team": "Q83459",
+          "from": 1994,
+          "to": 2011
+        },
+        {
+          "team": "Q7156",
+          "from": 1996,
+          "to": 1997
+        },
+        {
+          "team": "Q631",
+          "from": 1997,
+          "to": 2002
+        },
+        {
+          "team": "Q8682",
+          "from": 2002,
+          "to": 2007
+        },
+        {
+          "team": "Q1543",
+          "from": 2007,
+          "to": 2008
+        },
+        {
+          "team": "Q35933",
+          "from": 2009,
+          "to": 2011
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 1997
+        },
+        {
+          "award": "Q166177",
+          "year": 2002
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q185389",
+      "slug": "dennis-bergkamp",
+      "nameEn": "Dennis Bergkamp",
+      "nameHe": "דניס ברגקאמפ",
+      "position": "FW",
+      "country": "NL",
+      "born": "1969-05-10",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Dennis_Bergkamp",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%93%D7%A0%D7%99%D7%A1_%D7%91%D7%A8%D7%92%D7%A7%D7%90%D7%9E%D7%A4",
+      "photo": {
+        "file": "dennis-bergkamp.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dennis_Bergkamp_2014_(cropped).jpg",
+        "author": "Kieran Clarke",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "career": [
+        {
+          "team": "Q81888",
+          "from": 1986,
+          "to": 1993
+        },
+        {
+          "team": "Q47050",
+          "from": 1990,
+          "to": 2000
+        },
+        {
+          "team": "Q631",
+          "from": 1993,
+          "to": 1995
+        },
+        {
+          "team": "Q9617",
+          "from": 1995,
+          "to": 2006
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q170376",
+      "slug": "gabriel-batistuta",
+      "nameEn": "Gabriel Batistuta",
+      "nameHe": "גבריאל בטיסטוטה",
+      "position": "FW",
+      "country": "AR",
+      "born": "1969-02-01",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Gabriel_Batistuta",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%92%D7%91%D7%A8%D7%99%D7%90%D7%9C_%D7%91%D7%98%D7%99%D7%A1%D7%98%D7%95%D7%98%D7%94",
+      "photo": {
+        "file": "gabriel-batistuta.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gabriel_batistuta.jpg",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "licenseUrl": null
+      },
+      "career": [
+        {
+          "team": "Q221882",
+          "from": 1988,
+          "to": 1989
+        },
+        {
+          "team": "Q980573",
+          "from": 1989,
+          "to": 1990
+        },
+        {
+          "team": "Q170703",
+          "from": 1990,
+          "to": 1991
+        },
+        {
+          "team": "Q2052",
+          "from": 1991,
+          "to": 2000
+        },
+        {
+          "team": "Q79800",
+          "from": 1991,
+          "to": 2002
+        },
+        {
+          "team": "Q2739",
+          "from": 2000,
+          "to": 2003
+        },
+        {
+          "team": "Q631",
+          "from": 2003,
+          "to": 2003
+        },
+        {
+          "team": "Q283760",
+          "from": 2003,
+          "to": 2005
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q11576",
+      "slug": "raul-gonzalez",
+      "nameEn": "Raúl",
+      "nameHe": "ראול",
+      "position": "FW",
+      "country": "ES",
+      "born": "1977-06-27",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Gonz%C3%A1lez",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A8%D7%90%D7%95%D7%9C_%28%D7%9B%D7%93%D7%95%D7%A8%D7%92%D7%9C%D7%9F%29",
+      "photo": {
+        "file": "raul-gonzalez.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raul_Gonzalez_2012_2.jpg",
+        "author": "Doha Stadium Plus Qatar",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "career": [
+        {
+          "team": "Q8682",
+          "from": 1994,
+          "to": 2010
+        },
+        {
+          "team": "Q42267",
+          "from": 1996,
+          "to": 2006
+        },
+        {
+          "team": "Q32494",
+          "from": 2010,
+          "to": 2012
+        },
+        {
+          "team": "Q283545",
+          "from": 2012,
+          "to": 2014
+        },
+        {
+          "team": "Q646135",
+          "from": 2014,
+          "to": 2015
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q624",
+      "slug": "alessandro-del-piero",
+      "nameEn": "Alessandro Del Piero",
+      "nameHe": "אלסנדרו דל פיירו",
+      "position": "FW",
+      "country": "IT",
+      "born": "1974-11-09",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Alessandro_Del_Piero",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%A1%D7%A0%D7%93%D7%A8%D7%95_%D7%93%D7%9C_%D7%A4%D7%99%D7%99%D7%A8%D7%95",
+      "photo": {
+        "file": "alessandro-del-piero.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alessandro_Del_Piero,_New_York_NY_2015.jpg",
+        "author": "Retouched by Blackcat",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      "career": [
+        {
+          "team": "Q8428",
+          "from": 1991,
+          "to": 1993
+        },
+        {
+          "team": "Q1422",
+          "from": 1993,
+          "to": 2012
+        },
+        {
+          "team": "Q676899",
+          "from": 1995,
+          "to": 2008
+        },
+        {
+          "team": "Q330143",
+          "from": 2012,
+          "to": 2014
+        },
+        {
+          "team": "Q16838244",
+          "from": 2014,
+          "to": 2014
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q20110",
+      "slug": "francesco-totti",
+      "nameEn": "Francesco Totti",
+      "nameHe": "פרנצ'סקו טוטי",
+      "position": "FW",
+      "country": "IT",
+      "born": "1976-09-27",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Francesco_Totti",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A4%D7%A8%D7%A0%D7%A6%27%D7%A1%D7%A7%D7%95_%D7%98%D7%95%D7%98%D7%99",
+      "photo": {
+        "file": "francesco-totti.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Francesco_Totti_Vicario_(crop).jpg",
+        "author": "Roberto Vicario, derivative work: Clarus The Dogcow",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "career": [
+        {
+          "team": "Q2739",
+          "from": 1993,
+          "to": 2017
+        },
+        {
+          "team": "Q676899",
+          "from": 1998,
+          "to": 2006
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q45901",
+      "slug": "thierry-henry",
+      "nameEn": "Thierry Henry",
+      "nameHe": "תיירי הנרי",
+      "position": "FW",
+      "country": "FR",
+      "born": "1977-08-17",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Thierry_Henry",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%AA%D7%99%D7%99%D7%A8%D7%99_%D7%94%D7%A0%D7%A8%D7%99",
+      "photo": {
+        "file": "thierry-henry.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thierry_Henry_(51649035951)_(cropped).jpg",
+        "author": "Web Summit",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "career": [
+        {
+          "team": "Q180305",
+          "from": 1994,
+          "to": 1999
+        },
+        {
+          "team": "Q47774",
+          "from": 1997,
+          "to": 2010
+        },
+        {
+          "team": "Q1422",
+          "from": 1999,
+          "to": 1999
+        },
+        {
+          "team": "Q9617",
+          "from": 1999,
+          "to": 2007
+        },
+        {
+          "team": "Q7156",
+          "from": 2007,
+          "to": 2010
+        },
+        {
+          "team": "Q204220",
+          "from": 2010,
+          "to": 2014
+        },
+        {
+          "team": "Q9617",
+          "from": 2012,
+          "to": 2012
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q41244",
+      "slug": "andriy-shevchenko",
+      "nameEn": "Andriy Shevchenko",
+      "nameHe": "אנדריי שבצ'נקו",
+      "position": "FW",
+      "country": "UA",
+      "born": "1976-09-29",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Andriy_Shevchenko",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%90%D7%A0%D7%93%D7%A8%D7%99%D7%99_%D7%A9%D7%91%D7%A6%27%D7%A0%D7%A7%D7%95",
+      "photo": {
+        "file": "andriy-shevchenko.png",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BD%D0%B4%D1%80%D1%96%D0%B9_%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%BE_2024_(cropped).png",
+        "author": "Міністерство молоді та спорту України",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "career": [
+        {
+          "team": "Q179075",
+          "from": 1994,
+          "to": 1999
+        },
+        {
+          "team": "Q170403",
+          "from": 1995,
+          "to": 2012
+        },
+        {
+          "team": "Q1543",
+          "from": 1999,
+          "to": 2006
+        },
+        {
+          "team": "Q9616",
+          "from": 2006,
+          "to": 2009
+        },
+        {
+          "team": "Q1543",
+          "from": 2008,
+          "to": 2009
+        },
+        {
+          "team": "Q179075",
+          "from": 2009,
+          "to": 2012
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 2004
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q1255625",
+      "slug": "samuel-etoo",
+      "nameEn": "Samuel Eto'o",
+      "nameHe": "סמואל אטו",
+      "position": "FW",
+      "country": "CM",
+      "born": "1981-03-10",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Samuel_Eto%27o",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A1%D7%9E%D7%95%D7%90%D7%9C_%D7%90%D7%98%D7%95",
+      "photo": {
+        "file": "samuel-etoo.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sammuel_Eto%27o_Fils_02.jpg",
+        "author": "BACHELOR45",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q856119",
+          "from": 1997,
+          "to": 1998
+        },
+        {
+          "team": "Q8682",
+          "from": 1997,
+          "to": 2000
+        },
+        {
+          "team": "Q175309",
+          "from": 1997,
+          "to": 2014
+        },
+        {
+          "team": "Q8780",
+          "from": 1999,
+          "to": 1999
+        },
+        {
+          "team": "Q8835",
+          "from": 2000,
+          "to": 2004
+        },
+        {
+          "team": "Q7156",
+          "from": 2004,
+          "to": 2009
+        },
+        {
+          "team": "Q631",
+          "from": 2009,
+          "to": 2011
+        },
+        {
+          "team": "Q19353",
+          "from": 2011,
+          "to": 2013
+        },
+        {
+          "team": "Q9616",
+          "from": 2013,
+          "to": 2014
+        },
+        {
+          "team": "Q5794",
+          "from": 2014,
+          "to": 2015
+        },
+        {
+          "team": "Q1457",
+          "from": 2015,
+          "to": 2015
+        },
+        {
+          "team": "Q43710",
+          "from": 2015,
+          "to": 2018
+        },
+        {
+          "team": "Q513840",
+          "from": 2018,
+          "to": 2018
+        },
+        {
+          "team": "Q1051203",
+          "from": 2018,
+          "to": 2019
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q48892",
+      "slug": "didier-drogba",
+      "nameEn": "Didier Drogba",
+      "nameHe": "דידייה דרוגבה",
+      "position": "FW",
+      "country": "CI",
+      "born": "1978-03-11",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Didier_Drogba",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%93%D7%99%D7%93%D7%99%D7%99%D7%94_%D7%93%D7%A8%D7%95%D7%92%D7%91%D7%94",
+      "photo": {
+        "file": "didier-drogba.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Didier_Drogba_(2019)_(cropped).jpg",
+        "author": "Y.Leclercq©",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q210864",
+          "from": 1998,
+          "to": 2002
+        },
+        {
+          "team": "Q459148",
+          "from": 2002,
+          "to": 2003
+        },
+        {
+          "team": "Q175145",
+          "from": 2002,
+          "to": 2014
+        },
+        {
+          "team": "Q132885",
+          "from": 2003,
+          "to": 2004
+        },
+        {
+          "team": "Q9616",
+          "from": 2004,
+          "to": 2012
+        },
+        {
+          "team": "Q725367",
+          "from": 2012,
+          "to": 2013
+        },
+        {
+          "team": "Q495299",
+          "from": 2013,
+          "to": 2014
+        },
+        {
+          "team": "Q9616",
+          "from": 2014,
+          "to": 2015
+        },
+        {
+          "team": "Q167615",
+          "from": 2015,
+          "to": 2016
+        },
+        {
+          "team": "Q111516",
+          "from": 2017,
+          "to": 2018
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q46896",
+      "slug": "zlatan-ibrahimovic",
+      "nameEn": "Zlatan Ibrahimović",
+      "nameHe": "זלאטן איברהימוביץ'",
+      "position": "FW",
+      "country": "SE",
+      "born": "1981-10-03",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Zlatan_Ibrahimovi%C4%87",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%96%D7%9C%D7%90%D7%98%D7%9F_%D7%90%D7%99%D7%91%D7%A8%D7%94%D7%99%D7%9E%D7%95%D7%91%D7%99%D7%A5%27",
+      "photo": {
+        "file": "zlatan-ibrahimovic.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zlatan_Ibrahimovi%C4%87_nyc.jpg",
+        "author": "Colleen Sturtevant",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q204881",
+          "from": 1999,
+          "to": 2001
+        },
+        {
+          "team": "Q81888",
+          "from": 2000,
+          "to": 2004
+        },
+        {
+          "team": "Q160826",
+          "from": 2001,
+          "to": 2023
+        },
+        {
+          "team": "Q1422",
+          "from": 2004,
+          "to": 2006
+        },
+        {
+          "team": "Q631",
+          "from": 2006,
+          "to": 2009
+        },
+        {
+          "team": "Q7156",
+          "from": 2009,
+          "to": 2010
+        },
+        {
+          "team": "Q1543",
+          "from": 2010,
+          "to": 2012
+        },
+        {
+          "team": "Q483020",
+          "from": 2012,
+          "to": 2016
+        },
+        {
+          "team": "Q18656",
+          "from": 2016,
+          "to": 2018
+        },
+        {
+          "team": "Q204357",
+          "from": 2018,
+          "to": 2019
+        },
+        {
+          "team": "Q1543",
+          "from": 2020,
+          "to": 2023
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q969725",
+      "slug": "harry-kane",
+      "nameEn": "Harry Kane",
+      "nameHe": "הארי קיין",
+      "position": "FW",
+      "country": "ENG",
+      "born": "1993-07-28",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Harry_Kane",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%94%D7%90%D7%A8%D7%99_%D7%A7%D7%99%D7%99%D7%9F",
+      "photo": {
+        "file": "harry-kane.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-219_(cropped).jpg",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q18741",
+          "from": 2009,
+          "to": 2023
+        },
+        {
+          "team": "Q19595",
+          "from": 2011,
+          "to": 2011
+        },
+        {
+          "team": "Q19487",
+          "from": 2012,
+          "to": 2012
+        },
+        {
+          "team": "Q18721",
+          "from": 2012,
+          "to": 2013
+        },
+        {
+          "team": "Q19481",
+          "from": 2013,
+          "to": 2013
+        },
+        {
+          "team": "Q47762",
+          "from": 2015,
+          "to": null
+        },
+        {
+          "team": "Q15789",
+          "from": 2023,
+          "to": null
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q615",
+      "slug": "lionel-messi",
+      "nameEn": "Lionel Messi",
+      "nameHe": "ליונל מסי",
+      "position": "FW",
+      "country": "AR",
+      "born": "1987-06-24",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Lionel_Messi",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%9C%D7%99%D7%95%D7%A0%D7%9C_%D7%9E%D7%A1%D7%99",
+      "photo": {
+        "file": "lionel-messi.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q7156",
+          "from": 2004,
+          "to": 2021
+        },
+        {
+          "team": "Q79800",
+          "from": 2005,
+          "to": 2026
+        },
+        {
+          "team": "Q483020",
+          "from": 2021,
+          "to": 2023
+        },
+        {
+          "team": "Q16844931",
+          "from": 2023,
+          "to": null
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 2009
+        },
+        {
+          "award": "Q166177",
+          "year": 2010
+        },
+        {
+          "award": "Q166177",
+          "year": 2011
+        },
+        {
+          "award": "Q166177",
+          "year": 2012
+        },
+        {
+          "award": "Q166177",
+          "year": 2015
+        },
+        {
+          "award": "Q166177",
+          "year": 2019
+        },
+        {
+          "award": "Q166177",
+          "year": 2021
+        },
+        {
+          "award": "Q166177",
+          "year": 2023
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q11571",
+      "slug": "cristiano-ronaldo",
+      "nameEn": "Cristiano Ronaldo",
+      "nameHe": "כריסטיאנו רונאלדו",
+      "position": "FW",
+      "country": "PT",
+      "born": "1985-02-05",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%9B%D7%A8%D7%99%D7%A1%D7%98%D7%99%D7%90%D7%A0%D7%95_%D7%A8%D7%95%D7%A0%D7%90%D7%9C%D7%93%D7%95",
+      "photo": {
+        "file": "cristiano-ronaldo.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q75729",
+          "from": 2002,
+          "to": 2003
+        },
+        {
+          "team": "Q18656",
+          "from": 2003,
+          "to": 2009
+        },
+        {
+          "team": "Q267245",
+          "from": 2003,
+          "to": 2026
+        },
+        {
+          "team": "Q8682",
+          "from": 2009,
+          "to": 2018
+        },
+        {
+          "team": "Q1422",
+          "from": 2018,
+          "to": 2021
+        },
+        {
+          "team": "Q18656",
+          "from": 2021,
+          "to": 2022
+        },
+        {
+          "team": "Q482764",
+          "from": 2023,
+          "to": null
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 2008
+        },
+        {
+          "award": "Q166177",
+          "year": 2013
+        },
+        {
+          "award": "Q166177",
+          "year": 2014
+        },
+        {
+          "award": "Q166177",
+          "year": 2016
+        },
+        {
+          "award": "Q166177",
+          "year": 2017
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q142794",
+      "slug": "neymar",
+      "nameEn": "Neymar",
+      "nameHe": "ניימאר",
+      "position": "FW",
+      "country": "BR",
+      "born": "1992-02-05",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Neymar",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A0%D7%99%D7%99%D7%9E%D7%90%D7%A8",
+      "photo": {
+        "file": "neymar.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q80955",
+          "from": 2009,
+          "to": 2013
+        },
+        {
+          "team": "Q83459",
+          "from": 2010,
+          "to": 2026
+        },
+        {
+          "team": "Q7156",
+          "from": 2013,
+          "to": 2017
+        },
+        {
+          "team": "Q483020",
+          "from": 2017,
+          "to": 2023
+        },
+        {
+          "team": "Q73965",
+          "from": 2023,
+          "to": 2025
+        },
+        {
+          "team": "Q80955",
+          "from": 2025,
+          "to": null
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q26517",
+      "slug": "luis-suarez",
+      "nameEn": "Luis Suárez",
+      "nameHe": "לואיס סוארס",
+      "position": "FW",
+      "country": "UY",
+      "born": "1987-01-24",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Luis_Su%C3%A1rez_%28Uruguayan_footballer%29",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%9C%D7%95%D7%90%D7%99%D7%A1_%D7%90%D7%9C%D7%91%D7%A8%D7%98%D7%95_%D7%A1%D7%95%D7%90%D7%A8%D7%A1",
+      "photo": {
+        "file": "luis-suarez.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luis_Su%C3%A1rez_NE_Revolution_Inter_Miami_7.9.25-053_(cropped).jpg",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q499616",
+          "from": 2005,
+          "to": 2006
+        },
+        {
+          "team": "Q24711",
+          "from": 2006,
+          "to": 2007
+        },
+        {
+          "team": "Q81888",
+          "from": 2007,
+          "to": 2011
+        },
+        {
+          "team": "Q134916",
+          "from": 2007,
+          "to": 2024
+        },
+        {
+          "team": "Q1130849",
+          "from": 2011,
+          "to": 2014
+        },
+        {
+          "team": "Q7156",
+          "from": 2014,
+          "to": 2020
+        },
+        {
+          "team": "Q8701",
+          "from": 2020,
+          "to": 2022
+        },
+        {
+          "team": "Q499616",
+          "from": 2022,
+          "to": 2022
+        },
+        {
+          "team": "Q221695",
+          "from": 2023,
+          "to": 2023
+        },
+        {
+          "team": "Q16844931",
+          "from": 2024,
+          "to": null
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q151269",
+      "slug": "robert-lewandowski",
+      "nameEn": "Robert Lewandowski",
+      "nameHe": "רוברט לבנדובסקי",
+      "position": "FW",
+      "country": "PL",
+      "born": "1988-08-21",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A8%D7%95%D7%91%D7%A8%D7%98_%D7%9C%D7%91%D7%A0%D7%93%D7%95%D7%91%D7%A1%D7%A7%D7%99",
+      "photo": {
+        "file": "robert-lewandowski.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q217977",
+          "from": 2006,
+          "to": 2008
+        },
+        {
+          "team": "Q52942",
+          "from": 2008,
+          "to": 2010
+        },
+        {
+          "team": "Q166196",
+          "from": 2008,
+          "to": null
+        },
+        {
+          "team": "Q41420",
+          "from": 2010,
+          "to": 2014
+        },
+        {
+          "team": "Q15789",
+          "from": 2014,
+          "to": 2022
+        },
+        {
+          "team": "Q7156",
+          "from": 2022,
+          "to": 2026
+        },
+        {
+          "team": "Q308683",
+          "from": 2026,
+          "to": null
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q1912",
+      "slug": "karim-benzema",
+      "nameEn": "Karim Benzema",
+      "nameHe": "כרים בנזמה",
+      "position": "FW",
+      "country": "FR",
+      "born": "1987-12-19",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Karim_Benzema",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%9B%D7%A8%D7%99%D7%9D_%D7%91%D7%A0%D7%96%D7%9E%D7%94",
+      "photo": {
+        "file": "karim-benzema.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karim_Benzema_during_an_interview_in_2021_(2)_(cropped).jpg",
+        "author": "Real Madrid YouTube channel",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "career": [
+        {
+          "team": "Q704",
+          "from": 2004,
+          "to": 2009
+        },
+        {
+          "team": "Q47774",
+          "from": 2007,
+          "to": 2022
+        },
+        {
+          "team": "Q8682",
+          "from": 2009,
+          "to": 2023
+        },
+        {
+          "team": "Q309480",
+          "from": 2023,
+          "to": 2026
+        },
+        {
+          "team": "Q73965",
+          "from": 2026,
+          "to": 2026
+        }
+      ],
+      "awards": [
+        {
+          "award": "Q166177",
+          "year": 2022
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q1354960",
+      "slug": "mohamed-salah",
+      "nameEn": "Mohamed Salah",
+      "nameHe": "מוחמד סלאח",
+      "position": "FW",
+      "country": "EG",
+      "born": "1992-06-15",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Mohamed_Salah",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%9E%D7%95%D7%97%D7%9E%D7%93_%D7%A1%D7%9C%D7%90%D7%97",
+      "photo": {
+        "file": "mohamed-salah.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_(cropped).jpg",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q2073915",
+          "from": 2010,
+          "to": 2012
+        },
+        {
+          "team": "Q28089",
+          "from": 2011,
+          "to": null
+        },
+        {
+          "team": "Q189671",
+          "from": 2012,
+          "to": 2014
+        },
+        {
+          "team": "Q9616",
+          "from": 2014,
+          "to": 2015
+        },
+        {
+          "team": "Q2052",
+          "from": 2015,
+          "to": 2015
+        },
+        {
+          "team": "Q2739",
+          "from": 2015,
+          "to": 2017
+        },
+        {
+          "team": "Q1130849",
+          "from": 2017,
+          "to": 2026
+        },
+        {
+          "team": "Q192641",
+          "from": 2026,
+          "to": null
+        }
+      ],
+      "awards": []
+    },
+    {
+      "wikidataId": "Q21621995",
+      "slug": "kylian-mbappe",
+      "nameEn": "Kylian Mbappé",
+      "nameHe": "קיליאן אמבפה",
+      "position": "FW",
+      "country": "FR",
+      "born": "1998-12-20",
+      "died": null,
+      "articleEn": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9",
+      "articleHe": "https://he.wikipedia.org/wiki/%D7%A7%D7%99%D7%9C%D7%99%D7%90%D7%9F_%D7%90%D7%9E%D7%91%D7%A4%D7%94",
+      "photo": {
+        "file": "kylian-mbappe.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "career": [
+        {
+          "team": "Q180305",
+          "from": 2015,
+          "to": 2018
+        },
+        {
+          "team": "Q483020",
+          "from": 2017,
+          "to": 2024
+        },
+        {
+          "team": "Q47774",
+          "from": 2017,
+          "to": null
+        },
+        {
+          "team": "Q8682",
+          "from": 2024,
+          "to": null
+        }
+      ],
+      "awards": []
+    }
+  ]
+}

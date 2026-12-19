@@ -2,7 +2,11 @@
 
 ## Media
 
-The site has no photos yet. Every photo will come from Wikimedia Commons or another source under a Creative Commons licence, and will be shown with its author and licence. The full list will be on `/credits`. Videos will be embedded from official YouTube channels and not hosted here.
+Player photos come from Wikimedia Commons, under Creative Commons licences or in the public domain, and are scaled down. Each is shown with its author, source and licence, and all of them are listed on `/credits` and in [data/players.json](data/players.json). The MIT licence of this repository does not cover the photos.
+
+## Facts
+
+Names, dates and careers come from [Wikidata](https://www.wikidata.org/) (CC0). Corrections and the Ballon d'Or winners are in [data/selection.json](data/selection.json).
 
 ## Fonts
 

@@ -38,6 +38,16 @@ dotnet test
 
 Docker must be running: the membership tests start a throwaway MySQL 8.4 with Testcontainers and run the real migrations.
 
+## Player data
+
+`data/selection.json` is the hand-written part: the 100 players, Hebrew names Wikidata lacks, corrections and award winners. The importer adds birth dates, careers and photos from Wikidata and Wikimedia Commons, refuses photos without a free licence, and reports every gap:
+
+```bash
+dotnet run --project tools/LegendsCircle.Importer
+```
+
+The result is committed, so the site never calls Wikimedia at run time. On startup the app loads the file into MySQL if it changed.
+
 ## Layout
 
 ```text
@@ -45,6 +55,9 @@ src/
   LegendsCircle.Web     pages, layout, localization, /admin (planned)
   LegendsCircle.Core    domain types and interfaces
   LegendsCircle.Data    MySQL access and the migrator
+tools/
+  LegendsCircle.Importer  builds data/players.json and the photos
+data/                   the player selection and the imported snapshot
 db/
   migrations/           numbered table scripts, run once
   procedures/           stored procedures, re-created on every deploy
@@ -56,7 +69,7 @@ tests/
 
 1. Infrastructure and design system ✅
 2. Public site, registration and sign-in ✅
-3. Players directory and import from Wikidata and Wikimedia Commons
+3. Players directory and import from Wikidata and Wikimedia Commons ✅
 4. Member area: experiences with a 3D globe, partners, benefits, journal
 5. Bookings, waiting lists and notifications
 6. Donations with Stripe test mode

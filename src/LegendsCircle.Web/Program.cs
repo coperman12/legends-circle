@@ -4,8 +4,10 @@ using LegendsCircle.Core.Data;
 using LegendsCircle.Core.Email;
 using LegendsCircle.Core.Localization;
 using LegendsCircle.Core.Members;
+using LegendsCircle.Core.Players;
 using LegendsCircle.Data;
 using LegendsCircle.Data.Identity;
+using LegendsCircle.Data.Players;
 using LegendsCircle.Web;
 using LegendsCircle.Web.Infrastructure;
 using Microsoft.AspNetCore.DataProtection;
@@ -52,6 +54,9 @@ else
 }
 
 builder.Services.AddSingleton<IContactRequestRepository, ContactRequestRepository>();
+builder.Services.AddSingleton<IPlayerDirectory, PlayerDirectory>();
+builder.Services.AddSingleton<PlayerSnapshotLoader>();
+builder.Services.AddSingleton(TimeProvider.System);
 
 // Members: Identity over the Dapper stores, email is the user name.
 builder.Services
@@ -124,6 +129,7 @@ var app = builder.Build();
 if (hasDatabase && app.Configuration.GetValue("Database:MigrateOnStartup", true))
 {
     DatabaseMigrator.Migrate(connectionString!, app.Logger);
+    await app.Services.GetRequiredService<PlayerSnapshotLoader>().LoadAsync();
 }
 
 if (!app.Environment.IsDevelopment())

@@ -1,0 +1,70 @@
+@page "/legends/{slug}"
+@using LegendsCircle.Core.Players
+@model LegendsCircle.Web.Pages.Legends.PlayerModel
+@{
+    var player = Model.Player;
+    var name = player.Name(Model.Culture);
+    ViewData["Title"] = name;
+}
+
+<section class="hero hero--compact">
+    <div class="container hero__inner player-hero">
+        @if (player.PhotoFile is not null)
+        {
+            <figure class="player-hero__photo">
+                <img src="/media/players/@player.PhotoFile" alt="@name" />
+                <figcaption><partial name="_PhotoCredit" model="(PlayerCard)player" /></figcaption>
+            </figure>
+        }
+        <div>
+            <p class="eyebrow eyebrow--gold">@T["Position." + player.Position] · @player.Country(Model.Culture)</p>
+            <h1 class="display">@name</h1>
+            <dl class="player-facts">
+                <div><dt>@T["Player.Born"]</dt><dd>@player.Born.ToString("d MMMM yyyy")</dd></div>
+                @if (player.Died is { } died)
+                {
+                    <div><dt>@T["Player.Died"]</dt><dd>@died.ToString("d MMMM yyyy")</dd></div>
+                }
+                @if (player.Awards.Count > 0)
+                {
+                    <div><dt>@player.Awards[0].Name(Model.Culture)</dt><dd>@string.Join(", ", player.Awards.Select(a => a.Year))</dd></div>
+                }
+            </dl>
+        </div>
+    </div>
+</section>
+
+<section class="section section--tight">
+    <div class="container container--narrow">
+        <h2>@T["Player.Career"]</h2>
+        @if (Model.IsMember)
+        {
+            @foreach (var group in player.Career.GroupBy(c => c.IsNational))
+            {
+                <h3>@T[group.Key ? "Player.National" : "Player.Clubs"]</h3>
+                <ol class="career">
+                    @foreach (var row in group)
+                    {
+                        <li><span class="career__years" dir="ltr">@LegendsCircle.Web.Pages.Legends.PlayerModel.Years(row)</span> @row.Name(Model.Culture)</li>
+                    }
+                </ol>
+            }
+        }
+        else
+        {
+            <div class="card locked">
+                <p>@T["Player.Locked"]</p>
+                <div class="button-row">
+                    <a class="btn btn--gold" href="/account/register">@T["Home.CtaJoin"]</a>
+                    <a class="btn btn--outline" href="/account/login?returnUrl=/legends/@player.Slug">@T["Nav.Login"]</a>
+                </div>
+            </div>
+        }
+        <p class="source-note">
+            @T["Player.Source"]
+            <a href="https://www.wikidata.org/wiki/@player.WikidataId" rel="noopener">Wikidata</a> ·
+            <a href="@Model.ArticleUrl" rel="noopener">@T["Player.Wikipedia"]</a>
+        </p>
+        <p><a href="/legends">@T["Player.Back"]</a></p>
+    </div>
+</section>

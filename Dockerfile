@@ -7,6 +7,7 @@ COPY src/LegendsCircle.Data/*.csproj src/LegendsCircle.Data/
 COPY src/LegendsCircle.Web/*.csproj src/LegendsCircle.Web/
 RUN dotnet restore src/LegendsCircle.Web/LegendsCircle.Web.csproj
 COPY db/ db/
+COPY data/ data/
 COPY src/ src/
 RUN dotnet publish src/LegendsCircle.Web/LegendsCircle.Web.csproj -c Release -o /app --no-restore
 

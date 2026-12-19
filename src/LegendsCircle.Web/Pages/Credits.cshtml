@@ -1,4 +1,5 @@
 @page "/credits"
+@model LegendsCircle.Web.Pages.CreditsModel
 @using System.Globalization
 @{
     ViewData["Title"] = T["Footer.Credits"].Value;
@@ -9,5 +10,12 @@
     <div class="container container--narrow prose">
         <h1>@T["Footer.Credits"]</h1>
         <partial name="@content" />
+        <h2>@T["Credits.Photos"]</h2>
+        <ul class="credit-list">
+            @foreach (var player in Model.Photos)
+            {
+                <li><a href="/legends/@player.Slug">@player.Name(Model.Culture)</a> <partial name="_PhotoCredit" model="player" /></li>
+            }
+        </ul>
     </div>
 </article>

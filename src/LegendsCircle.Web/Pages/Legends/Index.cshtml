@@ -1,0 +1,98 @@
+@page "/legends"
+@using LegendsCircle.Core.Players
+@model LegendsCircle.Web.Pages.Legends.IndexModel
+@{
+    ViewData["Title"] = T["Legends.Title"].Value;
+}
+
+<section class="hero hero--compact">
+    <div class="container hero__inner">
+        <p class="eyebrow eyebrow--gold">@T["Legends.Eyebrow"]</p>
+        <h1 class="display">@T["Legends.Title"]</h1>
+        <p class="lead">@T["Legends.Lead"]</p>
+    </div>
+</section>
+
+<section class="section section--tight">
+    <div class="container">
+        <form class="filters" method="get" action="/legends" role="search">
+            <div class="filters__field filters__field--wide">
+                <label class="field__label" for="q">@T["Legends.Search"]</label>
+                <input class="input" id="q" name="q" type="search" maxlength="60" value="@Model.Text" />
+            </div>
+            <div class="filters__field">
+                <label class="field__label" for="position">@T["Legends.Position"]</label>
+                <select class="select" id="position" name="position">
+                    <option value="">@T["Legends.Any"]</option>
+                    @foreach (var position in Positions.All)
+                    {
+                        <option value="@position" selected="@(position == Model.Position)">@T["Position." + position]</option>
+                    }
+                </select>
+            </div>
+            <div class="filters__field">
+                <label class="field__label" for="country">@T["Legends.Country"]</label>
+                <select class="select" id="country" name="country">
+                    <option value="">@T["Legends.Any"]</option>
+                    @foreach (var country in Model.Countries)
+                    {
+                        <option value="@country.Code" selected="@(country.Code == Model.Country)">@country.Name(Model.Culture)</option>
+                    }
+                </select>
+            </div>
+            <div class="filters__field">
+                <label class="field__label" for="decade">@T["Legends.Decade"]</label>
+                <select class="select" id="decade" name="decade">
+                    <option value="">@T["Legends.Any"]</option>
+                    @foreach (var decade in Model.Decades)
+                    {
+                        <option value="@decade" selected="@(decade == Model.Decade)">@T["Legends.DecadeName", decade]</option>
+                    }
+                </select>
+            </div>
+            <button class="btn btn--primary" type="submit">@T["Legends.Apply"]</button>
+        </form>
+
+        <p class="results" role="status">
+            @T["Legends.Count", Model.Total]
+            @if (Model.IsFiltered)
+            {
+                <a href="/legends">@T["Legends.Clear"]</a>
+            }
+        </p>
+
+        @if (Model.Players.Count == 0)
+        {
+            <p class="lead">@T["Legends.Empty"]</p>
+        }
+
+        <div class="player-grid">
+            @foreach (var player in Model.Players)
+            {
+                <article class="player-card">
+                    <a class="player-card__link" href="/legends/@player.Slug">
+                        @if (player.PhotoFile is not null)
+                        {
+                            <img src="/media/players/@player.PhotoFile" alt="" loading="lazy" />
+                        }
+                        <span class="player-card__text">
+                            <strong>@player.Name(Model.Culture)</strong>
+                            <span>@player.Country(Model.Culture) · @T["Position." + player.Position]</span>
+                        </span>
+                    </a>
+                    <partial name="_PhotoCredit" model="player" />
+                </article>
+            }
+        </div>
+
+        @if (Model.PageCount > 1)
+        {
+            <nav class="pager" aria-label="@T["Legends.Pages"]">
+                @for (var number = 1; number <= Model.PageCount; number++)
+                {
+                    <a href="@Model.PageUrl(number)" aria-current="@(number == Model.PageNumber ? "page" : null)">@number</a>
+                }
+            </nav>
+        }
+    </div>
+</section>

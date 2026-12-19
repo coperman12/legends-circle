@@ -105,6 +105,7 @@ public partial class MembershipTests(MySqlSiteFactory site) : IClassFixture<MySq
 
         var members = await browser.GetStringAsync("/members");
         Assert.Contains("Welcome, Dana Fan", members);
+        Assert.Contains("New York Cosmos", await browser.GetStringAsync("/legends/pele"));
         Assert.Equal("Member", await site.ScalarAsync<string>(
             "SELECT r.name FROM roles r JOIN user_roles ur ON ur.role_id = r.id JOIN users u ON u.id = ur.user_id WHERE u.email = @email", new { email }));
 

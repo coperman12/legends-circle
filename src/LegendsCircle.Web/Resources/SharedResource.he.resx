@@ -123,4 +123,32 @@
   <data name="Email.Reset.Subject" xml:space="preserve"><value>איפוס סיסמה</value></data>
   <data name="Email.Reset.Body" xml:space="preserve"><value>בקישור הזה אפשר לבחור סיסמה חדשה.</value></data>
   <data name="Email.Reset.Button" xml:space="preserve"><value>בחירת סיסמה חדשה</value></data>
+  <data name="Legends.Title" xml:space="preserve"><value>האגדות</value></data>
+  <data name="Legends.Eyebrow" xml:space="preserve"><value>מפלה ועד היום</value></data>
+  <data name="Legends.Lead" xml:space="preserve"><value>מאה שחקנים שהגדירו את הדור שלהם, לפי הבחירה שלנו.</value></data>
+  <data name="Legends.Search" xml:space="preserve"><value>שם</value></data>
+  <data name="Legends.Position" xml:space="preserve"><value>תפקיד</value></data>
+  <data name="Legends.Country" xml:space="preserve"><value>מדינה</value></data>
+  <data name="Legends.Decade" xml:space="preserve"><value>שיחקו בשנות</value></data>
+  <data name="Legends.DecadeName" xml:space="preserve"><value>{0}</value></data>
+  <data name="Legends.Any" xml:space="preserve"><value>הכול</value></data>
+  <data name="Legends.Apply" xml:space="preserve"><value>הצגה</value></data>
+  <data name="Legends.Clear" xml:space="preserve"><value>ניקוי הסינון</value></data>
+  <data name="Legends.Count" xml:space="preserve"><value>שחקנים: {0}</value></data>
+  <data name="Legends.Empty" xml:space="preserve"><value>אין שחקן מתאים. נסו פחות סינונים.</value></data>
+  <data name="Legends.Pages" xml:space="preserve"><value>עמודים</value></data>
+  <data name="Position.GK" xml:space="preserve"><value>שוער</value></data>
+  <data name="Position.DF" xml:space="preserve"><value>מגן</value></data>
+  <data name="Position.MF" xml:space="preserve"><value>קשר</value></data>
+  <data name="Position.FW" xml:space="preserve"><value>חלוץ</value></data>
+  <data name="Player.Born" xml:space="preserve"><value>נולד</value></data>
+  <data name="Player.Died" xml:space="preserve"><value>נפטר</value></data>
+  <data name="Player.Career" xml:space="preserve"><value>קריירה</value></data>
+  <data name="Player.Clubs" xml:space="preserve"><value>מועדונים</value></data>
+  <data name="Player.National" xml:space="preserve"><value>נבחרת</value></data>
+  <data name="Player.Locked" xml:space="preserve"><value>הקריירה המלאה פתוחה לחברי המועדון. החברות חינם.</value></data>
+  <data name="Player.Source" xml:space="preserve"><value>הנתונים מתוך</value></data>
+  <data name="Player.Wikipedia" xml:space="preserve"><value>עוד בוויקיפדיה</value></data>
+  <data name="Player.Back" xml:space="preserve"><value>חזרה לכל האגדות</value></data>
+  <data name="Credits.Photos" xml:space="preserve"><value>תמונות</value></data>
 </root>
