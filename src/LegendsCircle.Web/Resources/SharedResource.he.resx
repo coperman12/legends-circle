@@ -4,7 +4,7 @@
   <resheader name="version"><value>2.0</value></resheader>
   <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
-  <data name="SkipToContent" xml:space="preserve"><value>דלג לתוכן</value></data>
+  <data name="SkipToContent" xml:space="preserve"><value>דילוג לתוכן</value></data>
   <data name="Brand.Tagline" xml:space="preserve"><value>המקום שבו אוהדים פוגשים אגדות</value></data>
   <data name="Demo.Banner" xml:space="preserve"><value>פרויקט הדגמה. אין קשר לשחקנים, למועדונים או לליגות.</value></data>
   <data name="Nav.Main" xml:space="preserve"><value>ניווט ראשי</value></data>
@@ -19,7 +19,7 @@
   <data name="Lang.Label" xml:space="preserve"><value>שפה</value></data>
   <data name="Home.Eyebrow" xml:space="preserve"><value>המעגל הפנימי של הכדורגל</value></data>
   <data name="Home.Title" xml:space="preserve"><value>המקום שבו אוהדים פוגשים את האגדות</value></data>
-  <data name="Home.Lead" xml:space="preserve"><value>ארוחות, משחקי אגדות וסיורים באצטדיונים עם השחקנים שגדלתם עליהם. החברות חינם.</value></data>
+  <data name="Home.Lead" xml:space="preserve"><value>ארוחות, משחקי אגדות וסיורים באצטדיונים עם השחקנים שגדלתם עליהם. ההצטרפות חינם.</value></data>
   <data name="Home.CtaJoin" xml:space="preserve"><value>הצטרפו בחינם</value></data>
   <data name="Home.CtaExplore" xml:space="preserve"><value>לחוויות</value></data>
   <data name="Home.FeaturesTitle" xml:space="preserve"><value>מה מקבלים החברים</value></data>
@@ -31,13 +31,13 @@
   <data name="Home.Feature3.Text" xml:space="preserve"><value>תמיכה בכדורגל נוער. התרומות בדמו הזה במצב בדיקה בלבד.</value></data>
   <data name="Home.QuoteText" xml:space="preserve"><value>המשחק נתן לנו הכול. כאן אנחנו מחזירים קצת.</value></data>
   <data name="Home.QuoteSource" xml:space="preserve"><value>The Legends Circle</value></data>
-  <data name="Footer.About" xml:space="preserve"><value>דמו לתיק עבודות של מועדון חברים, בנוי ב-ASP.NET Core ו-MySQL.</value></data>
+  <data name="Footer.About" xml:space="preserve"><value>דמו לתיק עבודות: מועדון חברים שנבנה עם ASP.NET Core ו-MySQL.</value></data>
   <data name="Footer.Privacy" xml:space="preserve"><value>פרטיות</value></data>
   <data name="Footer.Terms" xml:space="preserve"><value>תנאי שימוש</value></data>
   <data name="Footer.Credits" xml:space="preserve"><value>קרדיטים למדיה</value></data>
   <data name="Footer.StyleGuide" xml:space="preserve"><value>מדריך עיצוב</value></data>
   <data name="Error.NotFound.Title" xml:space="preserve"><value>העמוד הזה בנבדל</value></data>
-  <data name="Error.NotFound.Text" xml:space="preserve"><value>העמוד שחיפשתם לא קיים או שעבר.</value></data>
+  <data name="Error.NotFound.Text" xml:space="preserve"><value>העמוד שחיפשתם לא קיים, או שעבר לכתובת אחרת.</value></data>
   <data name="Error.Generic.Title" xml:space="preserve"><value>משהו השתבש</value></data>
   <data name="Error.Generic.Text" xml:space="preserve"><value>נסו שוב בעוד רגע.</value></data>
   <data name="Error.Back" xml:space="preserve"><value>חזרה לדף הבית</value></data>
@@ -51,8 +51,8 @@
   <data name="Field.Email" xml:space="preserve"><value>מייל</value></data>
   <data name="Field.Password" xml:space="preserve"><value>סיסמה</value></data>
   <data name="Field.NewPassword" xml:space="preserve"><value>סיסמה חדשה</value></data>
-  <data name="Field.RememberMe" xml:space="preserve"><value>להשאיר אותי מחובר</value></data>
-  <data name="Field.AcceptTerms" xml:space="preserve"><value>אני מאשר/ת את התנאים ואת הודעת הפרטיות</value></data>
+  <data name="Field.RememberMe" xml:space="preserve"><value>להישאר מחוברים</value></data>
+  <data name="Field.AcceptTerms" xml:space="preserve"><value>התנאים והודעת הפרטיות מקובלים עליי</value></data>
   <data name="Field.Topic" xml:space="preserve"><value>נושא</value></data>
   <data name="Field.Message" xml:space="preserve"><value>הודעה</value></data>
   <data name="Validation.Required" xml:space="preserve"><value>{0}: שדה חובה</value></data>
@@ -67,7 +67,7 @@
   <data name="Identity.PasswordTooShort" xml:space="preserve"><value>לפחות {0} תווים</value></data>
   <data name="Identity.PasswordUniqueChars" xml:space="preserve"><value>לפחות {0} תווים שונים</value></data>
   <data name="Register.Title" xml:space="preserve"><value>הצטרפות למועדון</value></data>
-  <data name="Register.Lead" xml:space="preserve"><value>החברות חינם. נשלח לכם קישור במייל לאימות הכתובת.</value></data>
+  <data name="Register.Lead" xml:space="preserve"><value>ההצטרפות חינם. נשלח לכם קישור במייל לאימות הכתובת.</value></data>
   <data name="Register.PasswordHint" xml:space="preserve"><value>לפחות 10 תווים. משפט קצר הוא בחירה טובה.</value></data>
   <data name="Register.Submit" xml:space="preserve"><value>יצירת חשבון</value></data>
   <data name="Register.HaveAccount" xml:space="preserve"><value>כבר חברים?</value></data>
@@ -90,7 +90,7 @@
   <data name="Confirm.Ok.Title" xml:space="preserve"><value>אתם בפנים</value></data>
   <data name="Confirm.Ok.Lead" xml:space="preserve"><value>המייל אומת. היכנסו כדי להגיע למועדון.</value></data>
   <data name="Confirm.Failed.Title" xml:space="preserve"><value>הקישור לא עבד</value></data>
-  <data name="Confirm.Failed.Lead" xml:space="preserve"><value>הוא לא תקין או שפג תוקפו. אפשר לבקש חדש.</value></data>
+  <data name="Confirm.Failed.Lead" xml:space="preserve"><value>הקישור לא תקין או שפג תוקפו. אפשר לבקש חדש.</value></data>
   <data name="CheckEmail.Title" xml:space="preserve"><value>בדקו את המייל</value></data>
   <data name="CheckEmail.Register" xml:space="preserve"><value>שלחנו לכם הודעה. פתחו את הקישור שבה כדי להמשיך.</value></data>
   <data name="CheckEmail.Reset" xml:space="preserve"><value>אם יש חשבון עם הכתובת הזו, קישור לאיפוס בדרך אליכם.</value></data>
@@ -98,7 +98,7 @@
   <data name="Denied.Title" xml:space="preserve"><value>אין גישה לעמוד הזה</value></data>
   <data name="Denied.Lead" xml:space="preserve"><value>לחשבון שלכם אין הרשאה לעמוד הזה.</value></data>
   <data name="Members.Welcome" xml:space="preserve"><value>שלום, {0}</value></data>
-  <data name="Members.Lead" xml:space="preserve"><value>מה קורה במועדון בקרוב, ההטבות שלך והכתבות האחרונות.</value></data>
+  <data name="Members.Lead" xml:space="preserve"><value>מה קורה במועדון בקרוב, ההטבות שלכם והכתבות האחרונות.</value></data>
   <data name="Members.Member" xml:space="preserve"><value>חבר מועדון</value></data>
   <data name="Members.InnerCircle" xml:space="preserve"><value>Inner Circle</value></data>
   <data name="Members.Since" xml:space="preserve"><value>חברות מאז</value></data>
@@ -125,12 +125,12 @@
   <data name="Email.Reset.Button" xml:space="preserve"><value>בחירת סיסמה חדשה</value></data>
   <data name="Legends.Title" xml:space="preserve"><value>האגדות</value></data>
   <data name="Legends.Eyebrow" xml:space="preserve"><value>מפלה ועד היום</value></data>
-  <data name="Legends.Lead" xml:space="preserve"><value>מאה שחקנים שהגדירו את הדור שלהם, לפי הבחירה שלנו.</value></data>
+  <data name="Legends.Lead" xml:space="preserve"><value>מאה שחקנים שעיצבו את הדור שלהם, לפי הבחירה שלנו.</value></data>
   <data name="Legends.Search" xml:space="preserve"><value>שם</value></data>
   <data name="Legends.Position" xml:space="preserve"><value>תפקיד</value></data>
   <data name="Legends.Country" xml:space="preserve"><value>מדינה</value></data>
-  <data name="Legends.Decade" xml:space="preserve"><value>שיחקו בשנות</value></data>
-  <data name="Legends.DecadeName" xml:space="preserve"><value>{0}</value></data>
+  <data name="Legends.Decade" xml:space="preserve"><value>עשור</value></data>
+  <data name="Legends.DecadeName" xml:space="preserve"><value>שנות ה-{0}</value></data>
   <data name="Legends.Any" xml:space="preserve"><value>הכול</value></data>
   <data name="Legends.Apply" xml:space="preserve"><value>הצגה</value></data>
   <data name="Legends.Clear" xml:space="preserve"><value>ניקוי הסינון</value></data>
@@ -138,7 +138,7 @@
   <data name="Legends.Empty" xml:space="preserve"><value>אין שחקן מתאים. נסו פחות סינונים.</value></data>
   <data name="Legends.Pages" xml:space="preserve"><value>עמודים</value></data>
   <data name="Position.GK" xml:space="preserve"><value>שוער</value></data>
-  <data name="Position.DF" xml:space="preserve"><value>מגן</value></data>
+  <data name="Position.DF" xml:space="preserve"><value>שחקן הגנה</value></data>
   <data name="Position.MF" xml:space="preserve"><value>קשר</value></data>
   <data name="Position.FW" xml:space="preserve"><value>חלוץ</value></data>
   <data name="Player.Born" xml:space="preserve"><value>נולד</value></data>
@@ -146,7 +146,7 @@
   <data name="Player.Career" xml:space="preserve"><value>קריירה</value></data>
   <data name="Player.Clubs" xml:space="preserve"><value>מועדונים</value></data>
   <data name="Player.National" xml:space="preserve"><value>נבחרת</value></data>
-  <data name="Player.Locked" xml:space="preserve"><value>הקריירה המלאה פתוחה לחברי המועדון. החברות חינם.</value></data>
+  <data name="Player.Locked" xml:space="preserve"><value>הקריירה המלאה פתוחה לחברי המועדון. ההצטרפות חינם.</value></data>
   <data name="Player.Source" xml:space="preserve"><value>הנתונים מתוך</value></data>
   <data name="Player.Wikipedia" xml:space="preserve"><value>עוד בוויקיפדיה</value></data>
   <data name="Player.Back" xml:space="preserve"><value>חזרה לכל האגדות</value></data>
@@ -167,7 +167,7 @@
   <data name="Experience.Kind.tour" xml:space="preserve"><value>סיור באצטדיון</value></data>
   <data name="Experience.Kind.screening" xml:space="preserve"><value>צפייה בגמר</value></data>
   <data name="Experience.ComingSoon" xml:space="preserve"><value>בקרוב</value></data>
-  <data name="Experience.Ended" xml:space="preserve"><value>הסתיים</value></data>
+  <data name="Experience.Ended" xml:space="preserve"><value>הסתיימה</value></data>
   <data name="Experience.InnerCircleOnly" xml:space="preserve"><value>ל-Inner Circle בלבד</value></data>
   <data name="Experience.Date" xml:space="preserve"><value>תאריך</value></data>
   <data name="Experience.Time" xml:space="preserve"><value>התחלה</value></data>
@@ -188,7 +188,7 @@
   <data name="Partner.Category.hotels" xml:space="preserve"><value>מלונות</value></data>
   <data name="Partner.Category.dining" xml:space="preserve"><value>מסעדות</value></data>
   <data name="Partner.Category.travel" xml:space="preserve"><value>נסיעות</value></data>
-  <data name="Partner.Category.brands" xml:space="preserve"><value>מותגים</value></data>
+  <data name="Partner.Category.brands" xml:space="preserve"><value>בעלי מלאכה</value></data>
   <data name="Partner.Category.culture" xml:space="preserve"><value>תרבות</value></data>
   <data name="Partner.Benefits" xml:space="preserve"><value>הטבות לחברים</value></data>
   <data name="Partner.Locked" xml:space="preserve"><value>קודי ההטבות פתוחים לחברי המועדון. ההצטרפות חינם.</value></data>
@@ -210,13 +210,13 @@
   <data name="Memorabilia.Request" xml:space="preserve"><value>אני רוצה לשמוע עוד</value></data>
   <data name="Memorabilia.Requested" xml:space="preserve"><value>הבקשה נשלחה</value></data>
   <data name="Memorabilia.SentTitle" xml:space="preserve"><value>הבקשה התקבלה</value></data>
-  <data name="Memorabilia.SentText" xml:space="preserve"><value>הקונסיירז' יכתוב לך לגביה.</value></data>
+  <data name="Memorabilia.SentText" xml:space="preserve"><value>הצוות יכתוב לכם לגביה.</value></data>
   <data name="Memorabilia.Fiction" xml:space="preserve"><value>האוסף בדיוני. התמונות להמחשה, והפריטים שבהן שייכים לאחרים.</value></data>
   <data name="Journal.Eyebrow" xml:space="preserve"><value>סיפורים מהמשחק</value></data>
   <data name="Journal.Lead" xml:space="preserve"><value>הימים, השערים והאנשים שמאחורי האגדות.</value></data>
   <data name="Journal.Video" xml:space="preserve"><value>עם סרטון</value></data>
   <data name="Journal.Play" xml:space="preserve"><value>הפעלת הסרטון מערוץ {0}</value></data>
-  <data name="Journal.PlayNote" xml:space="preserve"><value>הסרטון מופעל מ-YouTube, שיקבל את כתובת ה-IP שלך.</value></data>
+  <data name="Journal.PlayNote" xml:space="preserve"><value>הסרטון מופעל מ-YouTube, שיקבל את כתובת ה-IP שלכם.</value></data>
   <data name="Journal.Locked" xml:space="preserve"><value>הכתבה המלאה פתוחה לחברי המועדון. ההצטרפות חינם.</value></data>
   <data name="Journal.About" xml:space="preserve"><value>על</value></data>
   <data name="Journal.Source" xml:space="preserve"><value>העובדות נבדקו מול ויקיפדיה</value></data>
@@ -228,10 +228,12 @@
   <data name="Members.NextExperiences" xml:space="preserve"><value>החוויות הקרובות</value></data>
   <data name="Members.LatestArticles" xml:space="preserve"><value>מהמגזין</value></data>
   <data name="Members.SeeAll" xml:space="preserve"><value>הכול</value></data>
-  <data name="Members.Details" xml:space="preserve"><value>הפרטים שלך</value></data>
+  <data name="Members.Details" xml:space="preserve"><value>הפרטים שלכם</value></data>
   <data name="Player.Experiences" xml:space="preserve"><value>חוויות</value></data>
   <data name="Player.Articles" xml:space="preserve"><value>במגזין</value></data>
   <data name="Credits.Places" xml:space="preserve"><value>מקומות וחפצים</value></data>
+  <data name="Credits.UnknownAuthor" xml:space="preserve"><value>יוצר לא ידוע</value></data>
+  <data name="Credits.PublicDomain" xml:space="preserve"><value>נחלת הכלל</value></data>
   <data name="Journal.Watch" xml:space="preserve"><value>לצפייה בסרטון בערוץ {0}</value></data>
   <data name="Journal.WatchNote" xml:space="preserve"><value>נפתח ב-YouTube.</value></data>
   <data name="Members.Experiences" xml:space="preserve"><value>החוויות שלי</value></data>
@@ -248,10 +250,10 @@
   <data name="Booking.Submit" xml:space="preserve"><value>שליחת בקשה</value></data>
   <data name="Booking.SubmitWaiting" xml:space="preserve"><value>בקשה להצטרף לרשימת ההמתנה</value></data>
   <data name="Booking.Status.requested" xml:space="preserve"><value>נשלחה בקשה</value></data>
-  <data name="Booking.Status.approved" xml:space="preserve"><value>אושר</value></data>
+  <data name="Booking.Status.approved" xml:space="preserve"><value>אושרה</value></data>
   <data name="Booking.Status.waitlisted" xml:space="preserve"><value>רשימת המתנה</value></data>
-  <data name="Booking.Status.declined" xml:space="preserve"><value>לא אושר</value></data>
-  <data name="Booking.Status.cancelled" xml:space="preserve"><value>בוטל</value></data>
+  <data name="Booking.Status.declined" xml:space="preserve"><value>לא אושרה</value></data>
+  <data name="Booking.Status.cancelled" xml:space="preserve"><value>בוטלה</value></data>
   <data name="Booking.requested.Title" xml:space="preserve"><value>הבקשה שלכם אצל הצוות</value></data>
   <data name="Booking.requested.Text" xml:space="preserve"><value>נעדכן אתכם ברגע שתהיה תשובה.</value></data>
   <data name="Booking.approved.Title" xml:space="preserve"><value>אתם ברשימת האורחים</value></data>
@@ -266,7 +268,7 @@
   <data name="Booking.Withdraw" xml:space="preserve"><value>ביטול הבקשה</value></data>
   <data name="Booking.WithdrawText" xml:space="preserve"><value>אפשר לשלוח בקשה חדשה אחר כך, אבל המקום בתור יאבד.</value></data>
   <data name="Booking.CancelConfirm" xml:space="preserve"><value>כן, לבטל</value></data>
-  <data name="Booking.CancelDone" xml:space="preserve"><value>בוטל. אפשר לבקש שוב כל עוד החוויה לא התחילה.</value></data>
+  <data name="Booking.CancelDone" xml:space="preserve"><value>הביטול נקלט. אפשר לבקש שוב כל עוד החוויה לא התחילה.</value></data>
   <data name="Booking.TooLate" xml:space="preserve"><value>אי אפשר לבטל באתר מקום שמור ב-{0} השעות האחרונות. נא לפנות דרך טופס יצירת הקשר.</value></data>
   <data name="Booking.Refused" xml:space="preserve"><value>לא ניתן היה לשלוח את הבקשה. ייתכן שהחוויה השתנתה בינתיים.</value></data>
   <data name="Booking.Guests" xml:space="preserve"><value>חברים שתפגשו</value></data>
@@ -327,9 +329,9 @@
   <data name="Admin.Approve" xml:space="preserve"><value>אישור</value></data>
   <data name="Admin.Waitlist" xml:space="preserve"><value>לרשימת המתנה</value></data>
   <data name="Admin.Decline" xml:space="preserve"><value>דחייה</value></data>
-  <data name="Admin.Decision.Approved" xml:space="preserve"><value>אושר. החבר קיבל עדכון.</value></data>
-  <data name="Admin.Decision.Waitlisted" xml:space="preserve"><value>הועבר לרשימת ההמתנה. החבר קיבל עדכון.</value></data>
-  <data name="Admin.Decision.Declined" xml:space="preserve"><value>נדחה. החבר קיבל עדכון.</value></data>
+  <data name="Admin.Decision.Approved" xml:space="preserve"><value>הבקשה אושרה. החבר קיבל עדכון.</value></data>
+  <data name="Admin.Decision.Waitlisted" xml:space="preserve"><value>הבקשה עברה לרשימת ההמתנה. החבר קיבל עדכון.</value></data>
+  <data name="Admin.Decision.Declined" xml:space="preserve"><value>הבקשה נדחתה. החבר קיבל עדכון.</value></data>
   <data name="Admin.Decision.Full" xml:space="preserve"><value>כל המקומות תפוסים, ולכן החבר נשאר ברשימת ההמתנה.</value></data>
   <data name="Admin.Decision.Closed" xml:space="preserve"><value>החוויה הזו כבר התחילה.</value></data>
   <data name="Admin.Decision.Unchanged" xml:space="preserve"><value>לא השתנה דבר: הבקשה כבר נענתה או בוטלה.</value></data>

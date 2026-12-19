@@ -232,6 +232,8 @@
   <data name="Player.Experiences" xml:space="preserve"><value>Experiences</value></data>
   <data name="Player.Articles" xml:space="preserve"><value>In the journal</value></data>
   <data name="Credits.Places" xml:space="preserve"><value>Places and objects</value></data>
+  <data name="Credits.UnknownAuthor" xml:space="preserve"><value>Unknown author</value></data>
+  <data name="Credits.PublicDomain" xml:space="preserve"><value>Public domain</value></data>
   <data name="Journal.Watch" xml:space="preserve"><value>Watch it on the {0} channel</value></data>
   <data name="Journal.WatchNote" xml:space="preserve"><value>Opens YouTube.</value></data>
   <data name="Members.Experiences" xml:space="preserve"><value>My experiences</value></data>

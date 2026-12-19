@@ -122,7 +122,7 @@ tests/
 4. Member area: experiences with a 3D globe, partners, benefits, memorabilia, journal ✅
 5. Bookings, waiting lists, notifications, profile and the admin area ✅
 6. Donations with Stripe test mode ✅
-7. Full Hebrew content
+7. Full Hebrew content ✅
 8. Live demo
 
 ## License

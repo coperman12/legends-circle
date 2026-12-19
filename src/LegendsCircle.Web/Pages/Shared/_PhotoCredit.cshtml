@@ -1,15 +1,18 @@
 @model LegendsCircle.Core.Media.CreditedPhoto
 @if (Model.PhotoFile is not null)
 {
+    // Names and licence codes stay as published. These two are plain words, so they follow the page language.
+    var author = Model.PhotoAuthor == "Unknown author" ? T["Credits.UnknownAuthor"].Value : Model.PhotoAuthor;
+    var license = Model.PhotoLicense == "Public domain" ? T["Credits.PublicDomain"].Value : Model.PhotoLicense;
     <small class="photo-credit" dir="ltr">
-        <a href="@Model.PhotoSourceUrl" rel="noopener">@Model.PhotoAuthor</a>,
+        <a href="@Model.PhotoSourceUrl" rel="noopener">@author</a>,
         @if (Model.PhotoLicenseUrl is not null)
         {
-            <a href="@Model.PhotoLicenseUrl" rel="license noopener">@Model.PhotoLicense</a>
+            <a href="@Model.PhotoLicenseUrl" rel="license noopener">@license</a>
         }
         else
         {
-            @Model.PhotoLicense
+            @license
         }
     </small>
 }

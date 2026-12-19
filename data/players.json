@@ -157,7 +157,7 @@
     },
     "Q1051203": {
       "en": "Qatar SC",
-      "he": "מועדון ספורט קטר",
+      "he": "קטאר SC",
       "national": false
     },
     "Q105853": {
@@ -257,7 +257,7 @@
     },
     "Q131499": {
       "en": "S.L. Benfica",
-      "he": "בנפיקה ליסבון",
+      "he": "בנפיקה",
       "national": false
     },
     "Q131785": {
@@ -357,7 +357,7 @@
     },
     "Q1581586": {
       "en": "Madureira Esporte Clube",
-      "he": "מועדון ספורט מדוריירה",
+      "he": "מדוריירה",
       "national": false
     },
     "Q160826": {
@@ -582,12 +582,12 @@
     },
     "Q1893": {
       "en": "Bologna F.C. 1909",
-      "he": "בולוניה 1909",
+      "he": "בולוניה",
       "national": false
     },
     "Q189671": {
       "en": "FC Basel",
-      "he": "פ.צ. בזל",
+      "he": "באזל",
       "national": false
     },
     "Q190978": {
@@ -742,7 +742,7 @@
     },
     "Q216032": {
       "en": "K.R.C. Genk",
-      "he": "ראסינג גנק",
+      "he": "גנק",
       "national": false
     },
     "Q2164267": {
@@ -892,7 +892,7 @@
     },
     "Q283545": {
       "en": "Al Sadd Sports Club",
-      "he": "אל-סד ספורט קלאב",
+      "he": "אל-סד",
       "national": false
     },
     "Q2835820": {
@@ -977,7 +977,7 @@
     },
     "Q354059": {
       "en": "Adelaide United Football Club",
-      "he": "מועדון הכדורגל של אדלייד",
+      "he": "אדלייד יונייטד",
       "national": false
     },
     "Q35933": {
@@ -1047,7 +1047,7 @@
     },
     "Q424943": {
       "en": "Al-Ahli Dubai",
-      "he": "שבאב אל אהלי",
+      "he": "אל-אהלי דובאי",
       "national": false
     },
     "Q427491": {
@@ -1057,12 +1057,12 @@
     },
     "Q428211": {
       "en": "Al-Gharafa SC",
-      "he": "אל-גארפה",
+      "he": "אל-גראפה",
       "national": false
     },
     "Q429630": {
       "en": "Al Jazira Club",
-      "he": "אל ג'זירה קלאב",
+      "he": "אל-ג'זירה",
       "national": false
     },
     "Q430993": {
@@ -1102,7 +1102,7 @@
     },
     "Q463147": {
       "en": "America Football Club",
-      "he": "אמריקה",
+      "he": "אמריקה (ריו דה ז'ניירו)",
       "national": false
     },
     "Q47050": {
@@ -1122,7 +1122,7 @@
     },
     "Q482764": {
       "en": "Al-Nassr",
-      "he": "א-נאסר",
+      "he": "אל-נאסר",
       "national": false
     },
     "Q483020": {
@@ -1222,7 +1222,7 @@
     },
     "Q606210": {
       "en": "Querétaro F.C.",
-      "he": "מועדון הכדורגל קרטרו",
+      "he": "קרטארו",
       "national": false
     },
     "Q628763": {
@@ -1392,7 +1392,7 @@
     },
     "Q843097": {
       "en": "Hvidovre IF",
-      "he": "ווידוברה אידרטספוינין",
+      "he": "ווידוברה",
       "national": false
     },
     "Q844271": {
@@ -1407,7 +1407,7 @@
     },
     "Q8476": {
       "en": "AS Reggina 1914",
-      "he": "רג'ינה קלצ'ו",
+      "he": "רג'ינה",
       "national": false
     },
     "Q854141": {
@@ -3524,7 +3524,7 @@
       "wikidataId": "Q1835",
       "slug": "zinedine-zidane",
       "nameEn": "Zinedine Zidane",
-      "nameHe": "זינאדין זידאן",
+      "nameHe": "זינדין זידאן",
       "position": "MF",
       "country": "FR",
       "born": "1972-06-23",
