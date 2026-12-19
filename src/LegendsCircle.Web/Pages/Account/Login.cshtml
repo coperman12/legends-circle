@@ -1,0 +1,39 @@
+@page "/account/login"
+@model LegendsCircle.Web.Pages.Account.LoginModel
+@{
+    ViewData["Title"] = T["Login.Title"].Value;
+}
+
+<section class="auth">
+    <div class="card auth__card">
+        <h1>@T["Login.Title"]</h1>
+        @if (Model.Reset == "done")
+        {
+            <div class="alert alert--success" role="status">@T["Login.ResetDone"]</div>
+        }
+        @if (Model.NotConfirmed)
+        {
+            <div class="alert alert--warning" role="alert">@T["Login.NotConfirmed"] <a href="/account/resend-confirmation">@T["Login.Resend"]</a></div>
+        }
+        <div class="form-errors" asp-validation-summary="ModelOnly"></div>
+        <form method="post">
+            <input type="hidden" asp-for="ReturnUrl" />
+        <div class="field">
+            <label class="field__label" asp-for="Input.Email"></label>
+            <input class="input" asp-for="Input.Email" type="email" autocomplete="username" required />
+            <span class="field__error" asp-validation-for="Input.Email"></span>
+        </div>
+        <div class="field">
+            <label class="field__label" asp-for="Input.Password"></label>
+            <input class="input" asp-for="Input.Password" type="password" autocomplete="current-password" required />
+            <span class="field__error" asp-validation-for="Input.Password"></span>
+        </div>
+        <div class="auth__row">
+            <label class="check"><input asp-for="Input.RememberMe" /> @T["Field.RememberMe"]</label>
+            <a href="/account/forgot-password">@T["Login.Forgot"]</a>
+        </div>
+        <button class="btn btn--primary btn--block" type="submit">@T["Nav.Login"]</button>
+        </form>
+        <p class="auth__foot">@T["Login.NoAccount"] <a href="/account/register">@T["Nav.Join"]</a></p>
+    </div>
+</section>

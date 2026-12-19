@@ -41,4 +41,86 @@
   <data name="Error.Generic.Title" xml:space="preserve"><value>Something went wrong</value></data>
   <data name="Error.Generic.Text" xml:space="preserve"><value>Please try again in a moment.</value></data>
   <data name="Error.Back" xml:space="preserve"><value>Back to home</value></data>
+  <data name="Nav.Account" xml:space="preserve"><value>My account</value></data>
+  <data name="Nav.Logout" xml:space="preserve"><value>Sign out</value></data>
+  <data name="Footer.AboutLink" xml:space="preserve"><value>About</value></data>
+  <data name="Footer.Contact" xml:space="preserve"><value>Contact</value></data>
+  <data name="Error.TooMany.Title" xml:space="preserve"><value>Too many attempts</value></data>
+  <data name="Error.TooMany.Text" xml:space="preserve"><value>Please wait a minute and try again.</value></data>
+  <data name="Field.Name" xml:space="preserve"><value>Name</value></data>
+  <data name="Field.Email" xml:space="preserve"><value>Email</value></data>
+  <data name="Field.Password" xml:space="preserve"><value>Password</value></data>
+  <data name="Field.NewPassword" xml:space="preserve"><value>New password</value></data>
+  <data name="Field.RememberMe" xml:space="preserve"><value>Keep me signed in</value></data>
+  <data name="Field.AcceptTerms" xml:space="preserve"><value>I accept the terms and the privacy notice</value></data>
+  <data name="Field.Topic" xml:space="preserve"><value>Topic</value></data>
+  <data name="Field.Message" xml:space="preserve"><value>Message</value></data>
+  <data name="Validation.Required" xml:space="preserve"><value>{0} is required</value></data>
+  <data name="Validation.Email" xml:space="preserve"><value>Enter a valid email address</value></data>
+  <data name="Validation.MaxLength" xml:space="preserve"><value>{0} can be up to {1} characters</value></data>
+  <data name="Validation.AcceptTerms" xml:space="preserve"><value>Please accept the terms to continue</value></data>
+  <data name="Identity.Default" xml:space="preserve"><value>Something went wrong. Please try again.</value></data>
+  <data name="Identity.PasswordMismatch" xml:space="preserve"><value>The password is incorrect</value></data>
+  <data name="Identity.InvalidToken" xml:space="preserve"><value>This link is invalid or has expired. Request a new one.</value></data>
+  <data name="Identity.InvalidEmail" xml:space="preserve"><value>Enter a valid email address</value></data>
+  <data name="Identity.Duplicate" xml:space="preserve"><value>This address cannot be used</value></data>
+  <data name="Identity.PasswordTooShort" xml:space="preserve"><value>Use at least {0} characters</value></data>
+  <data name="Identity.PasswordUniqueChars" xml:space="preserve"><value>Use at least {0} different characters</value></data>
+  <data name="Register.Title" xml:space="preserve"><value>Join the Circle</value></data>
+  <data name="Register.Lead" xml:space="preserve"><value>Membership is free. We will email you a link to confirm your address.</value></data>
+  <data name="Register.PasswordHint" xml:space="preserve"><value>At least 10 characters. A short sentence works well.</value></data>
+  <data name="Register.Submit" xml:space="preserve"><value>Create account</value></data>
+  <data name="Register.HaveAccount" xml:space="preserve"><value>Already a member?</value></data>
+  <data name="Login.Title" xml:space="preserve"><value>Welcome back</value></data>
+  <data name="Login.Invalid" xml:space="preserve"><value>The email or password is incorrect</value></data>
+  <data name="Login.LockedOut" xml:space="preserve"><value>Too many failed attempts. Try again in 15 minutes or reset your password.</value></data>
+  <data name="Login.NotConfirmed" xml:space="preserve"><value>Your email address is not confirmed yet.</value></data>
+  <data name="Login.Resend" xml:space="preserve"><value>Send a new link</value></data>
+  <data name="Login.ResetDone" xml:space="preserve"><value>Your password was changed. You can sign in now.</value></data>
+  <data name="Login.Forgot" xml:space="preserve"><value>Forgot your password?</value></data>
+  <data name="Login.NoAccount" xml:space="preserve"><value>Not a member yet?</value></data>
+  <data name="Forgot.Title" xml:space="preserve"><value>Reset your password</value></data>
+  <data name="Forgot.Lead" xml:space="preserve"><value>Enter your email and we will send you a link to choose a new password.</value></data>
+  <data name="Forgot.Submit" xml:space="preserve"><value>Send link</value></data>
+  <data name="Resend.Title" xml:space="preserve"><value>Confirm your email</value></data>
+  <data name="Resend.Lead" xml:space="preserve"><value>Enter your email and we will send a new confirmation link.</value></data>
+  <data name="Resend.Submit" xml:space="preserve"><value>Send link</value></data>
+  <data name="Reset.Title" xml:space="preserve"><value>Choose a new password</value></data>
+  <data name="Reset.Submit" xml:space="preserve"><value>Save password</value></data>
+  <data name="Confirm.Ok.Title" xml:space="preserve"><value>You are in</value></data>
+  <data name="Confirm.Ok.Lead" xml:space="preserve"><value>Your email is confirmed. Sign in to enter the club.</value></data>
+  <data name="Confirm.Failed.Title" xml:space="preserve"><value>This link did not work</value></data>
+  <data name="Confirm.Failed.Lead" xml:space="preserve"><value>It is invalid or has expired. Ask for a new one.</value></data>
+  <data name="CheckEmail.Title" xml:space="preserve"><value>Check your email</value></data>
+  <data name="CheckEmail.Register" xml:space="preserve"><value>We sent you a message. Open the link in it to continue.</value></data>
+  <data name="CheckEmail.Reset" xml:space="preserve"><value>If there is an account with this address, a reset link is on its way.</value></data>
+  <data name="CheckEmail.Hint" xml:space="preserve"><value>Nothing there? Look in the spam folder.</value></data>
+  <data name="Denied.Title" xml:space="preserve"><value>Members of another circle</value></data>
+  <data name="Denied.Lead" xml:space="preserve"><value>Your account does not have access to this page.</value></data>
+  <data name="Members.Welcome" xml:space="preserve"><value>Welcome, {0}</value></data>
+  <data name="Members.Lead" xml:space="preserve"><value>Experiences, partners and benefits will open here soon.</value></data>
+  <data name="Members.Member" xml:space="preserve"><value>Member</value></data>
+  <data name="Members.InnerCircle" xml:space="preserve"><value>Inner Circle</value></data>
+  <data name="Members.Since" xml:space="preserve"><value>Member since</value></data>
+  <data name="Contact.Eyebrow" xml:space="preserve"><value>Member concierge</value></data>
+  <data name="Contact.Title" xml:space="preserve"><value>Contact us</value></data>
+  <data name="Contact.Lead" xml:space="preserve"><value>Questions about the club, partnerships or this demo.</value></data>
+  <data name="Contact.Submit" xml:space="preserve"><value>Send message</value></data>
+  <data name="Contact.SentTitle" xml:space="preserve"><value>Message received</value></data>
+  <data name="Contact.SentText" xml:space="preserve"><value>Thank you for writing to us.</value></data>
+  <data name="Contact.Topic.general" xml:space="preserve"><value>General</value></data>
+  <data name="Contact.Topic.membership" xml:space="preserve"><value>Membership</value></data>
+  <data name="Contact.Topic.partnership" xml:space="preserve"><value>Partnership</value></data>
+  <data name="Contact.Topic.press" xml:space="preserve"><value>Press</value></data>
+  <data name="Email.Greeting" xml:space="preserve"><value>Hello {0},</value></data>
+  <data name="Email.Footer" xml:space="preserve"><value>Demo project. If you did not ask for this email, you can ignore it.</value></data>
+  <data name="Email.Confirm.Subject" xml:space="preserve"><value>Confirm your email</value></data>
+  <data name="Email.Confirm.Body" xml:space="preserve"><value>Thank you for joining The Legends Circle. Confirm your address to activate your account.</value></data>
+  <data name="Email.Confirm.Button" xml:space="preserve"><value>Confirm email</value></data>
+  <data name="Email.Exists.Subject" xml:space="preserve"><value>You already have an account</value></data>
+  <data name="Email.Exists.Body" xml:space="preserve"><value>Someone tried to register with this address, but it already has an account. If it was you, sign in or reset your password.</value></data>
+  <data name="Email.Exists.Button" xml:space="preserve"><value>Sign in</value></data>
+  <data name="Email.Reset.Subject" xml:space="preserve"><value>Reset your password</value></data>
+  <data name="Email.Reset.Body" xml:space="preserve"><value>Use this link to choose a new password.</value></data>
+  <data name="Email.Reset.Button" xml:space="preserve"><value>Choose a new password</value></data>
 </root>

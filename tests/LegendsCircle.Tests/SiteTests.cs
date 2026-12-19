@@ -83,6 +83,43 @@ public class SiteTests(SiteTests.NoDatabaseFactory factory) : IClassFixture<Site
         response.EnsureSuccessStatusCode();
     }
 
+    [Theory]
+    [InlineData("/about")]
+    [InlineData("/contact")]
+    [InlineData("/privacy")]
+    [InlineData("/terms")]
+    [InlineData("/credits")]
+    [InlineData("/account/register")]
+    [InlineData("/account/login")]
+    [InlineData("/account/forgot-password")]
+    [InlineData("/account/resend-confirmation")]
+    [InlineData("/account/check-email")]
+    public async Task Public_pages_render_in_both_languages(string path)
+    {
+        foreach (var culture in new[] { "en", "he" })
+        {
+            var response = await CreateClient().GetAsync($"{path}?culture={culture}");
+
+            response.EnsureSuccessStatusCode();
+            Assert.Contains($"lang=\"{culture}\"", await response.Content.ReadAsStringAsync());
+        }
+    }
+
+    [Fact]
+    public void Both_languages_have_the_same_texts()
+    {
+        static string[] Keys(string file) => System.Xml.Linq.XDocument.Load(file).Root!
+            .Elements("data").Select(d => d.Attribute("name")!.Value).Order().ToArray();
+        var root = new DirectoryInfo(AppContext.BaseDirectory);
+        while (!File.Exists(Path.Combine(root.FullName, "LegendsCircle.slnx")))
+        {
+            root = root.Parent!;
+        }
+
+        var resources = Path.Combine(root.FullName, "src", "LegendsCircle.Web", "Resources");
+        Assert.Equal(Keys(Path.Combine(resources, "SharedResource.resx")), Keys(Path.Combine(resources, "SharedResource.he.resx")));
+    }
+
     [Fact]
     public async Task Missing_page_returns_designed_404()
     {

@@ -1,0 +1,38 @@
+@page "/account/register"
+@model LegendsCircle.Web.Pages.Account.RegisterModel
+@{
+    ViewData["Title"] = T["Register.Title"].Value;
+}
+
+<section class="auth">
+    <div class="card auth__card">
+        <h1>@T["Register.Title"]</h1>
+        <p class="auth__lead">@T["Register.Lead"]</p>
+        <div class="form-errors" asp-validation-summary="ModelOnly"></div>
+        <form method="post">
+        <div class="field">
+            <label class="field__label" asp-for="Input.DisplayName"></label>
+            <input class="input" asp-for="Input.DisplayName" type="text" autocomplete="name" required />
+            <span class="field__error" asp-validation-for="Input.DisplayName"></span>
+        </div>
+        <div class="field">
+            <label class="field__label" asp-for="Input.Email"></label>
+            <input class="input" asp-for="Input.Email" type="email" autocomplete="email" required />
+            <span class="field__error" asp-validation-for="Input.Email"></span>
+        </div>
+        <div class="field">
+            <label class="field__label" asp-for="Input.Password"></label>
+            <input class="input" asp-for="Input.Password" type="password" autocomplete="new-password" required />
+            <span class="field__hint">@T["Register.PasswordHint"]</span>
+            <span class="field__error" asp-validation-for="Input.Password"></span>
+        </div>
+        <div class="field">
+            <label class="check"><input asp-for="Input.AcceptTerms" /> <span>@T["Field.AcceptTerms"] (<a href="/terms">@T["Footer.Terms"]</a>, <a href="/privacy">@T["Footer.Privacy"]</a>)</span></label>
+            <span class="field__error" asp-validation-for="Input.AcceptTerms"></span>
+        </div>
+        <partial name="_Honeypot" />
+        <button class="btn btn--primary btn--block" type="submit">@T["Register.Submit"]</button>
+        </form>
+        <p class="auth__foot">@T["Register.HaveAccount"] <a href="/account/login">@T["Nav.Login"]</a></p>
+    </div>
+</section>

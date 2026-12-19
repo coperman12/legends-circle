@@ -1,0 +1,13 @@
+@page "/privacy"
+@using System.Globalization
+@{
+    ViewData["Title"] = T["Footer.Privacy"].Value;
+    var content = $"~/Pages/Content/_Privacy.{CultureInfo.CurrentUICulture.TwoLetterISOLanguageName}.cshtml";
+}
+
+<article class="section">
+    <div class="container container--narrow prose">
+        <h1>@T["Footer.Privacy"]</h1>
+        <partial name="@content" />
+    </div>
+</article>

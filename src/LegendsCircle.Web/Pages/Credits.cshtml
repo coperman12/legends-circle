@@ -1,0 +1,13 @@
+@page "/credits"
+@using System.Globalization
+@{
+    ViewData["Title"] = T["Footer.Credits"].Value;
+    var content = $"~/Pages/Content/_Credits.{CultureInfo.CurrentUICulture.TwoLetterISOLanguageName}.cshtml";
+}
+
+<article class="section">
+    <div class="container container--narrow prose">
+        <h1>@T["Footer.Credits"]</h1>
+        <partial name="@content" />
+    </div>
+</article>

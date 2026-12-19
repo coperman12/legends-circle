@@ -1,0 +1,50 @@
+@page "/contact"
+@using LegendsCircle.Core.Contact
+@model LegendsCircle.Web.Pages.ContactModel
+@{
+    ViewData["Title"] = T["Contact.Title"].Value;
+}
+
+<section class="section">
+    <div class="container container--narrow">
+        <p class="eyebrow">@T["Contact.Eyebrow"]</p>
+        <h1>@T["Contact.Title"]</h1>
+        <p class="lead">@T["Contact.Lead"]</p>
+
+        @if (Model.Sent)
+        {
+            <div class="alert alert--success" role="status"><span class="alert__title">@T["Contact.SentTitle"]</span>@T["Contact.SentText"]</div>
+        }
+        else
+        {
+            <form class="card" method="post">
+                <div class="field">
+                    <label class="field__label" asp-for="Input.Name"></label>
+                    <input class="input" asp-for="Input.Name" type="text" autocomplete="name" required />
+                    <span class="field__error" asp-validation-for="Input.Name"></span>
+                </div>
+                <div class="field">
+                    <label class="field__label" asp-for="Input.Email"></label>
+                    <input class="input" asp-for="Input.Email" type="email" autocomplete="email" required />
+                    <span class="field__error" asp-validation-for="Input.Email"></span>
+                </div>
+                <div class="field">
+                    <label class="field__label" asp-for="Input.Topic"></label>
+                    <select class="select" asp-for="Input.Topic">
+                        @foreach (var topic in ContactTopics.All)
+                        {
+                            <option value="@topic">@T["Contact.Topic." + topic]</option>
+                        }
+                    </select>
+                </div>
+                <div class="field">
+                    <label class="field__label" asp-for="Input.Message"></label>
+                    <textarea class="textarea" asp-for="Input.Message" rows="6" required></textarea>
+                    <span class="field__error" asp-validation-for="Input.Message"></span>
+                </div>
+                <partial name="_Honeypot" />
+                <button class="btn btn--primary" type="submit">@T["Contact.Submit"]</button>
+            </form>
+        }
+    </div>
+</section>

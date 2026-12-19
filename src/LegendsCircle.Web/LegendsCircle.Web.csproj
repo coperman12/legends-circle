@@ -5,6 +5,10 @@
     <ProjectReference Include="..\LegendsCircle.Data\LegendsCircle.Data.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <PackageReference Include="MailKit" Version="5.1.1" />
+  </ItemGroup>
+
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>

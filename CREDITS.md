@@ -2,7 +2,7 @@
 
 ## Media
 
-Every photo on the site comes from Wikimedia Commons or another source under a Creative Commons licence, and is shown with its author and licence. The full list is generated from the database and served at `/credits`. Videos are embedded from official YouTube channels and are not hosted here.
+The site has no photos yet. Every photo will come from Wikimedia Commons or another source under a Creative Commons licence, and will be shown with its author and licence. The full list will be on `/credits`. Videos will be embedded from official YouTube channels and not hosted here.
 
 ## Fonts
 

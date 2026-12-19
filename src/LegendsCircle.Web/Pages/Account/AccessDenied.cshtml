@@ -1,0 +1,12 @@
+@page "/account/access-denied"
+@{
+    ViewData["Title"] = T["Denied.Title"].Value;
+}
+
+<section class="auth">
+    <div class="card auth__card">
+        <h1>@T["Denied.Title"]</h1>
+        <p class="auth__lead">@T["Denied.Lead"]</p>
+        <a class="btn btn--primary btn--block" href="/members">@T["Nav.Account"]</a>
+    </div>
+</section>

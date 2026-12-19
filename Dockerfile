@@ -14,6 +14,8 @@ RUN dotnet publish src/LegendsCircle.Web/LegendsCircle.Web.csproj -c Release -o 
 FROM mcr.microsoft.com/dotnet/aspnet:10.0
 WORKDIR /app
 COPY --from=build /app .
+# The keys volume takes its ownership from this folder, so the app user can write to it.
+RUN mkdir -p /app/keys && chown $APP_UID /app/keys
 USER $APP_UID
 ENV ASPNETCORE_HTTP_PORTS=8080
 EXPOSE 8080

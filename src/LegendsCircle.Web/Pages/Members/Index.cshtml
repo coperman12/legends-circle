@@ -1,0 +1,23 @@
+@page "/members"
+@model LegendsCircle.Web.Pages.Members.IndexModel
+@{
+    ViewData["Title"] = T["Nav.Account"].Value;
+}
+
+<section class="hero hero--compact">
+    <div class="container hero__inner">
+        <p class="eyebrow eyebrow--gold">@(Model.IsInnerCircle ? T["Members.InnerCircle"] : T["Members.Member"])</p>
+        <h1 class="display">@T["Members.Welcome", Model.Member.DisplayName]</h1>
+        <p class="lead">@T["Members.Lead"]</p>
+    </div>
+</section>
+
+<section class="section section--tight">
+    <div class="container">
+        <dl class="facts card">
+            <div><dt>@T["Field.Name"]</dt><dd>@Model.Member.DisplayName</dd></div>
+            <div><dt>@T["Field.Email"]</dt><dd dir="ltr">@Model.Member.Email</dd></div>
+            <div><dt>@T["Members.Since"]</dt><dd>@Model.Member.CreatedAt.ToString("d MMMM yyyy")</dd></div>
+        </dl>
+    </div>
+</section>

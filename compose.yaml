@@ -1,4 +1,4 @@
-# Local development: MySQL 8.4 and the site. Copy .env.example to .env first.
+# Local development: MySQL 8.4, the site and a mail catcher. Copy .env.example to .env first.
 services:
   db:
     image: mysql:8.4
@@ -26,8 +26,23 @@ services:
     environment:
       ASPNETCORE_ENVIRONMENT: Development
       ConnectionStrings__LegendsCircle: "Server=db;Port=3306;Database=legends_circle;User ID=legends;Password=${DB_PASSWORD}"
+      DataProtection__KeysPath: /app/keys
+      Smtp__Host: mail
+      Smtp__Port: "1025"
+      Smtp__UseStartTls: "false"
+      Site__AdminEmail: admin@legends.test
     ports:
       - "127.0.0.1:8080:8080"
+    volumes:
+      - web-keys:/app/keys
+
+  # Catches every email instead of sending it. Inbox: http://localhost:8025
+  mail:
+    image: axllent/mailpit:v1.35.1
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8025:8025"
 
 volumes:
   db-data:
+  web-keys:

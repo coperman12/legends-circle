@@ -1,0 +1,21 @@
+@page "/account/resend-confirmation"
+@model LegendsCircle.Web.Pages.Account.ResendConfirmationModel
+@{
+    ViewData["Title"] = T["Resend.Title"].Value;
+}
+
+<section class="auth">
+    <div class="card auth__card">
+        <h1>@T["Resend.Title"]</h1>
+        <p class="auth__lead">@T["Resend.Lead"]</p>
+        <div class="form-errors" asp-validation-summary="ModelOnly"></div>
+        <form method="post">
+        <div class="field">
+            <label class="field__label" asp-for="Input.Email"></label>
+            <input class="input" asp-for="Input.Email" type="email" autocomplete="email" required />
+            <span class="field__error" asp-validation-for="Input.Email"></span>
+        </div>
+        <button class="btn btn--primary btn--block" type="submit">@T["Resend.Submit"]</button>
+        </form>
+    </div>
+</section>

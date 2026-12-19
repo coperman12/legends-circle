@@ -1,0 +1,14 @@
+@page "/account/check-email"
+@{
+    var key = HttpContext.Request.Query["reason"] == "reset" ? "CheckEmail.Reset" : "CheckEmail.Register";
+    ViewData["Title"] = T["CheckEmail.Title"].Value;
+}
+
+<section class="auth">
+    <div class="card auth__card">
+        <h1>@T["CheckEmail.Title"]</h1>
+        <p class="auth__lead">@T[key]</p>
+        <p class="field__hint">@T["CheckEmail.Hint"]</p>
+        <a class="btn btn--outline btn--block" href="/">@T["Error.Back"]</a>
+    </div>
+</section>

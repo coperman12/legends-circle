@@ -1,0 +1,21 @@
+@page "/account/confirm-email"
+@model LegendsCircle.Web.Pages.Account.ConfirmEmailModel
+@{
+    var key = Model.Succeeded ? "Confirm.Ok" : "Confirm.Failed";
+    ViewData["Title"] = T[key + ".Title"].Value;
+}
+
+<section class="auth">
+    <div class="card auth__card">
+        <h1>@T[key + ".Title"]</h1>
+        <p class="auth__lead">@T[key + ".Lead"]</p>
+        @if (Model.Succeeded)
+        {
+            <a class="btn btn--primary btn--block" href="/account/login">@T["Nav.Login"]</a>
+        }
+        else
+        {
+            <a class="btn btn--primary btn--block" href="/account/resend-confirmation">@T["Login.Resend"]</a>
+        }
+    </div>
+</section>

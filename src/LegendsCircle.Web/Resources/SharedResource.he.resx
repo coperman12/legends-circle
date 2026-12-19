@@ -41,4 +41,86 @@
   <data name="Error.Generic.Title" xml:space="preserve"><value>משהו השתבש</value></data>
   <data name="Error.Generic.Text" xml:space="preserve"><value>נסו שוב בעוד רגע.</value></data>
   <data name="Error.Back" xml:space="preserve"><value>חזרה לדף הבית</value></data>
+  <data name="Nav.Account" xml:space="preserve"><value>החשבון שלי</value></data>
+  <data name="Nav.Logout" xml:space="preserve"><value>יציאה</value></data>
+  <data name="Footer.AboutLink" xml:space="preserve"><value>אודות</value></data>
+  <data name="Footer.Contact" xml:space="preserve"><value>יצירת קשר</value></data>
+  <data name="Error.TooMany.Title" xml:space="preserve"><value>יותר מדי ניסיונות</value></data>
+  <data name="Error.TooMany.Text" xml:space="preserve"><value>חכו דקה ונסו שוב.</value></data>
+  <data name="Field.Name" xml:space="preserve"><value>שם</value></data>
+  <data name="Field.Email" xml:space="preserve"><value>מייל</value></data>
+  <data name="Field.Password" xml:space="preserve"><value>סיסמה</value></data>
+  <data name="Field.NewPassword" xml:space="preserve"><value>סיסמה חדשה</value></data>
+  <data name="Field.RememberMe" xml:space="preserve"><value>להשאיר אותי מחובר</value></data>
+  <data name="Field.AcceptTerms" xml:space="preserve"><value>אני מאשר/ת את התנאים ואת הודעת הפרטיות</value></data>
+  <data name="Field.Topic" xml:space="preserve"><value>נושא</value></data>
+  <data name="Field.Message" xml:space="preserve"><value>הודעה</value></data>
+  <data name="Validation.Required" xml:space="preserve"><value>{0}: שדה חובה</value></data>
+  <data name="Validation.Email" xml:space="preserve"><value>כתובת המייל לא תקינה</value></data>
+  <data name="Validation.MaxLength" xml:space="preserve"><value>{0}: עד {1} תווים</value></data>
+  <data name="Validation.AcceptTerms" xml:space="preserve"><value>כדי להמשיך צריך לאשר את התנאים</value></data>
+  <data name="Identity.Default" xml:space="preserve"><value>משהו השתבש. נסו שוב.</value></data>
+  <data name="Identity.PasswordMismatch" xml:space="preserve"><value>הסיסמה שגויה</value></data>
+  <data name="Identity.InvalidToken" xml:space="preserve"><value>הקישור לא תקין או שפג תוקפו. בקשו קישור חדש.</value></data>
+  <data name="Identity.InvalidEmail" xml:space="preserve"><value>כתובת המייל לא תקינה</value></data>
+  <data name="Identity.Duplicate" xml:space="preserve"><value>אי אפשר להשתמש בכתובת הזו</value></data>
+  <data name="Identity.PasswordTooShort" xml:space="preserve"><value>לפחות {0} תווים</value></data>
+  <data name="Identity.PasswordUniqueChars" xml:space="preserve"><value>לפחות {0} תווים שונים</value></data>
+  <data name="Register.Title" xml:space="preserve"><value>הצטרפות למועדון</value></data>
+  <data name="Register.Lead" xml:space="preserve"><value>החברות חינם. נשלח לכם קישור במייל לאימות הכתובת.</value></data>
+  <data name="Register.PasswordHint" xml:space="preserve"><value>לפחות 10 תווים. משפט קצר הוא בחירה טובה.</value></data>
+  <data name="Register.Submit" xml:space="preserve"><value>יצירת חשבון</value></data>
+  <data name="Register.HaveAccount" xml:space="preserve"><value>כבר חברים?</value></data>
+  <data name="Login.Title" xml:space="preserve"><value>ברוכים השבים</value></data>
+  <data name="Login.Invalid" xml:space="preserve"><value>המייל או הסיסמה שגויים</value></data>
+  <data name="Login.LockedOut" xml:space="preserve"><value>יותר מדי ניסיונות שנכשלו. נסו שוב בעוד 15 דקות או אפסו את הסיסמה.</value></data>
+  <data name="Login.NotConfirmed" xml:space="preserve"><value>כתובת המייל עדיין לא אומתה.</value></data>
+  <data name="Login.Resend" xml:space="preserve"><value>שליחת קישור חדש</value></data>
+  <data name="Login.ResetDone" xml:space="preserve"><value>הסיסמה שונתה. אפשר להיכנס.</value></data>
+  <data name="Login.Forgot" xml:space="preserve"><value>שכחתם סיסמה?</value></data>
+  <data name="Login.NoAccount" xml:space="preserve"><value>עוד לא חברים?</value></data>
+  <data name="Forgot.Title" xml:space="preserve"><value>איפוס סיסמה</value></data>
+  <data name="Forgot.Lead" xml:space="preserve"><value>הזינו את המייל ונשלח קישור לבחירת סיסמה חדשה.</value></data>
+  <data name="Forgot.Submit" xml:space="preserve"><value>שליחת קישור</value></data>
+  <data name="Resend.Title" xml:space="preserve"><value>אימות המייל</value></data>
+  <data name="Resend.Lead" xml:space="preserve"><value>הזינו את המייל ונשלח קישור אימות חדש.</value></data>
+  <data name="Resend.Submit" xml:space="preserve"><value>שליחת קישור</value></data>
+  <data name="Reset.Title" xml:space="preserve"><value>בחירת סיסמה חדשה</value></data>
+  <data name="Reset.Submit" xml:space="preserve"><value>שמירת הסיסמה</value></data>
+  <data name="Confirm.Ok.Title" xml:space="preserve"><value>אתם בפנים</value></data>
+  <data name="Confirm.Ok.Lead" xml:space="preserve"><value>המייל אומת. היכנסו כדי להגיע למועדון.</value></data>
+  <data name="Confirm.Failed.Title" xml:space="preserve"><value>הקישור לא עבד</value></data>
+  <data name="Confirm.Failed.Lead" xml:space="preserve"><value>הוא לא תקין או שפג תוקפו. אפשר לבקש חדש.</value></data>
+  <data name="CheckEmail.Title" xml:space="preserve"><value>בדקו את המייל</value></data>
+  <data name="CheckEmail.Register" xml:space="preserve"><value>שלחנו לכם הודעה. פתחו את הקישור שבה כדי להמשיך.</value></data>
+  <data name="CheckEmail.Reset" xml:space="preserve"><value>אם יש חשבון עם הכתובת הזו, קישור לאיפוס בדרך אליכם.</value></data>
+  <data name="CheckEmail.Hint" xml:space="preserve"><value>לא הגיע? בדקו בתיקיית הספאם.</value></data>
+  <data name="Denied.Title" xml:space="preserve"><value>אין גישה לעמוד הזה</value></data>
+  <data name="Denied.Lead" xml:space="preserve"><value>לחשבון שלכם אין הרשאה לעמוד הזה.</value></data>
+  <data name="Members.Welcome" xml:space="preserve"><value>שלום, {0}</value></data>
+  <data name="Members.Lead" xml:space="preserve"><value>חוויות, שותפים והטבות ייפתחו כאן בקרוב.</value></data>
+  <data name="Members.Member" xml:space="preserve"><value>חבר מועדון</value></data>
+  <data name="Members.InnerCircle" xml:space="preserve"><value>Inner Circle</value></data>
+  <data name="Members.Since" xml:space="preserve"><value>חברות מאז</value></data>
+  <data name="Contact.Eyebrow" xml:space="preserve"><value>שירות לחברים</value></data>
+  <data name="Contact.Title" xml:space="preserve"><value>יצירת קשר</value></data>
+  <data name="Contact.Lead" xml:space="preserve"><value>שאלות על המועדון, על שותפויות או על הדמו.</value></data>
+  <data name="Contact.Submit" xml:space="preserve"><value>שליחה</value></data>
+  <data name="Contact.SentTitle" xml:space="preserve"><value>ההודעה התקבלה</value></data>
+  <data name="Contact.SentText" xml:space="preserve"><value>תודה שכתבתם לנו.</value></data>
+  <data name="Contact.Topic.general" xml:space="preserve"><value>כללי</value></data>
+  <data name="Contact.Topic.membership" xml:space="preserve"><value>חברות במועדון</value></data>
+  <data name="Contact.Topic.partnership" xml:space="preserve"><value>שותפות</value></data>
+  <data name="Contact.Topic.press" xml:space="preserve"><value>תקשורת</value></data>
+  <data name="Email.Greeting" xml:space="preserve"><value>שלום {0},</value></data>
+  <data name="Email.Footer" xml:space="preserve"><value>פרויקט הדגמה. אם לא ביקשתם את המייל הזה, אפשר להתעלם ממנו.</value></data>
+  <data name="Email.Confirm.Subject" xml:space="preserve"><value>אימות כתובת המייל</value></data>
+  <data name="Email.Confirm.Body" xml:space="preserve"><value>תודה שהצטרפתם ל-The Legends Circle. אמתו את הכתובת כדי להפעיל את החשבון.</value></data>
+  <data name="Email.Confirm.Button" xml:space="preserve"><value>אימות המייל</value></data>
+  <data name="Email.Exists.Subject" xml:space="preserve"><value>כבר יש לכם חשבון</value></data>
+  <data name="Email.Exists.Body" xml:space="preserve"><value>מישהו ניסה להירשם עם הכתובת הזו, אבל כבר יש לה חשבון. אם זה אתם, היכנסו או אפסו את הסיסמה.</value></data>
+  <data name="Email.Exists.Button" xml:space="preserve"><value>כניסה</value></data>
+  <data name="Email.Reset.Subject" xml:space="preserve"><value>איפוס סיסמה</value></data>
+  <data name="Email.Reset.Body" xml:space="preserve"><value>בקישור הזה אפשר לבחור סיסמה חדשה.</value></data>
+  <data name="Email.Reset.Button" xml:space="preserve"><value>בחירת סיסמה חדשה</value></data>
 </root>

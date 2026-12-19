@@ -13,7 +13,7 @@ A members club where football fans meet the legends: dinners, legends matches an
 | Web | ASP.NET Core 10 (LTS), Razor Pages, plain CSS with design tokens, a little JavaScript |
 | Data | MySQL 8.4, Dapper with parameterized SQL, stored procedures for multi-step work. No ORM |
 | Schema | Numbered SQL scripts applied by DbUp on startup |
-| Auth | ASP.NET Core Identity with Dapper stores *(planned)* |
+| Auth | ASP.NET Core Identity with hand-written Dapper stores, confirmed email, lockout |
 | i18n | English and Hebrew, full right-to-left layout through logical CSS properties |
 | Ops | Docker Compose, GitHub Actions, Traefik on a VPS *(planned)* |
 
@@ -26,7 +26,7 @@ cp .env.example .env    # then set your own passwords
 docker compose up --build
 ```
 
-The site runs at http://localhost:8080, the health check at `/health` and the style guide at `/styleguide`. MySQL is published on `127.0.0.1:3307` for local tools.
+The site runs at http://localhost:8080, the health check at `/health` and the style guide at `/styleguide`. Emails are not sent: [Mailpit](https://mailpit.axllent.org/) catches them at http://localhost:8025. MySQL is published on `127.0.0.1:3307` for local tools.
 
 Without Docker, run `dotnet run --project src/LegendsCircle.Web` with `ConnectionStrings__LegendsCircle` set; without it the site runs with no database.
 
@@ -35,6 +35,8 @@ Without Docker, run `dotnet run --project src/LegendsCircle.Web` with `Connectio
 ```bash
 dotnet test
 ```
+
+Docker must be running: the membership tests start a throwaway MySQL 8.4 with Testcontainers and run the real migrations.
 
 ## Layout
 
@@ -53,7 +55,7 @@ tests/
 ## Roadmap
 
 1. Infrastructure and design system ✅
-2. Public site, registration and sign-in
+2. Public site, registration and sign-in ✅
 3. Players directory and import from Wikidata and Wikimedia Commons
 4. Member area: experiences with a 3D globe, partners, benefits, journal
 5. Bookings, waiting lists and notifications

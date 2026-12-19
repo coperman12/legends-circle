@@ -1,0 +1,13 @@
+@page "/terms"
+@using System.Globalization
+@{
+    ViewData["Title"] = T["Footer.Terms"].Value;
+    var content = $"~/Pages/Content/_Terms.{CultureInfo.CurrentUICulture.TwoLetterISOLanguageName}.cshtml";
+}
+
+<article class="section">
+    <div class="container container--narrow prose">
+        <h1>@T["Footer.Terms"]</h1>
+        <partial name="@content" />
+    </div>
+</article>

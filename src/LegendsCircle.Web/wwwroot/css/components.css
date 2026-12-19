@@ -462,3 +462,104 @@ a.card:hover,
 .sg-card-title {
   margin-top: var(--space-4);
 }
+
+/* Account pages */
+.auth {
+  display: grid;
+  place-items: center;
+  padding: var(--space-8) var(--space-4);
+}
+
+.auth__card {
+  width: min(100%, 460px);
+}
+
+.auth__card h1 {
+  font-size: var(--text-2xl);
+}
+
+.auth__lead {
+  color: var(--color-muted);
+}
+
+.auth__card .alert {
+  margin-bottom: var(--space-5);
+}
+
+.auth__row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+  font-size: var(--text-sm);
+}
+
+.auth__foot {
+  margin-top: var(--space-5);
+  font-size: var(--text-sm);
+  text-align: center;
+}
+
+.btn--block {
+  width: 100%;
+}
+
+.form-errors ul {
+  margin: 0 0 var(--space-5);
+  padding: var(--space-3) var(--space-4);
+  border-inline-start: 4px solid var(--danger);
+  background: rgb(163 58 44 / 0.08);
+  color: var(--danger);
+  font-size: var(--text-sm);
+  list-style: none;
+}
+
+.form-errors.validation-summary-valid {
+  display: none;
+}
+
+.input-validation-error {
+  border-color: var(--danger);
+}
+
+/* Honeypot: off-screen instead of display:none, which bots look for */
+.hp-field {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* Long text */
+.prose h2 {
+  margin-top: var(--space-6);
+  font-size: var(--text-xl);
+}
+
+.prose ul {
+  padding-inline-start: var(--space-5);
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: var(--space-5);
+  margin: 0;
+}
+
+.facts dt {
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+.facts dd {
+  margin: 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+[dir="rtl"] .facts dd[dir="ltr"] {
+  text-align: right;
+}
