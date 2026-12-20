@@ -4,6 +4,8 @@
 
 A members club where football fans meet the legends: dinners, legends matches and stadium tours, a players directory, a journal, partner benefits and a foundation that takes donations. It is a portfolio project, built end to end in ASP.NET Core with a hand-written data layer over MySQL.
 
+**Live demo: https://legends.copermans.tech** The sign-in page lets you in as a member or as an admin, no registration needed.
+
 > **Demo project.** Not affiliated with any player, club or league. Payments run in Stripe test mode only. See [CREDITS.md](CREDITS.md).
 
 ## Stack
@@ -142,7 +144,7 @@ Registration stays closed until an SMTP server is set, because an address has to
 5. Bookings, waiting lists, notifications, profile and the admin area ✅
 6. Donations with Stripe test mode ✅
 7. Full Hebrew content ✅
-8. Live demo
+8. [Live demo](https://legends.copermans.tech) ✅
 
 ## License
 
