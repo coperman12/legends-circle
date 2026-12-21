@@ -19,16 +19,22 @@ case "$base" in
     ;;
 esac
 
-# Inside the container, the host's localhost is host.docker.internal.
-target="${base/localhost/host.docker.internal}"
-target="${target/127.0.0.1/host.docker.internal}"
+# The site listens on the host's 127.0.0.1 only. On Linux the container shares the host's network;
+# Docker Desktop (Mac, Windows) cannot, and reaches the host as host.docker.internal instead.
+network=(--network host)
+target="$base"
+if [[ "$(uname -s)" != "Linux" ]]; then
+  network=(--add-host=host.docker.internal:host-gateway)
+  target="${base/localhost/host.docker.internal}"
+  target="${target/127.0.0.1/host.docker.internal}"
+fi
 
 here="$(cd "$(dirname "$0")" && pwd)"
 stamp="$(date -u +%Y%m%d-%H%M%S)"
 mkdir -p "$here/results"
 
-docker run --rm -i \
-  --add-host=host.docker.internal:host-gateway \
+# As the current user, so k6 can write its reports into the mounted folder.
+docker run --rm -i "${network[@]}" --user "$(id -u):$(id -g)" \
   -e BASE_URL="$target" -e PROFILE="$profile" \
   -e K6_WEB_DASHBOARD=true -e K6_WEB_DASHBOARD_EXPORT="/load/results/$profile-$stamp.html" \
   -v "$here:/load" \
