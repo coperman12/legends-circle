@@ -72,6 +72,8 @@ A page fails when it answers with an error, logs a script error, or is wider tha
 
 Each deploy keeps the version it replaces (image `legends-circle:previous` and `src.previous`). A rollback brings back the code only: migrations only add, so the previous code runs on the newer schema, and it re-creates its own stored procedures when it starts. `rollback.sh` also works by hand.
 
+After a rollback, `alert.sh` on the server posts the details (versions, reason, failed tests) to a webhook, which emails me, so a rollback is noticed even when nobody watches the deploy. Mine is an n8n workflow that sends through Gmail. The webhook address is a secret and lives only in the server's `.env` (`ALERT_WEBHOOK_URL`); without it the rollback still happens, with no email.
+
 The accounts the check opens have addresses on `deploy-check.invalid`, a reserved domain that never receives mail, and the confirmation link comes from the server through SSH (`check-link`, which refuses any other address). Whatever happens, `remove-check-accounts` runs at the end, so no check account stays behind. The demo accounts it opens delete themselves too.
 
 ### Load tests
@@ -177,7 +179,7 @@ With `Site:DemoAccounts` on, the sign-in page has two buttons: enter as a member
 
 ## Deploy
 
-`deploy/` runs the site on a server that already has Traefik: the web app, MySQL on a private network, and a nightly dump kept for 14 days. Put `docker-compose.yml`, `backup.sh`, `receive.sh`, `rollback.sh` and a filled-in `.env` in `/docker/legends`, then send the committed code:
+`deploy/` runs the site on a server that already has Traefik: the web app, MySQL on a private network, and a nightly dump kept for 14 days. Put `docker-compose.yml`, `backup.sh`, `receive.sh`, `rollback.sh`, `alert.sh` and a filled-in `.env` in `/docker/legends`, then send the committed code:
 
 ```bash
 ./deploy/deploy.sh my-server
