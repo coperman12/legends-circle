@@ -9,6 +9,8 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.AspNetCore.TestHost;
 using Microsoft.Extensions.DependencyInjection;
+using Serilog.Core;
+using Serilog.Events;
 using MySqlConnector;
 using Testcontainers.MySql;
 
@@ -20,6 +22,9 @@ public sealed class MySqlSiteFactory : WebApplicationFactory<Program>, IAsyncLif
     private readonly MySqlContainer _mysql = new MySqlBuilder("mysql:8.4").Build();
 
     public ConcurrentQueue<EmailMessage> Outbox { get; } = new();
+
+    /// <summary>Every log event the site wrote at its configured levels.</summary>
+    public ConcurrentQueue<LogEvent> Logs { get; } = new();
 
     public async Task InitializeAsync() => await _mysql.StartAsync();
 
@@ -52,9 +57,15 @@ public sealed class MySqlSiteFactory : WebApplicationFactory<Program>, IAsyncLif
         {
             services.AddSingleton<IEmailSender>(new OutboxSender(Outbox));
             services.AddSingleton<IPaymentGateway>(Gateway);
+            services.AddSingleton<ILogEventSink>(new LogCollector(Logs));
             // Check the sign-in cookie on every request instead of once a minute.
             services.Configure<SecurityStampValidatorOptions>(options => options.ValidationInterval = TimeSpan.Zero);
         });
+    }
+
+    private sealed class LogCollector(ConcurrentQueue<LogEvent> logs) : ILogEventSink
+    {
+        public void Emit(LogEvent logEvent) => logs.Enqueue(logEvent);
     }
 
     private sealed class OutboxSender(ConcurrentQueue<EmailMessage> outbox) : IEmailSender

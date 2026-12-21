@@ -11,7 +11,7 @@ namespace LegendsCircle.Web.Pages.Account;
 
 [EnableRateLimiting(RateLimits.Forms)]
 public class LoginModel(
-    SignInManager<AppUser> signIn, UserManager<AppUser> users, IStringLocalizer<SharedResource> t) : PageModel
+    SignInManager<AppUser> signIn, UserManager<AppUser> users, IStringLocalizer<SharedResource> t, ILogger<LoginModel> logger) : PageModel
 {
     [BindProperty]
     public InputModel Input { get; set; } = new();
@@ -37,6 +37,7 @@ public class LoginModel(
         var user = await users.FindByEmailAsync(Input.Email.Trim());
         if (user is null)
         {
+            logger.SignInUnknown();
             return Invalid();
         }
 
@@ -46,15 +47,17 @@ public class LoginModel(
             // Wrong guesses count towards the lockout here too, as they do for confirmed accounts.
             if (await users.IsLockedOutAsync(user))
             {
-                return LockedOut();
+                return LockedOut(user);
             }
 
             if (!await users.CheckPasswordAsync(user, Input.Password))
             {
                 await users.AccessFailedAsync(user);
+                logger.SignInFailed(user.Id, "wrong-password");
                 return Invalid();
             }
 
+            logger.SignInFailed(user.Id, "not-confirmed");
             NotConfirmed = true;
             return Page();
         }
@@ -62,13 +65,16 @@ public class LoginModel(
         var result = await signIn.PasswordSignInAsync(user, Input.Password, Input.RememberMe, lockoutOnFailure: true);
         if (result.IsLockedOut)
         {
-            return LockedOut();
+            return LockedOut(user);
         }
 
         if (!result.Succeeded)
         {
+            logger.SignInFailed(user.Id, "wrong-password");
             return Invalid();
         }
+
+        logger.SignedIn(user.Id);
 
         user.LastLoginAt = DateTime.UtcNow;
         await users.UpdateAsync(user);
@@ -81,8 +87,9 @@ public class LoginModel(
         return Page();
     }
 
-    private PageResult LockedOut()
+    private PageResult LockedOut(AppUser user)
     {
+        logger.LockedOut(user.Id);
         ModelState.AddModelError(string.Empty, t["Login.LockedOut"]);
         return Page();
     }

@@ -8,7 +8,8 @@ namespace LegendsCircle.Web.Pages.Experiences;
 
 [EnableRateLimiting(RateLimits.Forms)]
 public class DetailsModel(
-    IExperienceCatalog catalog, IBookings bookings, AdminNotifier notifier, BookingMailer mailer, TimeProvider clock) : PageModel
+    IExperienceCatalog catalog, IBookings bookings, AdminNotifier notifier, BookingMailer mailer, TimeProvider clock,
+    ILogger<DetailsModel> logger) : PageModel
 {
     public Experience Experience { get; private set; } = null!;
 
@@ -62,6 +63,7 @@ public class DetailsModel(
         }
 
         var result = await bookings.RequestAsync(Experience.Id, User.MemberId(), note, cancellationToken);
+        logger.BookingRequested(User.MemberId(), Experience.Slug, result.ToString());
         if (result == BookingRequestResult.Requested)
         {
             await notifier.SendAsync($"Participation request: {Experience.Slug}",
@@ -89,6 +91,7 @@ public class DetailsModel(
         }
 
         var (result, promotedId) = await bookings.CancelAsync(Experience.Id, User.MemberId(), cancellationToken);
+        logger.BookingCancelled(User.MemberId(), Experience.Slug, result.ToString());
         BookingMessage = result switch
         {
             BookingCancelResult.Cancelled => "Booking.CancelDone",
@@ -97,6 +100,7 @@ public class DetailsModel(
         };
         if (promotedId is { } id)
         {
+            logger.BookingPromoted(id);
             await mailer.SendAsync(id, this, promoted: true, cancellationToken);
         }
 

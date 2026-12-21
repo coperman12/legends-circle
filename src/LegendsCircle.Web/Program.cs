@@ -23,8 +23,12 @@ using LegendsCircle.Web.Infrastructure;
 using Microsoft.AspNetCore.DataProtection;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Localization;
+using Serilog;
 
 var builder = WebApplication.CreateBuilder(args);
+// Its own logger, not the static Log.Logger: the tests run several sites side by side.
+builder.Services.AddSerilog(
+    (services, log) => SiteLogging.Configure(log, builder.Configuration, builder.Environment, services), preserveStaticLogger: true);
 
 // Localization
 builder.Services.AddLocalization(options => options.ResourcesPath = "Resources");
@@ -163,6 +167,13 @@ var permitsPerMinute = builder.Configuration.GetValue("RateLimiting:FormPermitsP
 builder.Services.AddRateLimiter(options =>
 {
     options.RejectionStatusCode = StatusCodes.Status429TooManyRequests;
+    options.OnRejected = (context, _) =>
+    {
+        var http = context.HttpContext;
+        http.RequestServices.GetRequiredService<ILoggerFactory>().CreateLogger("LegendsCircle.RateLimiting")
+            .RateLimited(http.Request.Method, http.Request.Path);
+        return ValueTask.CompletedTask;
+    };
     options.AddPolicy(RateLimits.Forms, context => HttpMethods.IsPost(context.Request.Method)
         ? RateLimitPartition.GetFixedWindowLimiter(
             context.Connection.RemoteIpAddress?.ToString() ?? "unknown",
@@ -203,6 +214,11 @@ if (!app.Environment.IsDevelopment())
     app.UseHsts();
 }
 
+app.UseSerilogRequestLogging(options =>
+{
+    SiteLogging.ConfigureRequests(options);
+    options.Logger = app.Services.GetService<Serilog.ILogger>();
+});
 app.UseMiddleware<SecurityHeadersMiddleware>();
 app.UseStatusCodePagesWithReExecute("/Error/{0}");
 app.UseHttpsRedirection();

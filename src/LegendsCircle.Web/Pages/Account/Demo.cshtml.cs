@@ -17,7 +17,7 @@ namespace LegendsCircle.Web.Pages.Account;
 [EnableRateLimiting(RateLimits.Forms)]
 public class DemoModel(
     UserManager<AppUser> users, SignInManager<AppUser> signIn, IDemoData demo,
-    IOptions<SiteOptions> site, IStringLocalizer<SharedResource> t) : PageModel
+    IOptions<SiteOptions> site, IStringLocalizer<SharedResource> t, ILogger<DemoModel> logger) : PageModel
 {
     public IActionResult OnGet() => site.Value.DemoAccounts ? RedirectToPage("Login") : NotFound();
 
@@ -54,6 +54,7 @@ public class DemoModel(
             await demo.FurnishMemberAsync(user.Id, cancellationToken);
         }
 
+        logger.DemoEntered(asAdmin ? "admin" : "member", user.Id);
         await signIn.SignInAsync(user, isPersistent: false);
         return RedirectToPage(asAdmin ? "/Admin/Index" : "/Members/Index");
     }

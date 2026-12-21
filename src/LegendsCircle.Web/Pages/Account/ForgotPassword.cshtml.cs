@@ -9,7 +9,7 @@ using Microsoft.AspNetCore.RateLimiting;
 namespace LegendsCircle.Web.Pages.Account;
 
 [EnableRateLimiting(RateLimits.Forms)]
-public class ForgotPasswordModel(UserManager<AppUser> users, AccountMailer mailer) : PageModel
+public class ForgotPasswordModel(UserManager<AppUser> users, AccountMailer mailer, ILogger<ForgotPasswordModel> logger) : PageModel
 {
     [BindProperty]
     public InputModel Input { get; set; } = new();
@@ -25,7 +25,8 @@ public class ForgotPasswordModel(UserManager<AppUser> users, AccountMailer maile
             return Page();
         }
 
-        // The answer is the same whether or not the account exists.
+        // The answer is the same whether or not the account exists, and so is the log.
+        logger.PasswordResetAsked();
         var user = await users.FindByEmailAsync(Input.Email.Trim());
         if (user is { EmailConfirmed: true })
         {

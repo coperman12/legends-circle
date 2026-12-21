@@ -5,7 +5,7 @@ using Microsoft.AspNetCore.Mvc.RazorPages;
 
 namespace LegendsCircle.Web.Pages.Admin;
 
-public class BookingsModel(IBookings bookings, BookingMailer mailer, TimeProvider clock) : PageModel
+public class BookingsModel(IBookings bookings, BookingMailer mailer, TimeProvider clock, ILogger<BookingsModel> logger) : PageModel
 {
     [BindProperty(SupportsGet = true)]
     public string? Status { get; set; }
@@ -29,6 +29,7 @@ public class BookingsModel(IBookings bookings, BookingMailer mailer, TimeProvide
         }
 
         var result = await bookings.DecideAsync(id, decision, User.MemberId(), User.DeskScope(), cancellationToken);
+        logger.BookingDecided(User.MemberId(), id, decision, result.ToString());
         if (result is BookingDecisionResult.Approved or BookingDecisionResult.Waitlisted or BookingDecisionResult.Declined)
         {
             await mailer.SendAsync(id, this, promoted: false, cancellationToken);

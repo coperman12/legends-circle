@@ -12,7 +12,8 @@ namespace LegendsCircle.Web.Pages.Account;
 
 [EnableRateLimiting(RateLimits.Forms)]
 public class RegisterModel(
-    UserManager<AppUser> users, AccountMailer mailer, IOptions<SiteOptions> site, IStringLocalizer<SharedResource> t) : PageModel
+    UserManager<AppUser> users, AccountMailer mailer, IOptions<SiteOptions> site, IStringLocalizer<SharedResource> t,
+    ILogger<RegisterModel> logger) : PageModel
 {
     public bool IsOpen => site.Value.RegistrationOpen;
 
@@ -74,6 +75,7 @@ public class RegisterModel(
         if (existing is not null)
         {
             await mailer.SendAlreadyRegisteredAsync(existing, this, cancellationToken);
+            logger.RegisteredTwice();
             return RedirectToPage("CheckEmail");
         }
 
@@ -89,6 +91,7 @@ public class RegisterModel(
         }
 
         await users.AddToRoleAsync(user, AppRole.Member);
+        logger.Registered(user.Id);
         await mailer.SendConfirmationAsync(user, this, cancellationToken);
         return RedirectToPage("CheckEmail");
     }

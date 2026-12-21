@@ -7,7 +7,7 @@ using Microsoft.AspNetCore.Mvc.RazorPages;
 
 namespace LegendsCircle.Web.Pages.Admin;
 
-public class MembersModel(IAdminDesk desk, UserManager<AppUser> users, INotifications notifications) : PageModel
+public class MembersModel(IAdminDesk desk, UserManager<AppUser> users, INotifications notifications, ILogger<MembersModel> logger) : PageModel
 {
     [BindProperty(SupportsGet = true)]
     public string? Q { get; set; }
@@ -32,6 +32,7 @@ public class MembersModel(IAdminDesk desk, UserManager<AppUser> users, INotifica
                 : await users.RemoveFromRoleAsync(member, AppRole.InnerCircle);
             if (result.Succeeded)
             {
+                logger.InnerCircleChanged(User.MemberId(), inner ? "granted" : "removed", member.Id);
                 await desk.RecordAsync(
                     inner ? AuditActions.InnerCircleGranted : AuditActions.InnerCircleRemoved, User.MemberId(), member.Id, cancellationToken);
                 await notifications.AddAsync(

@@ -18,6 +18,7 @@ A members club where football fans meet the legends: dinners, legends matches an
 | Auth | ASP.NET Core Identity with hand-written Dapper stores, confirmed email, lockout |
 | i18n | English and Hebrew, full right-to-left layout through logical CSS properties |
 | Ops | Docker Compose, GitHub Actions, Traefik on a VPS |
+| Logs | Serilog with levels, ECS JSON lines, shipped by Filebeat to Elasticsearch and read in Kibana |
 
 ## Run locally
 
@@ -188,6 +189,18 @@ With `Site:DemoAccounts` on, the sign-in page has two buttons: enter as a member
 It then runs the check against the live site (see [Tests](#tests)). `SKIP_CHECK=1` skips it.
 
 Registration stays closed until an SMTP server is set, because an address has to be confirmed.
+
+## Logs
+
+The site logs through Serilog. Levels come from the `Serilog` section of `appsettings.json`; on the server, `LOG_LEVEL` in `.env` (Verbose, Debug, Information, Warning, Error, Fatal) sets the default without a rebuild, only a restart.
+
+- **Production** writes one [ECS](https://www.elastic.co/guide/en/ecs/current/index.html) JSON object per line to the console. Development writes readable lines.
+- **Requests:** one line each, with method, path, status, time, culture and the member id when signed in. 5xx is Error; `/health` and files (css, js, images) stay below Information.
+- **Events** have fixed ids (`event.code`), defined in one place, `Infrastructure/LogEvents.cs`: 1xxx accounts, 2xxx experiences, 3xxx admin, 4xxx contact, 9xxx protection. For example 1013 is a failed sign-in with its reason, 2003 a waiting request that moved up.
+- **Privacy:** members appear by id only. No email address, name, note or password goes into a log, and tests check it on a real sign-up and sign-in.
+- **Version:** each line carries `service.version`, the commit that `receive.sh` writes into the image.
+
+On my server Filebeat reads the output of every container (this site, my other sites, n8n and Traefik's access log), Elasticsearch keeps it for 14 days, and Kibana shows it behind a sign-in. That stack lives outside this repository.
 
 ## Roadmap
 

@@ -14,7 +14,8 @@ public class DeleteAccountModel(
     SignInManager<AppUser> signIn,
     IAccountRemoval removal,
     BookingMailer mailer,
-    IStringLocalizer<SharedResource> t) : PageModel
+    IStringLocalizer<SharedResource> t,
+    ILogger<DeleteAccountModel> logger) : PageModel
 {
     [BindProperty]
     public string? Password { get; set; }
@@ -49,6 +50,7 @@ public class DeleteAccountModel(
         NeedsPassword = await users.HasPasswordAsync(member);
         if (IsBlocked)
         {
+            logger.AdminDeleteBlocked(member.Id);
             return Page();
         }
 
@@ -68,8 +70,10 @@ public class DeleteAccountModel(
         }
 
         var promoted = await removal.RemoveAsync(member.Id, cancellationToken);
+        logger.AccountDeleted(member.Id, promoted.Count);
         foreach (var bookingId in promoted)
         {
+            logger.BookingPromoted(bookingId);
             await mailer.SendAsync(bookingId, this, promoted: true, cancellationToken);
         }
 

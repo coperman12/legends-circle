@@ -8,7 +8,7 @@ using Microsoft.AspNetCore.RateLimiting;
 namespace LegendsCircle.Web.Pages;
 
 [EnableRateLimiting(RateLimits.Forms)]
-public class ContactModel(IContactRequestRepository requests, AdminNotifier notifier) : PageModel
+public class ContactModel(IContactRequestRepository requests, AdminNotifier notifier, ILogger<ContactModel> logger) : PageModel
 {
     [BindProperty]
     public InputModel Input { get; set; } = new();
@@ -44,6 +44,7 @@ public class ContactModel(IContactRequestRepository requests, AdminNotifier noti
         var request = new ContactRequest(
             Input.Name.Trim(), Input.Email.Trim(), Input.Topic, Input.Message.Trim(), this.CurrentCulture());
         var id = await requests.AddAsync(request, cancellationToken);
+        logger.ContactReceived(id);
         await notifier.SendAsync($"Contact request #{id}: {request.Topic}",
             $"From: {request.Name} <{request.Email}>\nTopic: {request.Topic}\n\n{request.Message}", cancellationToken);
 

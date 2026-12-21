@@ -5,7 +5,7 @@ using Microsoft.AspNetCore.Mvc.RazorPages;
 
 namespace LegendsCircle.Web.Pages.Account;
 
-public class ConfirmEmailModel(UserManager<AppUser> users) : PageModel
+public class ConfirmEmailModel(UserManager<AppUser> users, ILogger<ConfirmEmailModel> logger) : PageModel
 {
     public bool Succeeded { get; private set; }
 
@@ -15,10 +15,19 @@ public class ConfirmEmailModel(UserManager<AppUser> users) : PageModel
         var user = string.IsNullOrEmpty(userId) ? null : await users.FindByIdAsync(userId);
         if (user is null || token is null)
         {
+            logger.ConfirmationRefused();
             return;
         }
 
         // Opening the link twice, or a mail scanner opening it first, is not an error.
         Succeeded = (await users.ConfirmEmailAsync(user, token)).Succeeded;
+        if (Succeeded)
+        {
+            logger.EmailConfirmed(user.Id);
+        }
+        else
+        {
+            logger.ConfirmationRefused();
+        }
     }
 }

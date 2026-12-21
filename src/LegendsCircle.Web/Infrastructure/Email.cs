@@ -25,6 +25,7 @@ public sealed class SmtpEmailSender(SmtpOptions options, ILogger<SmtpEmailSender
         // .invalid is reserved and never receives mail: demo and deploy-check accounts live there.
         if (message.To.EndsWith(".invalid", StringComparison.OrdinalIgnoreCase))
         {
+            logger.LogDebug("Email '{Subject}' not sent: the address is on a reserved domain", message.Subject);
             return;
         }
 

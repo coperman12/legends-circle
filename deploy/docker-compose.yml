@@ -34,6 +34,8 @@ services:
         condition: service_healthy
     environment:
       ASPNETCORE_ENVIRONMENT: Production
+      # Verbose, Debug, Information, Warning, Error or Fatal. JSON lines (ECS) go to the console for Filebeat.
+      Serilog__MinimumLevel__Default: ${LOG_LEVEL:-Information}
       # Trust X-Forwarded-For and X-Forwarded-Proto from Traefik: links in emails and from Stripe are https,
       # and the form limit counts visitors, not the proxy. Safe because only Traefik can reach this container.
       ASPNETCORE_FORWARDEDHEADERS_ENABLED: "true"
