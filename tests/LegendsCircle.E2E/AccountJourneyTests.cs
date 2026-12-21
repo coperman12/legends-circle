@@ -5,7 +5,8 @@ using Microsoft.Playwright;
 namespace LegendsCircle.E2E;
 
 /// <summary>
-/// A whole life of an account: register, confirm, sign in, ask to join an experience, cancel, delete the account.
+/// The life of an account: register, confirm, sign in, ask to join an experience, cancel, delete the account.
+/// Signing up, in and out of existence is critical: when it breaks after a deploy, the previous version comes back.
 /// It runs on the live site after each deploy too, with an address on a reserved domain that never gets mail,
 /// and whatever happens the account is gone at the end.
 /// </summary>
@@ -17,22 +18,39 @@ public sealed partial class AccountJourneyTests(BrowserFixture browser)
     [Fact]
     [Trait("Category", "Deploy")]
     [Trait("Category", "Regression")]
-    public async Task Register_confirm_book_cancel_and_delete()
+    [Trait("Severity", "Critical")]
+    public async Task Register_confirm_sign_in_and_delete()
     {
-        var email = $"check-{Guid.NewGuid():N}{CheckDomain}";
-        var password = $"Check-{Guid.NewGuid():N}";
+        var (email, password) = NewCheckAccount();
         try
         {
             await using var visit = await browser.VisitAsync();
-            await RegisterAsync(visit, "Deploy Check", email, password);
-
-            var link = (await Settings.RunAsync(Settings.LinkCommand.Replace("{email}", email)))
-                .Split('\n').Single(l => l.StartsWith("/account/confirm-email", StringComparison.Ordinal));
-            await visit.OpenAsync(link);
-            Assert.Contains("Your email is confirmed", await visit.TextAsync());
-
+            await RegisterAndConfirmAsync(visit, email, password);
             await SignInAsync(visit, email, password);
             Assert.EndsWith("/members", visit.Page.Url);
+
+            await DeleteAccountAsync(visit, password);
+            await SignInAsync(visit, email, password);
+            Assert.Contains("The email or password is incorrect", await visit.TextAsync());
+        }
+        finally
+        {
+            // A check that stopped half way must not leave an account on the live site.
+            await Settings.RunAsync(Settings.CleanupCommand);
+        }
+    }
+
+    [Fact]
+    [Trait("Category", "Deploy")]
+    [Trait("Category", "Regression")]
+    public async Task Ask_to_join_an_experience_and_cancel()
+    {
+        var (email, password) = NewCheckAccount();
+        try
+        {
+            await using var visit = await browser.VisitAsync();
+            await RegisterAndConfirmAsync(visit, email, password);
+            await SignInAsync(visit, email, password);
 
             var (slug, title) = await AskToJoinAsync(visit);
             Assert.Contains("Your request is with the team", await visit.TextAsync());
@@ -44,22 +62,35 @@ public sealed partial class AccountJourneyTests(BrowserFixture browser)
             await visit.Page.GetByRole(AriaRole.Button, new() { Name = "Yes, cancel" }).ClickAsync();
             Assert.Contains("Cancelled.", await visit.TextAsync());
 
-            await visit.OpenAsync("/members/profile");
-            await visit.Page.GetByRole(AriaRole.Link, new() { Name = "Delete my account" }).ClickAsync();
-            await visit.Page.FillAsync("#Password", password);
-            await visit.Page.CheckAsync("input[name=Confirm]");
-            await visit.Page.Locator("main form button[type=submit]").ClickAsync();
-            await visit.Page.WaitForURLAsync("**/account/deleted");
-            await visit.AssertHealthyAsync("/account/deleted");
-
-            await SignInAsync(visit, email, password);
-            Assert.Contains("The email or password is incorrect", await visit.TextAsync());
+            await DeleteAccountAsync(visit, password);
         }
         finally
         {
-            // A check that stopped half way must not leave an account on the live site.
             await Settings.RunAsync(Settings.CleanupCommand);
         }
+    }
+
+    private static (string Email, string Password) NewCheckAccount() =>
+        ($"check-{Guid.NewGuid():N}{CheckDomain}", $"Check-{Guid.NewGuid():N}");
+
+    private static async Task RegisterAndConfirmAsync(Visit visit, string email, string password)
+    {
+        await RegisterAsync(visit, "Deploy Check", email, password);
+        var link = (await Settings.RunAsync(Settings.LinkCommand.Replace("{email}", email)))
+            .Split('\n').Single(l => l.StartsWith("/account/confirm-email", StringComparison.Ordinal));
+        await visit.OpenAsync(link);
+        Assert.Contains("Your email is confirmed", await visit.TextAsync());
+    }
+
+    private static async Task DeleteAccountAsync(Visit visit, string password)
+    {
+        await visit.OpenAsync("/members/profile");
+        await visit.Page.GetByRole(AriaRole.Link, new() { Name = "Delete my account" }).ClickAsync();
+        await visit.Page.FillAsync("#Password", password);
+        await visit.Page.CheckAsync("input[name=Confirm]");
+        await visit.Page.Locator("main form button[type=submit]").ClickAsync();
+        await visit.Page.WaitForURLAsync("**/account/deleted");
+        await visit.AssertHealthyAsync("/account/deleted");
     }
 
     [Fact]

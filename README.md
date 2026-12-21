@@ -63,7 +63,16 @@ A page fails when it answers with an error, logs a script error, or is wider tha
 
 ### The check after each deploy
 
-`./deploy/deploy.sh` runs `./deploy/check.sh` when the new version is up: the browser tests marked `Deploy`, against the live site. The account it opens has an address on `deploy-check.invalid`, a reserved domain that never receives mail, and the confirmation link comes from the server through SSH (`check-link`, which refuses any other address). Whatever happens, `remove-check-accounts` runs at the end, so no check account stays behind. The demo accounts it opens delete themselves too.
+`./deploy/deploy.sh` runs `./deploy/check.sh` when the new version is up: the browser tests marked `Deploy`, against the live site, in two levels.
+
+| Level | Tests | When one fails |
+|---|---|---|
+| Critical (`Severity=Critical`) | `/health`, every public page opens in both languages, an account signs up, confirms, signs in and is deleted | The previous version is put back by `rollback.sh` on the server |
+| Quality | Layout and script errors on a phone and a computer, detail pages, asking to join an experience, the demo buttons | The new version stays live and the failures are reported |
+
+Each deploy keeps the version it replaces (image `legends-circle:previous` and `src.previous`). A rollback brings back the code only: migrations only add, so the previous code runs on the newer schema, and it re-creates its own stored procedures when it starts. `rollback.sh` also works by hand.
+
+The accounts the check opens have addresses on `deploy-check.invalid`, a reserved domain that never receives mail, and the confirmation link comes from the server through SSH (`check-link`, which refuses any other address). Whatever happens, `remove-check-accounts` runs at the end, so no check account stays behind. The demo accounts it opens delete themselves too.
 
 ### Load tests
 
@@ -168,7 +177,7 @@ With `Site:DemoAccounts` on, the sign-in page has two buttons: enter as a member
 
 ## Deploy
 
-`deploy/` runs the site on a server that already has Traefik: the web app, MySQL on a private network, and a nightly dump kept for 14 days. Put `docker-compose.yml`, `backup.sh`, `receive.sh` and a filled-in `.env` in `/docker/legends`, then send the committed code:
+`deploy/` runs the site on a server that already has Traefik: the web app, MySQL on a private network, and a nightly dump kept for 14 days. Put `docker-compose.yml`, `backup.sh`, `receive.sh`, `rollback.sh` and a filled-in `.env` in `/docker/legends`, then send the committed code:
 
 ```bash
 ./deploy/deploy.sh my-server

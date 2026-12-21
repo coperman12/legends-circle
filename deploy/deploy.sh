@@ -11,7 +11,7 @@ if ! git diff --quiet HEAD; then
   exit 1
 fi
 
-git archive --format=tar.gz HEAD | ssh "$host" /docker/legends/receive.sh
+git archive --format=tar.gz HEAD | ssh "$host" /docker/legends/receive.sh "$(git rev-parse --short HEAD)"
 
 # A full pass through the live site, with an account that is opened and deleted again.
 # SKIP_CHECK=1 skips it, for example when the check itself is what changed and is broken.
