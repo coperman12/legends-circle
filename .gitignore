@@ -480,3 +480,6 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# The browser test project (the *.e2e rule above would hide it on a case-insensitive disk)
+!/tests/LegendsCircle.E2E/
