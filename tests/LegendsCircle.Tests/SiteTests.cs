@@ -31,6 +31,20 @@ public class SiteTests(SiteTests.NoDatabaseFactory factory) : IClassFixture<Site
     }
 
     [Fact]
+    public async Task Pages_have_a_link_preview_with_an_image_that_exists()
+    {
+        var client = CreateClient();
+        var html = await client.GetStringAsync("/styleguide");
+
+        Assert.Contains("<meta property=\"og:image\" content=\"http://localhost/img/og-image.jpg\" />", html);
+        Assert.Contains("<meta property=\"og:url\" content=\"http://localhost/styleguide\" />", html);
+        Assert.Contains("<meta name=\"twitter:card\" content=\"summary_large_image\" />", html);
+        var image = await client.GetAsync("/img/og-image.jpg");
+        image.EnsureSuccessStatusCode();
+        Assert.Equal("image/jpeg", image.Content.Headers.ContentType?.MediaType);
+    }
+
+    [Fact]
     public async Task Hebrew_renders_right_to_left()
     {
         var html = await CreateClient().GetStringAsync("/?culture=he");
