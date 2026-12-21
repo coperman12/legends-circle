@@ -34,11 +34,50 @@ Without Docker, run `dotnet run --project src/LegendsCircle.Web` with `Connectio
 
 ## Tests
 
+Three layers, each with its own job.
+
+| Layer | What it covers | Where it runs |
+|---|---|---|
+| Unit and HTTP tests (`tests/LegendsCircle.Tests`) | Rules, SQL and procedures against a real MySQL, every page and form over HTTP | Every push, in CI |
+| Browser tests (`tests/LegendsCircle.E2E`, Playwright) | Every public page in both languages on a phone and a computer, a whole account from sign-up to deletion, the demo buttons | Every push against the stack in Docker, and after every deploy against the live site |
+| Load tests (`tests/load`, k6) | Visitors browsing the way people do | On demand, and a one-minute smoke test in CI |
+
+### Unit and HTTP tests
+
 ```bash
-dotnet test
+dotnet test tests/LegendsCircle.Tests
 ```
 
 Docker must be running: the database tests start a throwaway MySQL 8.4 with Testcontainers and run the real migrations.
+
+### Browser tests (regression)
+
+They drive the Chrome installed on the machine, so nothing is downloaded. Start the stack with the demo buttons on, then run them:
+
+```bash
+DEMO_ACCOUNTS=true docker compose up -d --build
+dotnet test tests/LegendsCircle.E2E --filter Category=Regression
+```
+
+A page fails when it answers with an error, logs a script error, or is wider than the screen. The account test registers, confirms the address, asks to join an experience, cancels and deletes the account. A second one reads the real confirmation email from Mailpit. `E2E_HEADED=1` shows the browser.
+
+### The check after each deploy
+
+`./deploy/deploy.sh` runs `./deploy/check.sh` when the new version is up: the browser tests marked `Deploy`, against the live site. The account it opens has an address on `deploy-check.invalid`, a reserved domain that never receives mail, and the confirmation link comes from the server through SSH (`check-link`, which refuses any other address). Whatever happens, `remove-check-accounts` runs at the end, so no check account stays behind. The demo accounts it opens delete themselves too.
+
+### Load tests
+
+k6 runs in Docker, so there is nothing to install:
+
+```bash
+tests/load/run.sh smoke    # one visitor for a minute
+tests/load/run.sh load     # 50 visitors for 5 minutes
+tests/load/run.sh stress   # up to 300, to see where it bends
+tests/load/run.sh spike    # 5 to 300 at once
+tests/load/run.sh live https://legends.copermans.tech   # 20 visitors for 2 minutes
+```
+
+Each run writes an HTML report to `tests/load/results/`. The build fails if more than 1% of requests fail or the 95th percentile is over 800 ms. The script refuses anything heavier than `live` against a server other than localhost: the production server is shared with other sites.
 
 ## Player data
 
@@ -114,6 +153,8 @@ db/
   procedures/           stored procedures, re-created on every deploy
 tests/
   LegendsCircle.Tests   unit and HTTP-level tests
+  LegendsCircle.E2E     browser tests with Playwright
+  load/                 k6 load tests
 ```
 
 ## The public demo
@@ -132,6 +173,8 @@ With `Site:DemoAccounts` on, the sign-in page has two buttons: enter as a member
 ```bash
 ./deploy/deploy.sh my-server
 ```
+
+It then runs the check against the live site (see [Tests](#tests)). `SKIP_CHECK=1` skips it.
 
 Registration stays closed until an SMTP server is set, because an address has to be confirmed.
 

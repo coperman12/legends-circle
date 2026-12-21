@@ -1476,3 +1476,12 @@ a.card:hover,
   font-size: var(--text-2xl);
   font-variant-numeric: lining-nums;
 }
+
+.spaced-above {
+  margin-top: var(--space-5);
+}
+
+.link-danger {
+  color: var(--danger);
+  font-weight: 500;
+}

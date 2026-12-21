@@ -310,6 +310,19 @@
   <data name="Profile.EmailUpdates" xml:space="preserve"><value>Email me when a request is answered</value></data>
   <data name="Profile.ShowToMembers" xml:space="preserve"><value>Show my name to other members on the guest list</value></data>
   <data name="Profile.Submit" xml:space="preserve"><value>Save</value></data>
+  <data name="Delete.Title" xml:space="preserve"><value>Delete account</value></data>
+  <data name="Delete.Link" xml:space="preserve"><value>Delete my account</value></data>
+  <data name="Delete.Lead" xml:space="preserve"><value>This deletes your account, your profile, your requests to join experiences and your notifications. A place you hold goes to the next member on the waiting list. It cannot be undone.</value></data>
+  <data name="Delete.Password" xml:space="preserve"><value>Your password, to confirm</value></data>
+  <data name="Delete.Confirm" xml:space="preserve"><value>I understand that this cannot be undone</value></data>
+  <data name="Delete.ConfirmRequired" xml:space="preserve"><value>Tick the box to confirm.</value></data>
+  <data name="Delete.WrongPassword" xml:space="preserve"><value>The password is not correct.</value></data>
+  <data name="Delete.Submit" xml:space="preserve"><value>Delete my account</value></data>
+  <data name="Delete.Back" xml:space="preserve"><value>Back to the profile</value></data>
+  <data name="Delete.AdminBlocked" xml:space="preserve"><value>An admin account cannot be deleted here. Remove the admin role on the server first.</value></data>
+  <data name="Delete.Done" xml:space="preserve"><value>Your account was deleted</value></data>
+  <data name="Delete.DoneText" xml:space="preserve"><value>Everything that belonged to it was deleted with it. You are welcome to join again at any time.</value></data>
+  <data name="Delete.Home" xml:space="preserve"><value>To the home page</value></data>
   <data name="Email.Booking.Button" xml:space="preserve"><value>View the experience</value></data>
   <data name="Email.Booking.approved.Subject" xml:space="preserve"><value>You are in: {0}</value></data>
   <data name="Email.Booking.approved.Body" xml:space="preserve"><value>You are on the guest list for “{0}”. It starts on {1}, {2} time. The attached file adds it to your calendar.</value></data>

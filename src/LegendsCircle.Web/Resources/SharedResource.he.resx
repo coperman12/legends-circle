@@ -310,6 +310,19 @@
   <data name="Profile.EmailUpdates" xml:space="preserve"><value>לשלוח לי מייל כשיש תשובה לבקשה</value></data>
   <data name="Profile.ShowToMembers" xml:space="preserve"><value>להציג את השם שלי לחברים אחרים ברשימת האורחים</value></data>
   <data name="Profile.Submit" xml:space="preserve"><value>שמירה</value></data>
+  <data name="Delete.Title" xml:space="preserve"><value>מחיקת החשבון</value></data>
+  <data name="Delete.Link" xml:space="preserve"><value>מחיקת החשבון שלי</value></data>
+  <data name="Delete.Lead" xml:space="preserve"><value>החשבון, הפרופיל, הבקשות להצטרף לחוויות וההתראות יימחקו. מקום שתפסתם יעבור לחבר הבא ברשימת ההמתנה. אי אפשר לבטל את המחיקה.</value></data>
+  <data name="Delete.Password" xml:space="preserve"><value>הסיסמה שלכם, לאישור</value></data>
+  <data name="Delete.Confirm" xml:space="preserve"><value>ברור לי שאי אפשר לבטל את המחיקה</value></data>
+  <data name="Delete.ConfirmRequired" xml:space="preserve"><value>יש לסמן את התיבה לאישור.</value></data>
+  <data name="Delete.WrongPassword" xml:space="preserve"><value>הסיסמה לא נכונה.</value></data>
+  <data name="Delete.Submit" xml:space="preserve"><value>מחיקת החשבון שלי</value></data>
+  <data name="Delete.Back" xml:space="preserve"><value>חזרה לפרופיל</value></data>
+  <data name="Delete.AdminBlocked" xml:space="preserve"><value>אי אפשר למחוק כאן חשבון אדמין. קודם מסירים את הרשאת האדמין בשרת.</value></data>
+  <data name="Delete.Done" xml:space="preserve"><value>החשבון נמחק</value></data>
+  <data name="Delete.DoneText" xml:space="preserve"><value>כל מה ששייך לחשבון נמחק יחד איתו. אפשר להצטרף שוב בכל זמן.</value></data>
+  <data name="Delete.Home" xml:space="preserve"><value>לדף הבית</value></data>
   <data name="Email.Booking.Button" xml:space="preserve"><value>לעמוד החוויה</value></data>
   <data name="Email.Booking.approved.Subject" xml:space="preserve"><value>המקום שלכם שמור: {0}</value></data>
   <data name="Email.Booking.approved.Body" xml:space="preserve"><value>אתם ברשימת האורחים של "{0}". מתחילים ב-{1}, לפי שעון {2}. הקובץ המצורף מוסיף את המועד ליומן.</value></data>

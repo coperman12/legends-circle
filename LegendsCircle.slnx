@@ -5,6 +5,7 @@
     <Project Path="src/LegendsCircle.Web/LegendsCircle.Web.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/LegendsCircle.E2E/LegendsCircle.E2E.csproj" />
     <Project Path="tests/LegendsCircle.Tests/LegendsCircle.Tests.csproj" />
   </Folder>
   <Folder Name="/tools/">

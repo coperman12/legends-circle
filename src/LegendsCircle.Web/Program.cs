@@ -77,6 +77,7 @@ builder.Services.AddSingleton<ClubSnapshotLoader>();
 builder.Services.AddSingleton<IBookings, Bookings>();
 builder.Services.AddSingleton<INotifications, Notifications>();
 builder.Services.AddSingleton<IMemberProfiles, MemberProfiles>();
+builder.Services.AddSingleton<IAccountRemoval, AccountRemoval>();
 builder.Services.AddSingleton<IAdminDesk, AdminDesk>();
 builder.Services.AddSingleton<IDemoData, DemoData>();
 builder.Services.AddSingleton(TimeProvider.System);
@@ -176,6 +177,18 @@ if (hasDatabase && app.Configuration.GetValue("Database:MigrateOnStartup", true)
     DatabaseMigrator.Migrate(connectionString!, app.Logger);
     await app.Services.GetRequiredService<PlayerSnapshotLoader>().LoadAsync();
     await app.Services.GetRequiredService<ClubSnapshotLoader>().LoadAsync();
+}
+
+if (args is [CheckAccountCommands.Link, ..])
+{
+    Environment.ExitCode = await CheckAccountCommands.LinkAsync(app.Services, args.ElementAtOrDefault(1), Console.Out);
+    return;
+}
+
+if (args is [CheckAccountCommands.Remove])
+{
+    Environment.ExitCode = await CheckAccountCommands.RemoveAsync(app.Services, Console.Out);
+    return;
 }
 
 if (args is [GrantAdminCommand.Name, ..])

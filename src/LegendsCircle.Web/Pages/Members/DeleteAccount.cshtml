@@ -1,0 +1,36 @@
+@page "/members/delete-account"
+@model LegendsCircle.Web.Pages.Members.DeleteAccountModel
+@{
+    ViewData["Title"] = T["Delete.Title"].Value;
+}
+
+<section class="auth">
+    <div class="card auth__card">
+        <h1>@T["Delete.Title"]</h1>
+        @if (Model.IsBlocked)
+        {
+            <div class="alert alert--warning" role="alert">@T["Delete.AdminBlocked"]</div>
+            <p class="auth__foot"><a href="/members/profile">@T["Members.Profile"]</a></p>
+        }
+        else
+        {
+            <p>@T["Delete.Lead"]</p>
+            <form method="post">
+                @if (Model.NeedsPassword)
+                {
+                    <div class="field">
+                        <label class="field__label" for="Password">@T["Delete.Password"]</label>
+                        <input class="input" id="Password" name="Password" type="password" autocomplete="current-password" required />
+                        <span class="field__error" asp-validation-for="Password"></span>
+                    </div>
+                }
+                <div class="field">
+                    <label class="check"><input type="checkbox" name="Confirm" value="true" /> @T["Delete.Confirm"]</label>
+                    <span class="field__error" asp-validation-for="Confirm"></span>
+                </div>
+                <button class="btn btn--danger btn--block" type="submit">@T["Delete.Submit"]</button>
+            </form>
+            <p class="auth__foot"><a href="/members/profile">@T["Delete.Back"]</a></p>
+        }
+    </div>
+</section>
